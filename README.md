@@ -1,0 +1,13 @@
+# Hackathon projects
+
+Explore projects built at hackathons organized with NCSCA. Each project page includes the team's description and links to its repository and submitted presentation materials.
+
+| Event | Projects | Code copies | Saved presentations |
+| --- | --- | --- | --- |
+| [San Francisco, October 2026](events/2026-10-san-francisco/README.md) | 23 | 3 | 14 PDFs and 1 video |
+
+The source copies retain each project's original license and notices. Reuse terms are recorded on each project page.
+
+[Repository access and license check](audit/README.md), checked November 5, 2026.
+
+[Presentation links and access checks](audit/presentations.md) for all 23 projects.

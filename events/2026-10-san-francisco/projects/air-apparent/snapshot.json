@@ -1,0 +1,15 @@
+{
+  "repository_url": "https://github.com/Forell-Elsesser/air-apparent",
+  "commit": "709a51113ca379cd93fc5b332e486ca0a8efe060",
+  "branch": "main",
+  "captured_at_utc": "2026-11-05T09:21:54+00:00",
+  "license_spdx": "MIT",
+  "license_path": "LICENSE",
+  "source_path": "source/",
+  "archive_url": "https://codeload.github.com/Forell-Elsesser/air-apparent/zip/709a51113ca379cd93fc5b332e486ca0a8efe060",
+  "archive_sha256": "9f2382158afbd21549388784c4d7848c02e39976293cc84d00048e406ebdc643",
+  "file_count": 78,
+  "uncompressed_bytes": 8208145,
+  "lfs_pointer_files": [],
+  "submodule_config_present": false
+}

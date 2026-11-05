@@ -1,0 +1,19 @@
+{
+  "source_url": "https://docs.google.com/presentation/d/1-mUOc-Iu76loh-x-5IhViqnLo_MuYEBrBKSduwNsCbQ/edit?slide=id.g2ddefa9d463_0_0#slide=id.g2ddefa9d463_0_0",
+  "captured_at_utc": "2026-11-05T09:37:40+00:00",
+  "publication_permission": "pending_confirmation",
+  "pdf": {
+    "file_name": "presentation.pdf",
+    "bytes": 3951109,
+    "sha256": "a9cee4c24b056639d0e97b9902b9bef8ea7ad5dd59592684a976372db51e9a32",
+    "method": "Google Slides PDF export",
+    "pages": 5
+  },
+  "powerpoint": {
+    "file_name": "presentation.pptx",
+    "bytes": 7970765,
+    "sha256": "a0765e694735da1c1f065b0d06f58e5aeb1b9be93debf5922142786d8c2f36e2",
+    "method": "Google Slides PowerPoint export",
+    "storage": "project_folder"
+  }
+}

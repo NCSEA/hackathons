@@ -1,0 +1,15 @@
+{
+  "repository_url": "https://github.com/mattuan36/ncsea-hackathon",
+  "commit": "8a47487a3135059485dbc9806b9170f84c3d758f",
+  "branch": "main",
+  "captured_at_utc": "2026-11-05T09:21:54+00:00",
+  "license_spdx": "MIT",
+  "license_path": "LICENSE",
+  "source_path": "source/",
+  "archive_url": "https://codeload.github.com/mattuan36/ncsea-hackathon/zip/8a47487a3135059485dbc9806b9170f84c3d758f",
+  "archive_sha256": "7dc3987277844ba0bc92eb278e37f3713cc7a83261aae7574b234ae90e7f534a",
+  "file_count": 112,
+  "uncompressed_bytes": 6430351,
+  "lfs_pointer_files": [],
+  "submodule_config_present": false
+}

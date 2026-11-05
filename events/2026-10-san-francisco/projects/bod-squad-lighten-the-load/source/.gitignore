@@ -1,0 +1,34 @@
+# --- secrets ---------------------------------------------------------------
+.env
+.env.*
+!.env.example
+API_Key.txt
+
+# --- environments ----------------------------------------------------------
+venv/
+.venv/
+env/
+ENV/
+
+# --- python ----------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- editors / os ----------------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- tooling ---------------------------------------------------------------
+.openchamber/
+
+# --- LightenTheLoad web app ---------------------------------------------------
+node_modules/
+dist/
+*.tsbuildinfo
+.claude/

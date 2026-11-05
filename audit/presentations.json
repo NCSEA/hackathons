@@ -1,0 +1,392 @@
+{
+  "checked_at_utc": "2026-11-05T09:28:11+00:00",
+  "checks": [
+    {
+      "index": 0,
+      "kind": "link",
+      "url": "https://docs.google.com/presentation/d/1S6bpGI4SZSAi8N1fsqyNJUzImZTq5TKM/edit?usp=sharing&ouid=102635066781642031264&rtpof=true&sd=true",
+      "http_status": 200,
+      "public_access": "opened_without_sign_in",
+      "resource_type": "slides",
+      "page_title": "Exponent_MORGAN.pptx - Google Slides"
+    },
+    {
+      "index": 0,
+      "kind": "upload",
+      "url": "https://drive.google.com/open?id=1CcfUQJ-Bzl0XUdt3E1ZYFFB9TFx8fRxT",
+      "http_status": 200,
+      "public_access": "sign_in_required",
+      "resource_type": "presentation",
+      "page_title": "Google Drive: Sign-in"
+    },
+    {
+      "index": 1,
+      "kind": "link",
+      "url": "https://docs.google.com/presentation/d/1lH4IL1Q9-ro73zTBJT32GJAOLuaKA75NMyL3HAzg1Ys/edit?usp=sharing",
+      "http_status": 200,
+      "public_access": "opened_without_sign_in",
+      "resource_type": "slides",
+      "page_title": "Presentation - Google Slides"
+    },
+    {
+      "index": 1,
+      "kind": "upload",
+      "url": "https://drive.google.com/open?id=1X5h2yvMRw4Uje7ycUazN4IRzYu_qCVtM",
+      "http_status": 200,
+      "public_access": "sign_in_required",
+      "resource_type": "presentation",
+      "page_title": "Google Drive: Sign-in"
+    },
+    {
+      "index": 2,
+      "kind": "link",
+      "url": "https://docs.google.com/presentation/d/1GUsn5bnAurwZq25d2Pb4FX2rE3pfn45HZwiqpMGyGto/edit?usp=sharing",
+      "http_status": 200,
+      "public_access": "opened_without_sign_in",
+      "resource_type": "slides",
+      "page_title": "NCSEA Hackathon 2026 | Air Apparent - Google Slides"
+    },
+    {
+      "index": 3,
+      "kind": "link",
+      "url": "https://no-bailout-buildings.lovable.app",
+      "http_status": 200,
+      "public_access": "opened_without_sign_in",
+      "resource_type": "live_demo",
+      "page_title": "Bailout \u2014 In buildings, there's no bailout."
+    },
+    {
+      "index": 3,
+      "kind": "upload",
+      "url": "https://drive.google.com/open?id=1hC36dTQWwYAYXd4GLD9te2y7MHzYH2vh",
+      "http_status": 200,
+      "public_access": "sign_in_required",
+      "resource_type": "presentation",
+      "page_title": "Google Drive: Sign-in"
+    },
+    {
+      "index": 4,
+      "kind": "link",
+      "url": "https://wjeonline-my.sharepoint.com/:p:/g/personal/kkea_wje_com/IQBnsbpzV2s5TrdfTNiT5ryfAXswj9nLtU_qeplr1-2t6EM?rtime=IzNVqIE030g",
+      "http_status": 200,
+      "public_access": "sign_in_required",
+      "resource_type": "presentation",
+      "page_title": "Sign in to your account"
+    },
+    {
+      "index": 4,
+      "kind": "upload",
+      "url": "https://drive.google.com/open?id=1SbElZN_YvMgXEX9Lgrio6PtIqqq2XxU8",
+      "http_status": 200,
+      "public_access": "sign_in_required",
+      "resource_type": "presentation",
+      "page_title": "Google Drive: Sign-in"
+    },
+    {
+      "index": 5,
+      "kind": "upload",
+      "url": "https://drive.google.com/open?id=10WI5zajLz70cKrlH1LABgU-jXlISsqQ-",
+      "http_status": 200,
+      "public_access": "sign_in_required",
+      "resource_type": "presentation",
+      "page_title": "Google Drive: Sign-in"
+    },
+    {
+      "index": 6,
+      "kind": "link",
+      "url": "https://thorntontomasetti-my.sharepoint.com/:p:/p/atsang/IQBeBSXOsuW5RqjJq88v5E7gAWoOS_OtevfGsy1Vjb6D-w0?e=Zd97AT",
+      "http_status": 200,
+      "public_access": "sign_in_required",
+      "resource_type": "presentation",
+      "page_title": "Sign in to your account"
+    },
+    {
+      "index": 6,
+      "kind": "upload",
+      "url": "https://drive.google.com/open?id=1pJ5sfbAz0FXZbk2s0LHabVHAsp5c7748",
+      "http_status": 200,
+      "public_access": "sign_in_required",
+      "resource_type": "presentation",
+      "page_title": "Google Drive: Sign-in"
+    },
+    {
+      "index": 7,
+      "kind": "link",
+      "url": "https://martinmartin-my.sharepoint.com/:p:/r/personal/ahelmes_martinmartin_com/Documents/Desktop/Technology/Hackathon%202026/Bones%20%E2%80%94%20from%20sketch%20to%20structure.pptx?d=w72119cd8ac434dd0a4684adac241aedc&csf=1&web=1&e=b0VJaE",
+      "http_status": 200,
+      "public_access": "sign_in_required",
+      "resource_type": "presentation",
+      "page_title": "Sign in to your account"
+    },
+    {
+      "index": 7,
+      "kind": "upload",
+      "url": "https://drive.google.com/open?id=1HLYv_khycbzC0KMiKZ49WM3UmiBjJNXd",
+      "http_status": 200,
+      "public_access": "sign_in_required",
+      "resource_type": "presentation",
+      "page_title": "Google Drive: Sign-in"
+    },
+    {
+      "index": 8,
+      "kind": "link",
+      "url": "https://docs.google.com/presentation/d/1ygsQH5BRdMV8OjR3bXPxXQzpCrujdjB-TfQyJhwvOJE/edit?slide=id.h4f9f2eaec2351fae_3_59#slide=id.h4f9f2eaec2351fae_3_59",
+      "http_status": 200,
+      "public_access": "opened_without_sign_in",
+      "resource_type": "slides",
+      "page_title": "keepTABS - Google Slides"
+    },
+    {
+      "index": 8,
+      "kind": "upload",
+      "url": "https://drive.google.com/open?id=1D0mzk3IqFuuPCpsaweovO4ITiCqijp0i",
+      "http_status": 200,
+      "public_access": "sign_in_required",
+      "resource_type": "presentation",
+      "page_title": "Google Drive: Sign-in"
+    },
+    {
+      "index": 9,
+      "kind": "link",
+      "url": "https://docs.google.com/presentation/d/1YSxHqcRn8u89Xd7RcLcb1sqIy1H_UKdkQ5M2hZ-kdns/edit?usp=sharing",
+      "http_status": 200,
+      "public_access": "opened_without_sign_in",
+      "resource_type": "slides",
+      "page_title": "Site Photo Measure \u2013 Hackathon Pitch - Google Slides"
+    },
+    {
+      "index": 9,
+      "kind": "upload",
+      "url": "https://drive.google.com/open?id=1IKPnV7MQgKki4o3nU1C5vU6AasArsCyu",
+      "http_status": 200,
+      "public_access": "sign_in_required",
+      "resource_type": "presentation",
+      "page_title": "Google Drive: Sign-in"
+    },
+    {
+      "index": 10,
+      "kind": "link",
+      "url": "https://drive.google.com/file/d/1B_ZilCCXhnyedRqRSuHahHbt6_MaLspx/view?usp=sharing",
+      "http_status": 200,
+      "public_access": "opened_without_sign_in",
+      "resource_type": "video",
+      "page_title": "screen-recording-2026-10-28-07_14.webm - Google Drive"
+    },
+    {
+      "index": 11,
+      "kind": "link",
+      "url": "https://docs.google.com/presentation/d/1ErYDnNE8XGZjK9aeSssKFHTT29CpXJAd8ZmSocxkiVQ/edit?usp=sharing",
+      "http_status": 200,
+      "public_access": "opened_without_sign_in",
+      "resource_type": "slides",
+      "page_title": "BuildCraft - Google Slides"
+    },
+    {
+      "index": 11,
+      "kind": "upload",
+      "url": "https://drive.google.com/open?id=1h427co_Qw_-frJOZ3-F7xG7oxbuMjAWo",
+      "http_status": 200,
+      "public_access": "sign_in_required",
+      "resource_type": "presentation",
+      "page_title": "Google Drive: Sign-in"
+    },
+    {
+      "index": 12,
+      "kind": "link",
+      "url": "https://tkjstructuralengineering-my.sharepoint.com/:p:/g/personal/austin_tkjse_com/IQBIiXP6AWWjQr1xkGzyOr03ARfCZ-CXRrdCJB6GiWJPDsI?e=0d6F6A",
+      "http_status": 200,
+      "public_access": "sign_in_required",
+      "resource_type": "presentation",
+      "page_title": "Sign in to your account"
+    },
+    {
+      "index": 12,
+      "kind": "upload",
+      "url": "https://drive.google.com/open?id=1hj3HzylhDQAeV5AdPXndzU-rpLNb2xi3",
+      "http_status": 200,
+      "public_access": "sign_in_required",
+      "resource_type": "presentation",
+      "page_title": "Google Drive: Sign-in"
+    },
+    {
+      "index": 13,
+      "kind": "link",
+      "url": "https://aectechevent.slack.com/files/U0CDELWS4TS/F0CCJFBMQGM/bigdelta_hackathon_final.pptx",
+      "http_status": 403,
+      "public_access": "public_access_unconfirmed",
+      "resource_type": "slack_file",
+      "page_title": "Slack"
+    },
+    {
+      "index": 13,
+      "kind": "upload",
+      "url": "https://drive.google.com/open?id=1CeWDhg7P4pc_Yw-jlwXwpK_RIZvAD3Bz",
+      "http_status": 200,
+      "public_access": "sign_in_required",
+      "resource_type": "presentation",
+      "page_title": "Google Drive: Sign-in"
+    },
+    {
+      "index": 14,
+      "kind": "link",
+      "url": "https://docs.google.com/presentation/d/13Yll-aGBXdD7yGbPPh0CRFYPfQz1q0Ex/edit?usp=drive_link&ouid=103825464407646348686&rtpof=true&sd=true",
+      "http_status": 200,
+      "public_access": "opened_without_sign_in",
+      "resource_type": "slides",
+      "page_title": "BigBuild-LFW-Shearwalls.pptx - Google Slides"
+    },
+    {
+      "index": 14,
+      "kind": "upload",
+      "url": "https://drive.google.com/open?id=14x-sWeTBHOfD-ZO_YkBytO7CY7XX1Pdk",
+      "http_status": 200,
+      "public_access": "sign_in_required",
+      "resource_type": "presentation",
+      "page_title": "Google Drive: Sign-in"
+    },
+    {
+      "index": 15,
+      "kind": "link",
+      "url": "https://docs.google.com/presentation/d/1falHqIKfTMqapFFXb26lwVPsSX4z5PdYE1CB-59q-2E/edit?usp=sharing",
+      "http_status": 200,
+      "public_access": "opened_without_sign_in",
+      "resource_type": "slides",
+      "page_title": "ETABS Frame Optimization - Google Slides"
+    },
+    {
+      "index": 15,
+      "kind": "upload",
+      "url": "https://drive.google.com/open?id=1Yw1MY6e1dhTvkVxcs1eG7XxOkX_Cv_HC",
+      "http_status": 200,
+      "public_access": "sign_in_required",
+      "resource_type": "presentation",
+      "page_title": "Google Drive: Sign-in"
+    },
+    {
+      "index": 16,
+      "kind": "link",
+      "url": "https://docs.google.com/presentation/d/1R2NmwiSNwpJ6OyFNx_rKsN2aof7zkpNe/edit?usp=sharing&ouid=115405896285209132021&rtpof=true&sd=true",
+      "http_status": 200,
+      "public_access": "opened_without_sign_in",
+      "resource_type": "slides",
+      "page_title": "load-path-explorer-pitch.pptx - Google Slides"
+    },
+    {
+      "index": 16,
+      "kind": "upload",
+      "url": "https://drive.google.com/open?id=1O5-u9PJAnh_cN4vp-gZ9vZtya0rCAf9B",
+      "http_status": 200,
+      "public_access": "sign_in_required",
+      "resource_type": "presentation",
+      "page_title": "Google Drive: Sign-in"
+    },
+    {
+      "index": 17,
+      "kind": "link",
+      "url": "https://docs.google.com/presentation/d/1jspoMjZ03agTsoLShcqIGvBNhwgAfqbBDZPdH0q1QEo/edit?usp=sharing",
+      "http_status": 200,
+      "public_access": "opened_without_sign_in",
+      "resource_type": "slides",
+      "page_title": "Shear Wall Interactive Design | 3-minute concept - Google Slides"
+    },
+    {
+      "index": 17,
+      "kind": "upload",
+      "url": "https://drive.google.com/open?id=1kLc97CHLtijCnfPjzOkm09bEAcb0hcmn",
+      "http_status": 200,
+      "public_access": "sign_in_required",
+      "resource_type": "presentation",
+      "page_title": "Google Drive: Sign-in"
+    },
+    {
+      "index": 18,
+      "kind": "link",
+      "url": "https://atmiprecast-my.sharepoint.com/:p:/g/personal/jason_ericksen_3104_atmicompanies_com/IQBtCSFtKKfnRbJds3_ucwJNAUPycE14yTUWP9mQw91XADM?e=qXj2Qb",
+      "http_status": 200,
+      "public_access": "sign_in_required",
+      "resource_type": "presentation",
+      "page_title": "Sign in to your account"
+    },
+    {
+      "index": 18,
+      "kind": "upload",
+      "url": "https://drive.google.com/open?id=1F2abhwowQM2lZi1VZc8djaSD9B1O9eT1",
+      "http_status": 200,
+      "public_access": "sign_in_required",
+      "resource_type": "presentation",
+      "page_title": "Google Drive: Sign-in"
+    },
+    {
+      "index": 19,
+      "kind": "link",
+      "url": "https://docs.google.com/presentation/d/1Pm2Rnlks5zUGbSC7OeiENDAmcU2Tst1C/edit?usp=sharing&ouid=101071384086302952572&rtpof=true&sd=true",
+      "http_status": 200,
+      "public_access": "opened_without_sign_in",
+      "resource_type": "slides",
+      "page_title": "SiteScribe_Project_Presentation_NCSEA_FINAL.pptx - Google Slides"
+    },
+    {
+      "index": 19,
+      "kind": "upload",
+      "url": "https://drive.google.com/open?id=1Qe546x4KFXLbnsBkQEMX5VwmgPf0IXSt",
+      "http_status": 200,
+      "public_access": "sign_in_required",
+      "resource_type": "presentation",
+      "page_title": "Google Drive: Sign-in"
+    },
+    {
+      "index": 20,
+      "kind": "link",
+      "url": "https://docs.google.com/presentation/d/187ilrzD4W4zJ571qLPhMNi_x6PWuJSb3/edit?usp=sharing&ouid=100321602891750960150&rtpof=true&sd=true",
+      "http_status": 200,
+      "public_access": "opened_without_sign_in",
+      "resource_type": "slides",
+      "page_title": "SE_Manager_Pitch.pptx - Google Slides"
+    },
+    {
+      "index": 20,
+      "kind": "upload",
+      "url": "https://drive.google.com/open?id=1iBrM1eQbDKYTyCPxADA5cSeYqCMilAy_",
+      "http_status": 200,
+      "public_access": "sign_in_required",
+      "resource_type": "presentation",
+      "page_title": "Google Drive: Sign-in"
+    },
+    {
+      "index": 21,
+      "kind": "link",
+      "url": "https://docs.google.com/presentation/d/1-mUOc-Iu76loh-x-5IhViqnLo_MuYEBrBKSduwNsCbQ/edit?slide=id.g2ddefa9d463_0_0#slide=id.g2ddefa9d463_0_0",
+      "http_status": 200,
+      "public_access": "opened_without_sign_in",
+      "resource_type": "slides",
+      "page_title": "QuickShop Presentation - Google Slides"
+    },
+    {
+      "index": 21,
+      "kind": "upload",
+      "url": "https://drive.google.com/open?id=1U2pCmWM7gOv5TZjW9WWHeMJQ-93Na55Q",
+      "http_status": 200,
+      "public_access": "sign_in_required",
+      "resource_type": "presentation",
+      "page_title": "Google Drive: Sign-in"
+    },
+    {
+      "index": 22,
+      "kind": "link",
+      "url": "https://docs.google.com/presentation/d/1Wp-aPPwxY5XEabRaG1WdKcoJz6PCvL6-/edit?slide=id.p1#slide=id.p1",
+      "http_status": 200,
+      "public_access": "opened_without_sign_in",
+      "resource_type": "slides",
+      "page_title": "DomeStage.pptx - Google Slides"
+    },
+    {
+      "index": 22,
+      "kind": "upload",
+      "url": "https://drive.google.com/open?id=1Jgs3EIFAey_HSuxgNhY-R5kQVUQ2N78P",
+      "http_status": 200,
+      "public_access": "sign_in_required",
+      "resource_type": "presentation",
+      "page_title": "Google Drive: Sign-in"
+    }
+  ]
+}

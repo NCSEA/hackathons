@@ -1,0 +1,1416 @@
+{
+  "checked_at_utc": "2026-11-05T09:21:54+00:00",
+  "projects": [
+    {
+      "index": 0,
+      "team": "Exponent",
+      "slug": "exponent",
+      "description": "MORGAN: Guided ASCE 41-based evaluation and inspection tool",
+      "submitted_repository_url": "https://github.com/hardikyp/MORGAN-BigBuild2026",
+      "repository_url": "https://github.com/hardikyp/MORGAN-BigBuild2026",
+      "full_name": "hardikyp/MORGAN-BigBuild2026",
+      "access": "public",
+      "public_http_status": 200,
+      "default_branch": "main",
+      "checked_commit": "7e815714584a920f4b7b01ce17884d185d4aa1a0",
+      "commit_url": "https://github.com/hardikyp/MORGAN-BigBuild2026/commit/7e815714584a920f4b7b01ce17884d185d4aa1a0",
+      "license_spdx": null,
+      "license_path": null,
+      "license_url": null,
+      "license_note": "Recursive default-branch tree inspected (173 entries, complete). No project LICENSE/COPYING/COPYRIGHT/NOTICE file found.",
+      "readme_note": "Root README read in full and contains no explicit project license or redistribution grant.",
+      "license_evidence_urls": [
+        "https://api.github.com/repos/hardikyp/MORGAN-BigBuild2026/git/trees/main?recursive=1",
+        "https://github.com/hardikyp/MORGAN-BigBuild2026/blob/main/README.md"
+      ],
+      "preservation_status": "permission_needed",
+      "presentation_url": "https://docs.google.com/presentation/d/1S6bpGI4SZSAi8N1fsqyNJUzImZTq5TKM/edit?usp=sharing&ouid=102635066781642031264&rtpof=true&sd=true",
+      "presentation_upload_url": "https://drive.google.com/open?id=1CcfUQJ-Bzl0XUdt3E1ZYFFB9TFx8fRxT",
+      "checked_at_utc": "2026-11-05T09:21:54+00:00",
+      "snapshot": null,
+      "presentation_checks": [
+        {
+          "index": 0,
+          "kind": "link",
+          "url": "https://docs.google.com/presentation/d/1S6bpGI4SZSAi8N1fsqyNJUzImZTq5TKM/edit?usp=sharing&ouid=102635066781642031264&rtpof=true&sd=true",
+          "http_status": 200,
+          "public_access": "opened_without_sign_in",
+          "resource_type": "slides",
+          "page_title": "Exponent_MORGAN.pptx - Google Slides"
+        },
+        {
+          "index": 0,
+          "kind": "upload",
+          "url": "https://drive.google.com/open?id=1CcfUQJ-Bzl0XUdt3E1ZYFFB9TFx8fRxT",
+          "http_status": 200,
+          "public_access": "sign_in_required",
+          "resource_type": "presentation",
+          "page_title": "Google Drive: Sign-in"
+        }
+      ],
+      "saved_presentation": {
+        "source_url": "https://docs.google.com/presentation/d/1S6bpGI4SZSAi8N1fsqyNJUzImZTq5TKM/edit?usp=sharing&ouid=102635066781642031264&rtpof=true&sd=true",
+        "captured_at_utc": "2026-11-05T09:37:40+00:00",
+        "publication_permission": "pending_confirmation",
+        "pdf": {
+          "file_name": "presentation.pdf",
+          "bytes": 1368437,
+          "sha256": "24bc9936dc8222d961a445b1cb01ec7671ee09eea542af47d9c3f78339bfc50a",
+          "method": "PDF conversion of original PowerPoint using LibreOffice",
+          "pages": 7
+        },
+        "powerpoint": {
+          "file_name": "presentation.pptx",
+          "bytes": 10131602,
+          "sha256": "d22f12ab93a0849b43ac2feab1cc8beb7a4557886f6286358cf3cbb294ed8b58",
+          "method": "Original PowerPoint downloaded from Drive",
+          "storage": "project_folder"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "team": "BOD Squad - Lighten the Load",
+      "slug": "bod-squad-lighten-the-load",
+      "description": "Automated design criteria generation. The LATERAL product retrieves site specific ASCE Hazard data and calculates preliminary seismic base shear using engineer inputted data. The GRAVITY product retrieves wall and floor assembly data from the architectural REVIT model and walks the engineer through assigning material weights. Both products generate PDF and excel output that can be used in calculations or to integrate with other software.",
+      "submitted_repository_url": "https://github.com/mattuan36/ncsea-hackathon",
+      "repository_url": "https://github.com/mattuan36/ncsea-hackathon",
+      "full_name": "mattuan36/ncsea-hackathon",
+      "access": "public",
+      "public_http_status": 200,
+      "default_branch": "main",
+      "checked_commit": "8a47487a3135059485dbc9806b9170f84c3d758f",
+      "commit_url": "https://github.com/mattuan36/ncsea-hackathon/commit/8a47487a3135059485dbc9806b9170f84c3d758f",
+      "license_spdx": "MIT",
+      "license_path": "LICENSE",
+      "license_url": "https://github.com/mattuan36/ncsea-hackathon/blob/8a47487a3135059485dbc9806b9170f84c3d758f/LICENSE",
+      "license_note": "Full root LICENSE content read directly, standard MIT grant with copyright 2026 mattuan36. Preserve copyright and permission notice with the snapshot.",
+      "readme_note": "README explicitly identifies MIT and agrees with LICENSE.",
+      "license_evidence_urls": [
+        "https://github.com/mattuan36/ncsea-hackathon/blob/main/LICENSE",
+        "https://github.com/mattuan36/ncsea-hackathon/blob/main/README.md"
+      ],
+      "preservation_status": "source_copied",
+      "presentation_url": "https://docs.google.com/presentation/d/1lH4IL1Q9-ro73zTBJT32GJAOLuaKA75NMyL3HAzg1Ys/edit?usp=sharing",
+      "presentation_upload_url": "https://drive.google.com/open?id=1X5h2yvMRw4Uje7ycUazN4IRzYu_qCVtM",
+      "checked_at_utc": "2026-11-05T09:21:54+00:00",
+      "snapshot": {
+        "source_path": "source/",
+        "archive_url": "https://codeload.github.com/mattuan36/ncsea-hackathon/zip/8a47487a3135059485dbc9806b9170f84c3d758f",
+        "archive_sha256": "7dc3987277844ba0bc92eb278e37f3713cc7a83261aae7574b234ae90e7f534a",
+        "file_count": 112,
+        "uncompressed_bytes": 6430351,
+        "lfs_pointer_files": [],
+        "submodule_config_present": false
+      },
+      "presentation_checks": [
+        {
+          "index": 1,
+          "kind": "link",
+          "url": "https://docs.google.com/presentation/d/1lH4IL1Q9-ro73zTBJT32GJAOLuaKA75NMyL3HAzg1Ys/edit?usp=sharing",
+          "http_status": 200,
+          "public_access": "opened_without_sign_in",
+          "resource_type": "slides",
+          "page_title": "Presentation - Google Slides"
+        },
+        {
+          "index": 1,
+          "kind": "upload",
+          "url": "https://drive.google.com/open?id=1X5h2yvMRw4Uje7ycUazN4IRzYu_qCVtM",
+          "http_status": 200,
+          "public_access": "sign_in_required",
+          "resource_type": "presentation",
+          "page_title": "Google Drive: Sign-in"
+        }
+      ],
+      "saved_presentation": {
+        "source_url": "https://docs.google.com/presentation/d/1lH4IL1Q9-ro73zTBJT32GJAOLuaKA75NMyL3HAzg1Ys/edit?usp=sharing",
+        "captured_at_utc": "2026-11-05T09:37:40+00:00",
+        "publication_permission": "pending_confirmation",
+        "pdf": {
+          "file_name": "presentation.pdf",
+          "bytes": 1702253,
+          "sha256": "d7b7063054e85dae4652386af6242ec8282b6b5a62bef2af7632a569ed637f61",
+          "method": "Google Slides PDF export",
+          "pages": 12
+        },
+        "powerpoint": {
+          "file_name": "presentation.pptx",
+          "bytes": 3155452,
+          "sha256": "2bce62be9f82e402d37344fd38e59e384fbbd6bffd90bbcb0cbb0d30d5e757b4",
+          "method": "Google Slides PowerPoint export",
+          "storage": "project_folder"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "team": "Air Apparent",
+      "slug": "air-apparent",
+      "description": "An ETABS-connected workflow that calculates ASCE 7 horizontal MWFRS pressures, classifies model objects into exposure groups, and applies high definition wind pressures.",
+      "submitted_repository_url": "https://github.com/Forell-Elsesser/air-apparent",
+      "repository_url": "https://github.com/Forell-Elsesser/air-apparent",
+      "full_name": "Forell-Elsesser/air-apparent",
+      "access": "public",
+      "public_http_status": 200,
+      "default_branch": "main",
+      "checked_commit": "709a51113ca379cd93fc5b332e486ca0a8efe060",
+      "commit_url": "https://github.com/Forell-Elsesser/air-apparent/commit/709a51113ca379cd93fc5b332e486ca0a8efe060",
+      "license_spdx": "MIT",
+      "license_path": "LICENSE",
+      "license_url": "https://github.com/Forell-Elsesser/air-apparent/blob/709a51113ca379cd93fc5b332e486ca0a8efe060/LICENSE",
+      "license_note": "Full root LICENSE content read directly, standard MIT grant with copyright 2026 Forell | Elsesser. Preserve copyright and permission notice with the snapshot.",
+      "readme_note": "README explicitly identifies MIT and agrees with LICENSE.",
+      "license_evidence_urls": [
+        "https://github.com/Forell-Elsesser/air-apparent/blob/main/LICENSE",
+        "https://github.com/Forell-Elsesser/air-apparent/blob/main/README.md"
+      ],
+      "preservation_status": "source_copied",
+      "presentation_url": "https://docs.google.com/presentation/d/1GUsn5bnAurwZq25d2Pb4FX2rE3pfn45HZwiqpMGyGto/edit?usp=sharing",
+      "presentation_upload_url": null,
+      "checked_at_utc": "2026-11-05T09:21:54+00:00",
+      "snapshot": {
+        "source_path": "source/",
+        "archive_url": "https://codeload.github.com/Forell-Elsesser/air-apparent/zip/709a51113ca379cd93fc5b332e486ca0a8efe060",
+        "archive_sha256": "9f2382158afbd21549388784c4d7848c02e39976293cc84d00048e406ebdc643",
+        "file_count": 78,
+        "uncompressed_bytes": 8208145,
+        "lfs_pointer_files": [],
+        "submodule_config_present": false
+      },
+      "presentation_checks": [
+        {
+          "index": 2,
+          "kind": "link",
+          "url": "https://docs.google.com/presentation/d/1GUsn5bnAurwZq25d2Pb4FX2rE3pfn45HZwiqpMGyGto/edit?usp=sharing",
+          "http_status": 200,
+          "public_access": "opened_without_sign_in",
+          "resource_type": "slides",
+          "page_title": "NCSEA Hackathon 2026 | Air Apparent - Google Slides"
+        }
+      ],
+      "saved_presentation": {
+        "source_url": "https://docs.google.com/presentation/d/1GUsn5bnAurwZq25d2Pb4FX2rE3pfn45HZwiqpMGyGto/edit?usp=sharing",
+        "captured_at_utc": "2026-11-05T09:37:40+00:00",
+        "publication_permission": "pending_confirmation",
+        "pdf": {
+          "file_name": "presentation.pdf",
+          "bytes": 2469357,
+          "sha256": "5a30270ea21540a3e174ac388d8fcc8ffd94a7b82e79677c88226265235d7bdc",
+          "method": "Google Slides PDF export",
+          "pages": 16
+        },
+        "powerpoint": {
+          "file_name": "presentation.pptx",
+          "bytes": 6812548,
+          "sha256": "8a8c9168d1644837ada8950e609e414174f472c97fe0413a796c6e381c2b52c5",
+          "method": "Google Slides PowerPoint export",
+          "storage": "project_folder"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "team": "Bailout",
+      "slug": "bailout",
+      "description": "Value engineering is Jenga with a real building. Bailout rates every beam and column like a bond (AAA to D) by how hard it's working. Pull members to save steel, watch the load reroute and ratings drop, and see the market crash when the load path to ground is gone. In buildings, there's no bailout.",
+      "submitted_repository_url": "https://github.com/GIGAVAL/bailout",
+      "repository_url": "https://github.com/GIGAVAL/bailout",
+      "full_name": "GIGAVAL/bailout",
+      "access": "public",
+      "public_http_status": 200,
+      "default_branch": "main",
+      "checked_commit": "248bbef6e4cae01cfc271be0c62226301eba0cf4",
+      "commit_url": "https://github.com/GIGAVAL/bailout/commit/248bbef6e4cae01cfc271be0c62226301eba0cf4",
+      "license_spdx": null,
+      "license_path": null,
+      "license_url": null,
+      "license_note": "Recursive default-branch tree inspected (98 entries, complete). No project LICENSE/COPYING/COPYRIGHT/NOTICE file found.",
+      "readme_note": "Root README read in full and contains no explicit project license or redistribution grant.",
+      "license_evidence_urls": [
+        "https://api.github.com/repos/GIGAVAL/bailout/git/trees/main?recursive=1",
+        "https://github.com/GIGAVAL/bailout/blob/main/README.md"
+      ],
+      "preservation_status": "permission_needed",
+      "presentation_url": "https://no-bailout-buildings.lovable.app",
+      "presentation_upload_url": "https://drive.google.com/open?id=1hC36dTQWwYAYXd4GLD9te2y7MHzYH2vh",
+      "checked_at_utc": "2026-11-05T09:21:54+00:00",
+      "snapshot": null,
+      "presentation_checks": [
+        {
+          "index": 3,
+          "kind": "link",
+          "url": "https://no-bailout-buildings.lovable.app",
+          "http_status": 200,
+          "public_access": "opened_without_sign_in",
+          "resource_type": "live_demo",
+          "page_title": "Bailout — In buildings, there's no bailout."
+        },
+        {
+          "index": 3,
+          "kind": "upload",
+          "url": "https://drive.google.com/open?id=1hC36dTQWwYAYXd4GLD9te2y7MHzYH2vh",
+          "http_status": 200,
+          "public_access": "sign_in_required",
+          "resource_type": "presentation",
+          "page_title": "Google Drive: Sign-in"
+        }
+      ],
+      "saved_presentation": null
+    },
+    {
+      "index": 4,
+      "team": "Scan2Plan",
+      "slug": "scan2plan",
+      "description": "No tape measure marathon: phone LiDAR scans into scalable floor plans",
+      "submitted_repository_url": "https://github.com/knt1212/HackathonNCSEA2026",
+      "repository_url": "https://github.com/knt1212/HackathonNCSEA2026",
+      "full_name": null,
+      "access": "unavailable_publicly",
+      "public_http_status": 404,
+      "default_branch": null,
+      "checked_commit": null,
+      "commit_url": null,
+      "license_spdx": null,
+      "license_path": null,
+      "license_url": null,
+      "license_note": "GitHub public API returned 404 Not Found at https://api.github.com/repos/knt1212/HackathonNCSEA2026. This does not distinguish a private repository from deletion or an incorrect URL; license could not be inspected.",
+      "readme_note": "README unavailable publicly; no license conclusion possible.",
+      "license_evidence_urls": [
+        "https://api.github.com/repos/knt1212/HackathonNCSEA2026"
+      ],
+      "preservation_status": "access_needed",
+      "presentation_url": "https://wjeonline-my.sharepoint.com/:p:/g/personal/kkea_wje_com/IQBnsbpzV2s5TrdfTNiT5ryfAXswj9nLtU_qeplr1-2t6EM?rtime=IzNVqIE030g",
+      "presentation_upload_url": "https://drive.google.com/open?id=1SbElZN_YvMgXEX9Lgrio6PtIqqq2XxU8",
+      "checked_at_utc": "2026-11-05T09:21:54+00:00",
+      "snapshot": null,
+      "presentation_checks": [
+        {
+          "index": 4,
+          "kind": "link",
+          "url": "https://wjeonline-my.sharepoint.com/:p:/g/personal/kkea_wje_com/IQBnsbpzV2s5TrdfTNiT5ryfAXswj9nLtU_qeplr1-2t6EM?rtime=IzNVqIE030g",
+          "http_status": 200,
+          "public_access": "sign_in_required",
+          "resource_type": "presentation",
+          "page_title": "Sign in to your account"
+        },
+        {
+          "index": 4,
+          "kind": "upload",
+          "url": "https://drive.google.com/open?id=1SbElZN_YvMgXEX9Lgrio6PtIqqq2XxU8",
+          "http_status": 200,
+          "public_access": "sign_in_required",
+          "resource_type": "presentation",
+          "page_title": "Google Drive: Sign-in"
+        }
+      ],
+      "saved_presentation": null
+    },
+    {
+      "index": 5,
+      "team": "Shear Wall Design Optimization",
+      "slug": "shear-wall-design-optimization",
+      "description": "Optimize shear wall locations in a building, then run coupling beam analysis",
+      "submitted_repository_url": "https://github.com/yahtrhee50-ship-it/2026_NCESA_HACKATHON",
+      "repository_url": "https://github.com/yahtrhee50-ship-it/2026_NCESA_HACKATHON",
+      "full_name": null,
+      "access": "unavailable_publicly",
+      "public_http_status": 404,
+      "default_branch": null,
+      "checked_commit": null,
+      "commit_url": null,
+      "license_spdx": null,
+      "license_path": null,
+      "license_url": null,
+      "license_note": "GitHub public API returned 404 Not Found at https://api.github.com/repos/yahtrhee50-ship-it/2026_NCESA_HACKATHON. This does not distinguish a private repository from deletion or an incorrect URL; license could not be inspected.",
+      "readme_note": "README unavailable publicly; no license conclusion possible.",
+      "license_evidence_urls": [
+        "https://api.github.com/repos/yahtrhee50-ship-it/2026_NCESA_HACKATHON"
+      ],
+      "preservation_status": "access_needed",
+      "presentation_url": null,
+      "presentation_upload_url": "https://drive.google.com/open?id=10WI5zajLz70cKrlH1LABgU-jXlISsqQ-",
+      "checked_at_utc": "2026-11-05T09:21:54+00:00",
+      "snapshot": null,
+      "presentation_checks": [
+        {
+          "index": 5,
+          "kind": "upload",
+          "url": "https://drive.google.com/open?id=10WI5zajLz70cKrlH1LABgU-jXlISsqQ-",
+          "http_status": 200,
+          "public_access": "sign_in_required",
+          "resource_type": "presentation",
+          "page_title": "Google Drive: Sign-in"
+        }
+      ],
+      "saved_presentation": null
+    },
+    {
+      "index": 6,
+      "team": "the SWOOPs",
+      "slug": "the-swoops",
+      "description": "A structural optimization tool for a tall building structure with a concrete shear wall and steel outrigger lateral system.",
+      "submitted_repository_url": "https://github.com/shearload/se-hackathon-point-tower",
+      "repository_url": "https://github.com/shearload/se-hackathon-point-tower",
+      "full_name": "shearload/se-hackathon-point-tower",
+      "access": "public",
+      "public_http_status": 200,
+      "default_branch": "main",
+      "checked_commit": "bec9ad5e14c3a8ec682585c1cf8247ecd7f72045",
+      "commit_url": "https://github.com/shearload/se-hackathon-point-tower/commit/bec9ad5e14c3a8ec682585c1cf8247ecd7f72045",
+      "license_spdx": null,
+      "license_path": null,
+      "license_url": null,
+      "license_note": "Recursive default-branch tree inspected (168 entries, complete). No project-wide license found. TowerFloorplateViewer/Web/THREE-LICENSE.txt contains MIT terms for Copyright 2010-2026 Three.js Authors, which covers that dependency.",
+      "readme_note": "Root README read in full and contains no explicit project license or redistribution grant.",
+      "license_evidence_urls": [
+        "https://github.com/shearload/se-hackathon-point-tower/blob/main/TowerFloorplateViewer/Web/THREE-LICENSE.txt",
+        "https://github.com/shearload/se-hackathon-point-tower/blob/main/README.md"
+      ],
+      "preservation_status": "permission_needed",
+      "presentation_url": "https://thorntontomasetti-my.sharepoint.com/:p:/p/atsang/IQBeBSXOsuW5RqjJq88v5E7gAWoOS_OtevfGsy1Vjb6D-w0?e=Zd97AT",
+      "presentation_upload_url": "https://drive.google.com/open?id=1pJ5sfbAz0FXZbk2s0LHabVHAsp5c7748",
+      "checked_at_utc": "2026-11-05T09:21:54+00:00",
+      "snapshot": null,
+      "presentation_checks": [
+        {
+          "index": 6,
+          "kind": "link",
+          "url": "https://thorntontomasetti-my.sharepoint.com/:p:/p/atsang/IQBeBSXOsuW5RqjJq88v5E7gAWoOS_OtevfGsy1Vjb6D-w0?e=Zd97AT",
+          "http_status": 200,
+          "public_access": "sign_in_required",
+          "resource_type": "presentation",
+          "page_title": "Sign in to your account"
+        },
+        {
+          "index": 6,
+          "kind": "upload",
+          "url": "https://drive.google.com/open?id=1pJ5sfbAz0FXZbk2s0LHabVHAsp5c7748",
+          "http_status": 200,
+          "public_access": "sign_in_required",
+          "resource_type": "presentation",
+          "page_title": "Google Drive: Sign-in"
+        }
+      ],
+      "saved_presentation": null
+    },
+    {
+      "index": 7,
+      "team": "Bones",
+      "slug": "bones",
+      "description": "The Concept Design Dashboard is an early-stage decision-support tool for structural engineers. Starting from a hand sketch of the floor plan, it interprets the geometry and generates a three-dimensional building model. Engineers then supplement this model with site and building code parameters, and the tool performs preliminary gravity and lateral system sizing in real time. The result is a side-by-side comparison of candidate structural systems, presented in an interactive dashboard with an overall performance score and a decision matrix, giving the design team and client a clear, evidence-based foundation for early engineering decisions.",
+      "submitted_repository_url": "https://github.com/xmontoya-pe/2026-NCSEA-Hackathon-mm",
+      "repository_url": "https://github.com/xmontoya-pe/2026-NCSEA-Hackathon-MM",
+      "full_name": "xmontoya-pe/2026-NCSEA-Hackathon-MM",
+      "access": "public",
+      "public_http_status": 200,
+      "default_branch": "main",
+      "checked_commit": "9e667c8af9d3ccb954430d9e9290405d2f9cfa9c",
+      "commit_url": "https://github.com/xmontoya-pe/2026-NCSEA-Hackathon-MM/commit/9e667c8af9d3ccb954430d9e9290405d2f9cfa9c",
+      "license_spdx": null,
+      "license_path": null,
+      "license_url": null,
+      "license_note": "Recursive default-branch tree inspected (146 entries, complete). No project LICENSE/COPYING/COPYRIGHT/NOTICE file found.",
+      "readme_note": "Root README read in full and contains no explicit project license or redistribution grant.",
+      "license_evidence_urls": [
+        "https://api.github.com/repos/xmontoya-pe/2026-NCSEA-Hackathon-MM/git/trees/main?recursive=1",
+        "https://github.com/xmontoya-pe/2026-NCSEA-Hackathon-MM/blob/main/README.md"
+      ],
+      "preservation_status": "permission_needed",
+      "presentation_url": "https://martinmartin-my.sharepoint.com/:p:/r/personal/ahelmes_martinmartin_com/Documents/Desktop/Technology/Hackathon%202026/Bones%20%E2%80%94%20from%20sketch%20to%20structure.pptx?d=w72119cd8ac434dd0a4684adac241aedc&csf=1&web=1&e=b0VJaE",
+      "presentation_upload_url": "https://drive.google.com/open?id=1HLYv_khycbzC0KMiKZ49WM3UmiBjJNXd",
+      "checked_at_utc": "2026-11-05T09:21:54+00:00",
+      "snapshot": null,
+      "presentation_checks": [
+        {
+          "index": 7,
+          "kind": "link",
+          "url": "https://martinmartin-my.sharepoint.com/:p:/r/personal/ahelmes_martinmartin_com/Documents/Desktop/Technology/Hackathon%202026/Bones%20%E2%80%94%20from%20sketch%20to%20structure.pptx?d=w72119cd8ac434dd0a4684adac241aedc&csf=1&web=1&e=b0VJaE",
+          "http_status": 200,
+          "public_access": "sign_in_required",
+          "resource_type": "presentation",
+          "page_title": "Sign in to your account"
+        },
+        {
+          "index": 7,
+          "kind": "upload",
+          "url": "https://drive.google.com/open?id=1HLYv_khycbzC0KMiKZ49WM3UmiBjJNXd",
+          "http_status": 200,
+          "public_access": "sign_in_required",
+          "resource_type": "presentation",
+          "page_title": "Google Drive: Sign-in"
+        }
+      ],
+      "saved_presentation": null
+    },
+    {
+      "index": 8,
+      "team": "keepTABS",
+      "slug": "keeptabs",
+      "description": "Visual interface for reviewing changes between two model versions. There is also an in-platform and Excel workbook output to document the changes after each revision.",
+      "submitted_repository_url": "https://github.com/thomasjlittle/keepTABS",
+      "repository_url": "https://github.com/thomasjlittle/keepTABS",
+      "full_name": "thomasjlittle/keepTABS",
+      "access": "public",
+      "public_http_status": 200,
+      "default_branch": "main",
+      "checked_commit": "72efb8c6a137e94ed36ac07ca3875764a0917571",
+      "commit_url": "https://github.com/thomasjlittle/keepTABS/commit/72efb8c6a137e94ed36ac07ca3875764a0917571",
+      "license_spdx": null,
+      "license_path": null,
+      "license_url": null,
+      "license_note": "No repository-wide license identified. The complete main-branch file tree contains no license, copyright, copying, notice, or terms file. The three READMEs and frontend/package.json contain no explicit project license grant.",
+      "readme_note": "The root README provides setup and usage instructions but no project license terms. Its statement that included models are approved hackathon models does not establish a general code redistribution license.",
+      "license_evidence_urls": [
+        "https://api.github.com/repos/thomasjlittle/keepTABS",
+        "https://api.github.com/repos/thomasjlittle/keepTABS/git/trees/main?recursive=1",
+        "https://github.com/thomasjlittle/keepTABS/blob/main/README.md",
+        "https://github.com/thomasjlittle/keepTABS/blob/main/frontend/package.json"
+      ],
+      "preservation_status": "permission_needed",
+      "presentation_url": "https://docs.google.com/presentation/d/1ygsQH5BRdMV8OjR3bXPxXQzpCrujdjB-TfQyJhwvOJE/edit?slide=id.h4f9f2eaec2351fae_3_59#slide=id.h4f9f2eaec2351fae_3_59",
+      "presentation_upload_url": "https://drive.google.com/open?id=1D0mzk3IqFuuPCpsaweovO4ITiCqijp0i",
+      "checked_at_utc": "2026-11-05T09:21:54+00:00",
+      "snapshot": null,
+      "presentation_checks": [
+        {
+          "index": 8,
+          "kind": "link",
+          "url": "https://docs.google.com/presentation/d/1ygsQH5BRdMV8OjR3bXPxXQzpCrujdjB-TfQyJhwvOJE/edit?slide=id.h4f9f2eaec2351fae_3_59#slide=id.h4f9f2eaec2351fae_3_59",
+          "http_status": 200,
+          "public_access": "opened_without_sign_in",
+          "resource_type": "slides",
+          "page_title": "keepTABS - Google Slides"
+        },
+        {
+          "index": 8,
+          "kind": "upload",
+          "url": "https://drive.google.com/open?id=1D0mzk3IqFuuPCpsaweovO4ITiCqijp0i",
+          "http_status": 200,
+          "public_access": "sign_in_required",
+          "resource_type": "presentation",
+          "page_title": "Google Drive: Sign-in"
+        }
+      ],
+      "saved_presentation": {
+        "source_url": "https://docs.google.com/presentation/d/1ygsQH5BRdMV8OjR3bXPxXQzpCrujdjB-TfQyJhwvOJE/edit?slide=id.h4f9f2eaec2351fae_3_59#slide=id.h4f9f2eaec2351fae_3_59",
+        "captured_at_utc": "2026-11-05T09:37:40+00:00",
+        "publication_permission": "pending_confirmation",
+        "pdf": {
+          "file_name": "presentation.pdf",
+          "bytes": 515486,
+          "sha256": "14a0ad2ca84c9f9a938ebb5db84ca9b1c0d8a9b0e215f2d401d403276a6e08bf",
+          "method": "Google Slides PDF export",
+          "pages": 7
+        },
+        "powerpoint": {
+          "file_name": "presentation.pptx",
+          "bytes": 752078,
+          "sha256": "5c9b904fc3d554ed592b22179e6c7666c8e9d9185ae2ea0e61c80df1db18e4d1",
+          "method": "Google Slides PowerPoint export",
+          "storage": "project_folder"
+        }
+      }
+    },
+    {
+      "index": 9,
+      "team": "AruCurate Measurement",
+      "slug": "arucurate-measurement",
+      "description": "Create a web interface that allows users to upload a photo with an ArUco marker which enables them to take length and area measurements of the co-planar object of interest.",
+      "submitted_repository_url": "https://github.com/dgasparr/Table1Repo/tree/main",
+      "repository_url": "https://github.com/dgasparr/Table1Repo",
+      "full_name": "dgasparr/Table1Repo",
+      "access": "public",
+      "public_http_status": 200,
+      "default_branch": "main",
+      "checked_commit": "dbd2428b81cfd52cdabd37b5ae4af84438bed410",
+      "commit_url": "https://github.com/dgasparr/Table1Repo/commit/dbd2428b81cfd52cdabd37b5ae4af84438bed410",
+      "license_spdx": null,
+      "license_path": null,
+      "license_url": null,
+      "license_note": "No repository-wide license identified in the complete file tree, plan/README.md, or pyproject.toml. The submitted /tree/main URL resolves to this repository's main branch.",
+      "readme_note": "The repository has no root README. plan/README.md is a team playbook with installation steps and internal contribution directions, with no explicit project license grant.",
+      "license_evidence_urls": [
+        "https://api.github.com/repos/dgasparr/Table1Repo",
+        "https://api.github.com/repos/dgasparr/Table1Repo/git/trees/main?recursive=1",
+        "https://github.com/dgasparr/Table1Repo/blob/main/plan/README.md",
+        "https://github.com/dgasparr/Table1Repo/blob/main/pyproject.toml"
+      ],
+      "preservation_status": "permission_needed",
+      "presentation_url": "https://docs.google.com/presentation/d/1YSxHqcRn8u89Xd7RcLcb1sqIy1H_UKdkQ5M2hZ-kdns/edit?usp=sharing",
+      "presentation_upload_url": "https://drive.google.com/open?id=1IKPnV7MQgKki4o3nU1C5vU6AasArsCyu",
+      "checked_at_utc": "2026-11-05T09:21:54+00:00",
+      "snapshot": null,
+      "presentation_checks": [
+        {
+          "index": 9,
+          "kind": "link",
+          "url": "https://docs.google.com/presentation/d/1YSxHqcRn8u89Xd7RcLcb1sqIy1H_UKdkQ5M2hZ-kdns/edit?usp=sharing",
+          "http_status": 200,
+          "public_access": "opened_without_sign_in",
+          "resource_type": "slides",
+          "page_title": "Site Photo Measure – Hackathon Pitch - Google Slides"
+        },
+        {
+          "index": 9,
+          "kind": "upload",
+          "url": "https://drive.google.com/open?id=1IKPnV7MQgKki4o3nU1C5vU6AasArsCyu",
+          "http_status": 200,
+          "public_access": "sign_in_required",
+          "resource_type": "presentation",
+          "page_title": "Google Drive: Sign-in"
+        }
+      ],
+      "saved_presentation": {
+        "source_url": "https://docs.google.com/presentation/d/1YSxHqcRn8u89Xd7RcLcb1sqIy1H_UKdkQ5M2hZ-kdns/edit?usp=sharing",
+        "captured_at_utc": "2026-11-05T09:37:40+00:00",
+        "publication_permission": "pending_confirmation",
+        "pdf": {
+          "file_name": "presentation.pdf",
+          "bytes": 1267513,
+          "sha256": "aee86dddb68469f7543006743acb7bf0d6c0a2176658af19247115bcd6b6b667",
+          "method": "Google Slides PDF export",
+          "pages": 10
+        },
+        "powerpoint": {
+          "file_name": "presentation.pptx",
+          "bytes": 6977701,
+          "sha256": "592e713ea5d2d3256b57fa997946e093c2dd1f3084f6ce67bb52f84d553d9e2a",
+          "method": "Google Slides PowerPoint export",
+          "storage": "project_folder"
+        }
+      }
+    },
+    {
+      "index": 10,
+      "team": "Connection Grouper",
+      "slug": "connection-grouper",
+      "description": "Automate connection design. Just upload a pdf structural drawing then it spits out a connection map with joints that are similar grouped together. The actual detail and calculations will be designed individually as a group or via a call to an API like SkyCiv.",
+      "submitted_repository_url": "https://github.com/donliu26/connection_grouper",
+      "repository_url": "https://github.com/donliu26/connection_grouper",
+      "full_name": "donliu26/connection_grouper",
+      "access": "public",
+      "public_http_status": 200,
+      "default_branch": "main",
+      "checked_commit": "dff5ff79f126475f034293604b43de3f5f19769f",
+      "commit_url": "https://github.com/donliu26/connection_grouper/commit/dff5ff79f126475f034293604b43de3f5f19769f",
+      "license_spdx": null,
+      "license_path": null,
+      "license_url": null,
+      "license_note": "No repository-wide license identified in the complete file tree or README.md.",
+      "readme_note": "README.md contains installation, usage, and engineering-review instructions with no explicit project license grant.",
+      "license_evidence_urls": [
+        "https://api.github.com/repos/donliu26/connection_grouper",
+        "https://api.github.com/repos/donliu26/connection_grouper/git/trees/main?recursive=1",
+        "https://github.com/donliu26/connection_grouper/blob/main/README.md"
+      ],
+      "preservation_status": "permission_needed",
+      "presentation_url": "https://drive.google.com/file/d/1B_ZilCCXhnyedRqRSuHahHbt6_MaLspx/view?usp=sharing",
+      "presentation_upload_url": null,
+      "checked_at_utc": "2026-11-05T09:21:54+00:00",
+      "snapshot": null,
+      "presentation_checks": [
+        {
+          "index": 10,
+          "kind": "link",
+          "url": "https://drive.google.com/file/d/1B_ZilCCXhnyedRqRSuHahHbt6_MaLspx/view?usp=sharing",
+          "http_status": 200,
+          "public_access": "opened_without_sign_in",
+          "resource_type": "video",
+          "page_title": "screen-recording-2026-10-28-07_14.webm - Google Drive"
+        }
+      ],
+      "saved_presentation": {
+        "source_url": "https://drive.google.com/file/d/1B_ZilCCXhnyedRqRSuHahHbt6_MaLspx/view?usp=sharing",
+        "captured_at_utc": "2026-11-05T09:37:40+00:00",
+        "publication_permission": "pending_confirmation",
+        "video": {
+          "file_name": "presentation.webm",
+          "bytes": 13461272,
+          "sha256": "1b5a9b9048bd9e86ec11c879d417f2b89582f9d4d32880e1d6dbbc37a4e143f7",
+          "method": "Original video downloaded from Drive"
+        }
+      }
+    },
+    {
+      "index": 11,
+      "team": "Build Craft",
+      "slug": "build-craft",
+      "description": "BuildCraft is a browser game where kids play the client on a building project. Each site on a 3D claymation island comes with a budget, a type of soil and a year of weather. Every feature you pick costs money. Then the year plays out: storms, floods, earthquakes and blackouts test your building while people move in and show how they feel. At the end you get a report card from A+ to F, and a C or better unlocks the next site.\n\nMission: Help kids see that every building is a series of tradeoffs, and that smart choices made up front keep people safe when the weather turns.",
+      "submitted_repository_url": "https://github.com/amourougassamy/BuildCraft",
+      "repository_url": "https://github.com/amourougassamy/BuildCraft",
+      "full_name": "amourougassamy/BuildCraft",
+      "access": "public",
+      "public_http_status": 200,
+      "default_branch": "main",
+      "checked_commit": "25a69e44ca8635790036cabff40798a6de6a97e3",
+      "commit_url": "https://github.com/amourougassamy/BuildCraft/commit/25a69e44ca8635790036cabff40798a6de6a97e3",
+      "license_spdx": "Apache-2.0",
+      "license_path": "LICENSE",
+      "license_url": "https://github.com/amourougassamy/BuildCraft/blob/25a69e44ca8635790036cabff40798a6de6a97e3/LICENSE",
+      "license_note": "Verified full Apache License 2.0 text in the root LICENSE, including reproduction and redistribution grants and retention obligations. Verified the separate full MIT license for vendored three.js in master-v1/vendor/three-LICENSE. Both files exactly match the downloaded archive at 25a69e44ca8635790036cabff40798a6de6a97e3. Keep LICENSE, existing copyright and attribution notices, and the three.js MIT notice. Mark modified files if code is changed.",
+      "readme_note": "Root README gives usage and contribution guidance. The repository-wide license is established by the LICENSE file. The complete file tree also contains master-v1/vendor/three-LICENSE, verified as MIT for three.js authors.",
+      "license_evidence_urls": [
+        "https://api.github.com/repos/amourougassamy/BuildCraft",
+        "https://github.com/amourougassamy/BuildCraft/blob/25a69e44ca8635790036cabff40798a6de6a97e3/LICENSE",
+        "https://github.com/amourougassamy/BuildCraft/blob/25a69e44ca8635790036cabff40798a6de6a97e3/master-v1/vendor/three-LICENSE",
+        "https://github.com/amourougassamy/BuildCraft/blob/25a69e44ca8635790036cabff40798a6de6a97e3/README.md"
+      ],
+      "preservation_status": "source_copied",
+      "presentation_url": "https://docs.google.com/presentation/d/1ErYDnNE8XGZjK9aeSssKFHTT29CpXJAd8ZmSocxkiVQ/edit?usp=sharing",
+      "presentation_upload_url": "https://drive.google.com/open?id=1h427co_Qw_-frJOZ3-F7xG7oxbuMjAWo",
+      "checked_at_utc": "2026-11-05T09:21:54+00:00",
+      "snapshot": {
+        "source_path": "source/",
+        "archive_url": "https://codeload.github.com/amourougassamy/BuildCraft/zip/25a69e44ca8635790036cabff40798a6de6a97e3",
+        "archive_sha256": "bd9ded24cd1fd9d76ede8666fa253fc610db71cc2a7df2925fccbd1d9f6df15c",
+        "file_count": 194,
+        "uncompressed_bytes": 2985254,
+        "lfs_pointer_files": [],
+        "submodule_config_present": false
+      },
+      "presentation_checks": [
+        {
+          "index": 11,
+          "kind": "link",
+          "url": "https://docs.google.com/presentation/d/1ErYDnNE8XGZjK9aeSssKFHTT29CpXJAd8ZmSocxkiVQ/edit?usp=sharing",
+          "http_status": 200,
+          "public_access": "opened_without_sign_in",
+          "resource_type": "slides",
+          "page_title": "BuildCraft - Google Slides"
+        },
+        {
+          "index": 11,
+          "kind": "upload",
+          "url": "https://drive.google.com/open?id=1h427co_Qw_-frJOZ3-F7xG7oxbuMjAWo",
+          "http_status": 200,
+          "public_access": "sign_in_required",
+          "resource_type": "presentation",
+          "page_title": "Google Drive: Sign-in"
+        }
+      ],
+      "saved_presentation": {
+        "source_url": "https://docs.google.com/presentation/d/1ErYDnNE8XGZjK9aeSssKFHTT29CpXJAd8ZmSocxkiVQ/edit?usp=sharing",
+        "captured_at_utc": "2026-11-05T09:37:40+00:00",
+        "publication_permission": "pending_confirmation",
+        "pdf": {
+          "file_name": "presentation.pdf",
+          "bytes": 3260116,
+          "sha256": "9a702becd17aff553c698f6e7f93ecc600c69b5c20d8fb92809424f9ae8d967f",
+          "method": "Google Slides PDF export",
+          "pages": 6
+        },
+        "powerpoint": {
+          "file_name": "presentation.pptx",
+          "bytes": 5843020,
+          "sha256": "a7b62b09edc0f97b1407abf1145ca5d01eab6970444779e286b06dbc065ab798",
+          "method": "Google Slides PowerPoint export",
+          "storage": "project_folder"
+        }
+      }
+    },
+    {
+      "index": 12,
+      "team": "Sketch2Frame",
+      "slug": "sketch2frame",
+      "description": "Convert pdf drawings to Risa 3D models",
+      "submitted_repository_url": "https://github.com/khkusakabe/BMTR-sketch-to-risa",
+      "repository_url": "https://github.com/khkusakabe/BMTR-sketch-to-risa",
+      "full_name": "khkusakabe/BMTR-sketch-to-risa",
+      "access": "public",
+      "public_http_status": 200,
+      "default_branch": "main",
+      "checked_commit": "52e7957e96bbb32657dc7fa0df9be7d012e0b941",
+      "commit_url": "https://github.com/khkusakabe/BMTR-sketch-to-risa/commit/52e7957e96bbb32657dc7fa0df9be7d012e0b941",
+      "license_spdx": null,
+      "license_path": null,
+      "license_url": null,
+      "license_note": "No repository-wide license identified in the complete file tree or five READMEs. The root README attributes Apache 2.0 to the PDF.js dependency only.",
+      "readme_note": "The root README invites issues, forks, and pull requests but supplies no general project license grant. Its Apache 2.0 reference is specifically for PDF.js 3.11.174.",
+      "license_evidence_urls": [
+        "https://api.github.com/repos/khkusakabe/BMTR-sketch-to-risa",
+        "https://api.github.com/repos/khkusakabe/BMTR-sketch-to-risa/git/trees/main?recursive=1",
+        "https://github.com/khkusakabe/BMTR-sketch-to-risa/blob/main/README.md"
+      ],
+      "preservation_status": "permission_needed",
+      "presentation_url": "https://tkjstructuralengineering-my.sharepoint.com/:p:/g/personal/austin_tkjse_com/IQBIiXP6AWWjQr1xkGzyOr03ARfCZ-CXRrdCJB6GiWJPDsI?e=0d6F6A",
+      "presentation_upload_url": "https://drive.google.com/open?id=1hj3HzylhDQAeV5AdPXndzU-rpLNb2xi3",
+      "checked_at_utc": "2026-11-05T09:21:54+00:00",
+      "snapshot": null,
+      "presentation_checks": [
+        {
+          "index": 12,
+          "kind": "link",
+          "url": "https://tkjstructuralengineering-my.sharepoint.com/:p:/g/personal/austin_tkjse_com/IQBIiXP6AWWjQr1xkGzyOr03ARfCZ-CXRrdCJB6GiWJPDsI?e=0d6F6A",
+          "http_status": 200,
+          "public_access": "sign_in_required",
+          "resource_type": "presentation",
+          "page_title": "Sign in to your account"
+        },
+        {
+          "index": 12,
+          "kind": "upload",
+          "url": "https://drive.google.com/open?id=1hj3HzylhDQAeV5AdPXndzU-rpLNb2xi3",
+          "http_status": 200,
+          "public_access": "sign_in_required",
+          "resource_type": "presentation",
+          "page_title": "Google Drive: Sign-in"
+        }
+      ],
+      "saved_presentation": null
+    },
+    {
+      "index": 13,
+      "team": "BigDelta",
+      "slug": "bigdelta",
+      "description": "Organizes packages, compares revisions, and tracks the documents affected by change",
+      "submitted_repository_url": "https://github.com/Jean-PaulJr/BigDelta#start-on-windows",
+      "repository_url": "https://github.com/Jean-PaulJr/BigDelta",
+      "full_name": "Jean-PaulJr/BigDelta",
+      "access": "public",
+      "public_http_status": 200,
+      "default_branch": "main",
+      "checked_commit": "41a02faaab5cbf5684af72230971979fdc0d4bb1",
+      "commit_url": "https://github.com/Jean-PaulJr/BigDelta/commit/41a02faaab5cbf5684af72230971979fdc0d4bb1",
+      "license_spdx": null,
+      "license_path": null,
+      "license_url": null,
+      "license_note": "No repository-wide license identified in the complete file tree, READMEs, pyproject.toml, or SOURCES.md. SOURCES.md lists licenses of external dependencies and states application code and logo are original, without granting a license to the application itself.",
+      "readme_note": "The submitted #start-on-windows fragment is a README anchor. SOURCES.md covers dependency attribution, including a specific direction to review PyMuPDF terms for distributing a derivative application.",
+      "license_evidence_urls": [
+        "https://api.github.com/repos/Jean-PaulJr/BigDelta",
+        "https://api.github.com/repos/Jean-PaulJr/BigDelta/git/trees/main?recursive=1",
+        "https://github.com/Jean-PaulJr/BigDelta/blob/main/README.md",
+        "https://github.com/Jean-PaulJr/BigDelta/blob/main/SOURCES.md",
+        "https://github.com/Jean-PaulJr/BigDelta/blob/main/pyproject.toml"
+      ],
+      "preservation_status": "permission_needed",
+      "presentation_url": "https://aectechevent.slack.com/files/U0CDELWS4TS/F0CCJFBMQGM/bigdelta_hackathon_final.pptx",
+      "presentation_upload_url": "https://drive.google.com/open?id=1CeWDhg7P4pc_Yw-jlwXwpK_RIZvAD3Bz",
+      "checked_at_utc": "2026-11-05T09:21:54+00:00",
+      "snapshot": null,
+      "presentation_checks": [
+        {
+          "index": 13,
+          "kind": "link",
+          "url": "https://aectechevent.slack.com/files/U0CDELWS4TS/F0CCJFBMQGM/bigdelta_hackathon_final.pptx",
+          "http_status": 403,
+          "public_access": "public_access_unconfirmed",
+          "resource_type": "slack_file",
+          "page_title": "Slack"
+        },
+        {
+          "index": 13,
+          "kind": "upload",
+          "url": "https://drive.google.com/open?id=1CeWDhg7P4pc_Yw-jlwXwpK_RIZvAD3Bz",
+          "http_status": 200,
+          "public_access": "sign_in_required",
+          "resource_type": "presentation",
+          "page_title": "Google Drive: Sign-in"
+        }
+      ],
+      "saved_presentation": null
+    },
+    {
+      "index": 14,
+      "team": "Table Ten Corp.",
+      "slug": "table-ten-corp",
+      "description": "Light Frame Wood Shear Walls & Diaphragms",
+      "submitted_repository_url": "github.com/scottbreneman/BigBuild-LFW-Shearwalls",
+      "repository_url": "https://github.com/scottbreneman/BigBuild-LFW-Shearwalls",
+      "full_name": "scottbreneman/BigBuild-LFW-Shearwalls",
+      "access": "public",
+      "public_http_status": 200,
+      "default_branch": "main",
+      "checked_commit": "53cf3c2d3d7c6323663a4ca40710a0123d9b2106",
+      "commit_url": "https://github.com/scottbreneman/BigBuild-LFW-Shearwalls/commit/53cf3c2d3d7c6323663a4ca40710a0123d9b2106",
+      "license_spdx": null,
+      "license_path": null,
+      "license_url": null,
+      "license_note": "No repository-wide license identified in the complete file tree or READMEs. references/README.md documents permission for particular third-party reference PDFs to be included in this team's repository. That is separate from permission for NCSCA to redistribute the complete project.",
+      "readme_note": "Normalized the submitted schemeless github.com URL to HTTPS. references/README.md explicitly distinguishes public access from redistribution permission and describes particular reference-document permissions.",
+      "license_evidence_urls": [
+        "https://api.github.com/repos/scottbreneman/BigBuild-LFW-Shearwalls",
+        "https://api.github.com/repos/scottbreneman/BigBuild-LFW-Shearwalls/git/trees/main?recursive=1",
+        "https://github.com/scottbreneman/BigBuild-LFW-Shearwalls/blob/main/README.md",
+        "https://github.com/scottbreneman/BigBuild-LFW-Shearwalls/blob/main/references/README.md"
+      ],
+      "preservation_status": "permission_needed",
+      "presentation_url": "https://docs.google.com/presentation/d/13Yll-aGBXdD7yGbPPh0CRFYPfQz1q0Ex/edit?usp=drive_link&ouid=103825464407646348686&rtpof=true&sd=true",
+      "presentation_upload_url": "https://drive.google.com/open?id=14x-sWeTBHOfD-ZO_YkBytO7CY7XX1Pdk",
+      "checked_at_utc": "2026-11-05T09:21:54+00:00",
+      "snapshot": null,
+      "presentation_checks": [
+        {
+          "index": 14,
+          "kind": "link",
+          "url": "https://docs.google.com/presentation/d/13Yll-aGBXdD7yGbPPh0CRFYPfQz1q0Ex/edit?usp=drive_link&ouid=103825464407646348686&rtpof=true&sd=true",
+          "http_status": 200,
+          "public_access": "opened_without_sign_in",
+          "resource_type": "slides",
+          "page_title": "BigBuild-LFW-Shearwalls.pptx - Google Slides"
+        },
+        {
+          "index": 14,
+          "kind": "upload",
+          "url": "https://drive.google.com/open?id=14x-sWeTBHOfD-ZO_YkBytO7CY7XX1Pdk",
+          "http_status": 200,
+          "public_access": "sign_in_required",
+          "resource_type": "presentation",
+          "page_title": "Google Drive: Sign-in"
+        }
+      ],
+      "saved_presentation": {
+        "source_url": "https://docs.google.com/presentation/d/13Yll-aGBXdD7yGbPPh0CRFYPfQz1q0Ex/edit?usp=drive_link&ouid=103825464407646348686&rtpof=true&sd=true",
+        "captured_at_utc": "2026-11-05T09:37:40+00:00",
+        "publication_permission": "pending_confirmation",
+        "pdf": {
+          "file_name": "presentation.pdf",
+          "bytes": 1570884,
+          "sha256": "fe13df81994ff54031e10616478b40395414a1df761c21e6792f8ace919d3a95",
+          "method": "PDF conversion of original PowerPoint using LibreOffice",
+          "pages": 12
+        },
+        "powerpoint": {
+          "file_name": "presentation.pptx",
+          "bytes": 3478548,
+          "sha256": "7dd229187471a87f9f7c0f44991a6278409a9c93be762051d7f619e775ddddb3",
+          "method": "Original PowerPoint downloaded from Drive",
+          "storage": "project_folder"
+        }
+      }
+    },
+    {
+      "index": 15,
+      "team": "Opti-Frame",
+      "slug": "opti-frame",
+      "description": "Optimize frame sizes for weight based on strength and drift checks. Use API to run analysis and iterate.",
+      "submitted_repository_url": "https://github.com/swarnak24-prog/HackathonNCSEA2026_SK",
+      "repository_url": "https://github.com/swarnak24-prog/HackathonNCSEA2026_SK",
+      "full_name": "swarnak24-prog/HackathonNCSEA2026_SK",
+      "access": "public",
+      "public_http_status": 200,
+      "default_branch": "main",
+      "checked_commit": "878dac5decbdb862a6a95e8c0a6cf0c5fd8a9a57",
+      "commit_url": "https://github.com/swarnak24-prog/HackathonNCSEA2026_SK/commit/878dac5decbdb862a6a95e8c0a6cf0c5fd8a9a57",
+      "license_spdx": null,
+      "license_path": null,
+      "license_url": null,
+      "license_note": "The repository has README.md and etabs_check.zip. The ZIP was inspected read-only at commit 878dac5decbdb862a6a95e8c0a6cf0c5fd8a9a57. Its 15 entries include a README, Python source, settings, and requirements. No license file or reuse grant was found in the archive or repository README.",
+      "readme_note": "The implementation is packaged in etabs_check.zip. Its internal README explains Windows setup, ETABS API connection, and optimizer use. It supplies no license grant. The source is present inside that ZIP.",
+      "license_evidence_urls": [
+        "https://api.github.com/repos/swarnak24-prog/HackathonNCSEA2026_SK",
+        "https://api.github.com/repos/swarnak24-prog/HackathonNCSEA2026_SK/git/trees/main?recursive=1",
+        "https://github.com/swarnak24-prog/HackathonNCSEA2026_SK/blob/main/README.md",
+        "https://github.com/swarnak24-prog/HackathonNCSEA2026_SK/blob/main/etabs_check.zip"
+      ],
+      "preservation_status": "permission_needed",
+      "presentation_url": "https://docs.google.com/presentation/d/1falHqIKfTMqapFFXb26lwVPsSX4z5PdYE1CB-59q-2E/edit?usp=sharing",
+      "presentation_upload_url": "https://drive.google.com/open?id=1Yw1MY6e1dhTvkVxcs1eG7XxOkX_Cv_HC",
+      "checked_at_utc": "2026-11-05T09:21:54+00:00",
+      "snapshot": null,
+      "presentation_checks": [
+        {
+          "index": 15,
+          "kind": "link",
+          "url": "https://docs.google.com/presentation/d/1falHqIKfTMqapFFXb26lwVPsSX4z5PdYE1CB-59q-2E/edit?usp=sharing",
+          "http_status": 200,
+          "public_access": "opened_without_sign_in",
+          "resource_type": "slides",
+          "page_title": "ETABS Frame Optimization - Google Slides"
+        },
+        {
+          "index": 15,
+          "kind": "upload",
+          "url": "https://drive.google.com/open?id=1Yw1MY6e1dhTvkVxcs1eG7XxOkX_Cv_HC",
+          "http_status": 200,
+          "public_access": "sign_in_required",
+          "resource_type": "presentation",
+          "page_title": "Google Drive: Sign-in"
+        }
+      ],
+      "saved_presentation": {
+        "source_url": "https://docs.google.com/presentation/d/1falHqIKfTMqapFFXb26lwVPsSX4z5PdYE1CB-59q-2E/edit?usp=sharing",
+        "captured_at_utc": "2026-11-05T09:37:40+00:00",
+        "publication_permission": "pending_confirmation",
+        "pdf": {
+          "file_name": "presentation.pdf",
+          "bytes": 1110512,
+          "sha256": "3606aad09dfa781d598cf8f407f1213bb09164d48cfcd88cb2e65ad2161b5bf6",
+          "method": "Google Slides PDF export",
+          "pages": 16
+        },
+        "powerpoint": {
+          "file_name": "presentation.pptx",
+          "bytes": 2324850,
+          "sha256": "2bee7d14b46c7d8254bb4246f44a1f028c9c969a88145344f0efad966fb7aecf",
+          "method": "Google Slides PowerPoint export",
+          "storage": "project_folder"
+        }
+      }
+    },
+    {
+      "index": 16,
+      "team": "The Weight Watchers",
+      "slug": "the-weight-watchers",
+      "description": "Visual tool for tracking load path through a building.",
+      "submitted_repository_url": "https://github.com/THELaw688/Team-17-Hackathon-NCSEA",
+      "repository_url": "https://github.com/THELaw688/Team-17-Hackathon-NCSEA",
+      "full_name": "THELaw688/Team-17-Hackathon-NCSEA",
+      "access": "public",
+      "public_http_status": 200,
+      "default_branch": "main",
+      "checked_commit": "d3beede976efdc16b16e513eb346d7be6ddf4e53",
+      "commit_url": "https://github.com/THELaw688/Team-17-Hackathon-NCSEA/commit/d3beede976efdc16b16e513eb346d7be6ddf4e53",
+      "license_spdx": null,
+      "license_path": null,
+      "license_url": null,
+      "license_note": "No project-level license file in the inspected repository root, and no reuse grant in README. The main branch contains collaboration scaffolding, while dev contains src/ and tests/shared. No root license file was visible on dev either.",
+      "readme_note": "README inspected. No project-level license declaration or redistribution grant found. README describes main/dev/presentation branches. Confirm the submitted demo branch and commit with the team. The dev branch currently points to c8f1465555a4fc31a5f35ecc1dbe97372829f651.",
+      "license_evidence_urls": [
+        "https://github.com/THELaw688/Team-17-Hackathon-NCSEA",
+        "https://api.github.com/repos/THELaw688/Team-17-Hackathon-NCSEA",
+        "https://github.com/THELaw688/Team-17-Hackathon-NCSEA/blob/main/README.md",
+        "https://github.com/THELaw688/Team-17-Hackathon-NCSEA/tree/dev"
+      ],
+      "preservation_status": "permission_needed",
+      "presentation_url": "https://docs.google.com/presentation/d/1R2NmwiSNwpJ6OyFNx_rKsN2aof7zkpNe/edit?usp=sharing&ouid=115405896285209132021&rtpof=true&sd=true",
+      "presentation_upload_url": "https://drive.google.com/open?id=1O5-u9PJAnh_cN4vp-gZ9vZtya0rCAf9B",
+      "checked_at_utc": "2026-11-05T09:21:54+00:00",
+      "snapshot": null,
+      "presentation_checks": [
+        {
+          "index": 16,
+          "kind": "link",
+          "url": "https://docs.google.com/presentation/d/1R2NmwiSNwpJ6OyFNx_rKsN2aof7zkpNe/edit?usp=sharing&ouid=115405896285209132021&rtpof=true&sd=true",
+          "http_status": 200,
+          "public_access": "opened_without_sign_in",
+          "resource_type": "slides",
+          "page_title": "load-path-explorer-pitch.pptx - Google Slides"
+        },
+        {
+          "index": 16,
+          "kind": "upload",
+          "url": "https://drive.google.com/open?id=1O5-u9PJAnh_cN4vp-gZ9vZtya0rCAf9B",
+          "http_status": 200,
+          "public_access": "sign_in_required",
+          "resource_type": "presentation",
+          "page_title": "Google Drive: Sign-in"
+        }
+      ],
+      "saved_presentation": {
+        "source_url": "https://docs.google.com/presentation/d/1R2NmwiSNwpJ6OyFNx_rKsN2aof7zkpNe/edit?usp=sharing&ouid=115405896285209132021&rtpof=true&sd=true",
+        "captured_at_utc": "2026-11-05T09:37:40+00:00",
+        "publication_permission": "pending_confirmation",
+        "pdf": {
+          "file_name": "presentation.pdf",
+          "bytes": 667722,
+          "sha256": "9c0b6255ccd70ccebaf4d8352e67aaf85eba6e5f5f404a4b3a3433c52265d9eb",
+          "method": "PDF conversion of original PowerPoint using LibreOffice",
+          "pages": 4
+        },
+        "powerpoint": {
+          "file_name": "presentation.pptx",
+          "bytes": 909373,
+          "sha256": "e3a2755ea8f7bde478c634e454b1e8e1368fa041a0e577022c39d7fade266a8d",
+          "method": "Original PowerPoint downloaded from Drive",
+          "storage": "project_folder"
+        }
+      }
+    },
+    {
+      "index": 17,
+      "team": "Shear Wall Interactive Design",
+      "slug": "shear-wall-interactive-design",
+      "description": "Using python to visualize design results from Excel and to iterate wall updates in ETABS",
+      "submitted_repository_url": "https://github.com/KPFF-Consulting-Engineers/Conc-SW-Visualization-.git",
+      "repository_url": "https://github.com/KPFF-Consulting-Engineers/Conc-SW-Visualization-",
+      "full_name": null,
+      "access": "unavailable_publicly",
+      "public_http_status": 404,
+      "default_branch": null,
+      "checked_commit": null,
+      "commit_url": null,
+      "license_spdx": null,
+      "license_path": null,
+      "license_url": null,
+      "license_note": "GitHub repository API and normalized repository web URL both returned HTTP 404 without authentication. The repository may be private, renamed, removed, or incorrectly linked. A license could not be checked.",
+      "readme_note": "",
+      "license_evidence_urls": [
+        "https://github.com/KPFF-Consulting-Engineers/Conc-SW-Visualization-",
+        "https://api.github.com/repos/KPFF-Consulting-Engineers/Conc-SW-Visualization-"
+      ],
+      "preservation_status": "access_needed",
+      "presentation_url": "https://docs.google.com/presentation/d/1jspoMjZ03agTsoLShcqIGvBNhwgAfqbBDZPdH0q1QEo/edit?usp=sharing",
+      "presentation_upload_url": "https://drive.google.com/open?id=1kLc97CHLtijCnfPjzOkm09bEAcb0hcmn",
+      "checked_at_utc": "2026-11-05T09:21:54+00:00",
+      "snapshot": null,
+      "presentation_checks": [
+        {
+          "index": 17,
+          "kind": "link",
+          "url": "https://docs.google.com/presentation/d/1jspoMjZ03agTsoLShcqIGvBNhwgAfqbBDZPdH0q1QEo/edit?usp=sharing",
+          "http_status": 200,
+          "public_access": "opened_without_sign_in",
+          "resource_type": "slides",
+          "page_title": "Shear Wall Interactive Design | 3-minute concept - Google Slides"
+        },
+        {
+          "index": 17,
+          "kind": "upload",
+          "url": "https://drive.google.com/open?id=1kLc97CHLtijCnfPjzOkm09bEAcb0hcmn",
+          "http_status": 200,
+          "public_access": "sign_in_required",
+          "resource_type": "presentation",
+          "page_title": "Google Drive: Sign-in"
+        }
+      ],
+      "saved_presentation": {
+        "source_url": "https://docs.google.com/presentation/d/1jspoMjZ03agTsoLShcqIGvBNhwgAfqbBDZPdH0q1QEo/edit?usp=sharing",
+        "captured_at_utc": "2026-11-05T09:37:40+00:00",
+        "publication_permission": "pending_confirmation",
+        "pdf": {
+          "file_name": "presentation.pdf",
+          "bytes": 1436960,
+          "sha256": "845045281ad88eeba29c45211598fa13dc5943a949d999034e3668344c53be29",
+          "method": "Google Slides PDF export",
+          "pages": 7
+        },
+        "powerpoint": {
+          "file_name": "presentation.pptx",
+          "bytes": 7172892,
+          "sha256": "61ed44f6cb3de942cf44b7663d03791cf14cd42210b0f75c9778605087b20bf4",
+          "method": "Google Slides PowerPoint export",
+          "storage": "project_folder"
+        }
+      }
+    },
+    {
+      "index": 18,
+      "team": "Copy Pasta",
+      "slug": "copy-pasta",
+      "description": "Copy Paste Analyze",
+      "submitted_repository_url": "github.com/SteveMan67/CopyPasteAnalyze",
+      "repository_url": "https://github.com/SteveMan67/CopyPasteAnalyze",
+      "full_name": null,
+      "access": "unavailable_publicly",
+      "public_http_status": 404,
+      "default_branch": null,
+      "checked_commit": null,
+      "commit_url": null,
+      "license_spdx": null,
+      "license_path": null,
+      "license_url": null,
+      "license_note": "GitHub repository API and normalized repository web URL both returned HTTP 404 without authentication. The repository may be private, renamed, removed, or incorrectly linked. A license could not be checked.",
+      "readme_note": "",
+      "license_evidence_urls": [
+        "https://github.com/SteveMan67/CopyPasteAnalyze",
+        "https://api.github.com/repos/SteveMan67/CopyPasteAnalyze"
+      ],
+      "preservation_status": "access_needed",
+      "presentation_url": "https://atmiprecast-my.sharepoint.com/:p:/g/personal/jason_ericksen_3104_atmicompanies_com/IQBtCSFtKKfnRbJds3_ucwJNAUPycE14yTUWP9mQw91XADM?e=qXj2Qb",
+      "presentation_upload_url": "https://drive.google.com/open?id=1F2abhwowQM2lZi1VZc8djaSD9B1O9eT1",
+      "checked_at_utc": "2026-11-05T09:21:54+00:00",
+      "snapshot": null,
+      "presentation_checks": [
+        {
+          "index": 18,
+          "kind": "link",
+          "url": "https://atmiprecast-my.sharepoint.com/:p:/g/personal/jason_ericksen_3104_atmicompanies_com/IQBtCSFtKKfnRbJds3_ucwJNAUPycE14yTUWP9mQw91XADM?e=qXj2Qb",
+          "http_status": 200,
+          "public_access": "sign_in_required",
+          "resource_type": "presentation",
+          "page_title": "Sign in to your account"
+        },
+        {
+          "index": 18,
+          "kind": "upload",
+          "url": "https://drive.google.com/open?id=1F2abhwowQM2lZi1VZc8djaSD9B1O9eT1",
+          "http_status": 200,
+          "public_access": "sign_in_required",
+          "resource_type": "presentation",
+          "page_title": "Google Drive: Sign-in"
+        }
+      ],
+      "saved_presentation": null
+    },
+    {
+      "index": 19,
+      "team": "SiteScribe",
+      "slug": "sitescribe",
+      "description": "SiteScribe is a phone web app that lets structural engineers capture site observations: photos, voice or text notes, severity flags and pins on the plan. At the end of the visit it turns them into a finished Word report in the firm's own template, along with a marked-up plan set.",
+      "submitted_repository_url": "https://github.com/RBB007/SiteScribe",
+      "repository_url": "https://github.com/RBB007/SiteScribe",
+      "full_name": "RBB007/SiteScribe",
+      "access": "public",
+      "public_http_status": 200,
+      "default_branch": "main",
+      "checked_commit": "a3f9e798e0881ce51c3d79ef5c33d169039e5f32",
+      "commit_url": "https://github.com/RBB007/SiteScribe/commit/a3f9e798e0881ce51c3d79ef5c33d169039e5f32",
+      "license_spdx": null,
+      "license_path": null,
+      "license_url": null,
+      "license_note": "No project-level license file in the inspected repository root, and no reuse grant in README. Root pyproject.toml also has no license declaration.",
+      "readme_note": "README inspected. No project-level license declaration or redistribution grant found.",
+      "license_evidence_urls": [
+        "https://github.com/RBB007/SiteScribe",
+        "https://api.github.com/repos/RBB007/SiteScribe",
+        "https://github.com/RBB007/SiteScribe/blob/main/README.md",
+        "https://github.com/RBB007/SiteScribe/blob/main/pyproject.toml"
+      ],
+      "preservation_status": "permission_needed",
+      "presentation_url": "https://docs.google.com/presentation/d/1Pm2Rnlks5zUGbSC7OeiENDAmcU2Tst1C/edit?usp=sharing&ouid=101071384086302952572&rtpof=true&sd=true",
+      "presentation_upload_url": "https://drive.google.com/open?id=1Qe546x4KFXLbnsBkQEMX5VwmgPf0IXSt",
+      "checked_at_utc": "2026-11-05T09:21:54+00:00",
+      "snapshot": null,
+      "presentation_checks": [
+        {
+          "index": 19,
+          "kind": "link",
+          "url": "https://docs.google.com/presentation/d/1Pm2Rnlks5zUGbSC7OeiENDAmcU2Tst1C/edit?usp=sharing&ouid=101071384086302952572&rtpof=true&sd=true",
+          "http_status": 200,
+          "public_access": "opened_without_sign_in",
+          "resource_type": "slides",
+          "page_title": "SiteScribe_Project_Presentation_NCSEA_FINAL.pptx - Google Slides"
+        },
+        {
+          "index": 19,
+          "kind": "upload",
+          "url": "https://drive.google.com/open?id=1Qe546x4KFXLbnsBkQEMX5VwmgPf0IXSt",
+          "http_status": 200,
+          "public_access": "sign_in_required",
+          "resource_type": "presentation",
+          "page_title": "Google Drive: Sign-in"
+        }
+      ],
+      "saved_presentation": {
+        "source_url": "https://docs.google.com/presentation/d/1Pm2Rnlks5zUGbSC7OeiENDAmcU2Tst1C/edit?usp=sharing&ouid=101071384086302952572&rtpof=true&sd=true",
+        "captured_at_utc": "2026-11-05T09:37:40+00:00",
+        "publication_permission": "pending_confirmation",
+        "pdf": {
+          "file_name": "presentation.pdf",
+          "bytes": 974035,
+          "sha256": "b6b2d36839a06c53339133d7d4d6ac63c7428de6cbbe5a990f80c02d03b1b95e",
+          "method": "PDF conversion of original PowerPoint using LibreOffice",
+          "pages": 5
+        },
+        "powerpoint": {
+          "file_name": "sitescribe-presentation.pptx",
+          "bytes": 80789562,
+          "sha256": "3202127a1b223e5d4a4b8f7b9d9465eeb08578b9f95f52b564b85c90b5538040",
+          "method": "Original PowerPoint downloaded from Drive",
+          "storage": "prepared_for_event_release"
+        }
+      }
+    },
+    {
+      "index": 20,
+      "team": "SE Manager",
+      "slug": "se-manager",
+      "description": "A structural engineering management platform to handle the business office and administrative tasks for small SE firms with no admin support staff, including proposals, financial metrics, invoicing, and more.",
+      "submitted_repository_url": "https://github.com/sroswurm/SE_Manager",
+      "repository_url": "https://github.com/sroswurm/SE_Manager",
+      "full_name": "sroswurm/SE_Manager",
+      "access": "public",
+      "public_http_status": 200,
+      "default_branch": "main",
+      "checked_commit": "7f56209438325226c31c7cb9c42f9187eb8daca5",
+      "commit_url": "https://github.com/sroswurm/SE_Manager/commit/7f56209438325226c31c7cb9c42f9187eb8daca5",
+      "license_spdx": null,
+      "license_path": null,
+      "license_url": null,
+      "license_note": "No project-level license file in the inspected repository root, and no reuse grant in README. Root files were verified with the contents API because the repository web view returned HTTP 504 on two attempts. The repository API, contents API, raw README, and raw package.json were accessible. package.json has no license property.",
+      "readme_note": "README inspected. No project-level license declaration or redistribution grant found.",
+      "license_evidence_urls": [
+        "https://github.com/sroswurm/SE_Manager",
+        "https://api.github.com/repos/sroswurm/SE_Manager",
+        "https://github.com/sroswurm/SE_Manager/blob/main/README.md",
+        "https://github.com/sroswurm/SE_Manager/blob/main/package.json",
+        "https://api.github.com/repos/sroswurm/SE_Manager/contents"
+      ],
+      "preservation_status": "permission_needed",
+      "presentation_url": "https://docs.google.com/presentation/d/187ilrzD4W4zJ571qLPhMNi_x6PWuJSb3/edit?usp=sharing&ouid=100321602891750960150&rtpof=true&sd=true",
+      "presentation_upload_url": "https://drive.google.com/open?id=1iBrM1eQbDKYTyCPxADA5cSeYqCMilAy_",
+      "checked_at_utc": "2026-11-05T09:21:54+00:00",
+      "snapshot": null,
+      "presentation_checks": [
+        {
+          "index": 20,
+          "kind": "link",
+          "url": "https://docs.google.com/presentation/d/187ilrzD4W4zJ571qLPhMNi_x6PWuJSb3/edit?usp=sharing&ouid=100321602891750960150&rtpof=true&sd=true",
+          "http_status": 200,
+          "public_access": "opened_without_sign_in",
+          "resource_type": "slides",
+          "page_title": "SE_Manager_Pitch.pptx - Google Slides"
+        },
+        {
+          "index": 20,
+          "kind": "upload",
+          "url": "https://drive.google.com/open?id=1iBrM1eQbDKYTyCPxADA5cSeYqCMilAy_",
+          "http_status": 200,
+          "public_access": "sign_in_required",
+          "resource_type": "presentation",
+          "page_title": "Google Drive: Sign-in"
+        }
+      ],
+      "saved_presentation": {
+        "source_url": "https://docs.google.com/presentation/d/187ilrzD4W4zJ571qLPhMNi_x6PWuJSb3/edit?usp=sharing&ouid=100321602891750960150&rtpof=true&sd=true",
+        "captured_at_utc": "2026-11-05T09:37:40+00:00",
+        "publication_permission": "pending_confirmation",
+        "pdf": {
+          "file_name": "presentation.pdf",
+          "bytes": 1791985,
+          "sha256": "dd19da21c2e2765eea69bc4b236b3ebcaa3039f68fa2165cc52c18417b2b7581",
+          "method": "PDF conversion of original PowerPoint using LibreOffice",
+          "pages": 13
+        },
+        "powerpoint": {
+          "file_name": "presentation.pptx",
+          "bytes": 3106798,
+          "sha256": "29eaec736782db8c66f544fb942faa85e373c20f26fcd45db699ff62ba13be09",
+          "method": "Original PowerPoint downloaded from Drive",
+          "storage": "project_folder"
+        }
+      }
+    },
+    {
+      "index": 21,
+      "team": "shopChecker",
+      "slug": "shopchecker",
+      "description": "A shop drawing comparison tool to save time in shop drawing reviews",
+      "submitted_repository_url": "https://github.com/chardgeorge/shop_drawing_reviewer",
+      "repository_url": "https://github.com/chardgeorge/shop_drawing_reviewer",
+      "full_name": "chardgeorge/shop_drawing_reviewer",
+      "access": "public",
+      "public_http_status": 200,
+      "default_branch": "main",
+      "checked_commit": "9d5a0a5f3e544ac287b7dec153d61fc03682d7d4",
+      "commit_url": "https://github.com/chardgeorge/shop_drawing_reviewer/commit/9d5a0a5f3e544ac287b7dec153d61fc03682d7d4",
+      "license_spdx": null,
+      "license_path": null,
+      "license_url": null,
+      "license_note": "No project-level license file in the inspected repository root, and no reuse grant in README. frontend/package.json and backend/pyproject.toml also contain no project license declaration. README permits only synthetic or explicitly licensed test PDFs in sample-drawings, which does not license the application.",
+      "readme_note": "README inspected. No project-level license declaration or redistribution grant found.",
+      "license_evidence_urls": [
+        "https://github.com/chardgeorge/shop_drawing_reviewer",
+        "https://api.github.com/repos/chardgeorge/shop_drawing_reviewer",
+        "https://github.com/chardgeorge/shop_drawing_reviewer/blob/main/README.md",
+        "https://github.com/chardgeorge/shop_drawing_reviewer/blob/main/frontend/package.json",
+        "https://github.com/chardgeorge/shop_drawing_reviewer/blob/main/backend/pyproject.toml"
+      ],
+      "preservation_status": "permission_needed",
+      "presentation_url": "https://docs.google.com/presentation/d/1-mUOc-Iu76loh-x-5IhViqnLo_MuYEBrBKSduwNsCbQ/edit?slide=id.g2ddefa9d463_0_0#slide=id.g2ddefa9d463_0_0",
+      "presentation_upload_url": "https://drive.google.com/open?id=1U2pCmWM7gOv5TZjW9WWHeMJQ-93Na55Q",
+      "checked_at_utc": "2026-11-05T09:21:54+00:00",
+      "snapshot": null,
+      "presentation_checks": [
+        {
+          "index": 21,
+          "kind": "link",
+          "url": "https://docs.google.com/presentation/d/1-mUOc-Iu76loh-x-5IhViqnLo_MuYEBrBKSduwNsCbQ/edit?slide=id.g2ddefa9d463_0_0#slide=id.g2ddefa9d463_0_0",
+          "http_status": 200,
+          "public_access": "opened_without_sign_in",
+          "resource_type": "slides",
+          "page_title": "QuickShop Presentation - Google Slides"
+        },
+        {
+          "index": 21,
+          "kind": "upload",
+          "url": "https://drive.google.com/open?id=1U2pCmWM7gOv5TZjW9WWHeMJQ-93Na55Q",
+          "http_status": 200,
+          "public_access": "sign_in_required",
+          "resource_type": "presentation",
+          "page_title": "Google Drive: Sign-in"
+        }
+      ],
+      "saved_presentation": {
+        "source_url": "https://docs.google.com/presentation/d/1-mUOc-Iu76loh-x-5IhViqnLo_MuYEBrBKSduwNsCbQ/edit?slide=id.g2ddefa9d463_0_0#slide=id.g2ddefa9d463_0_0",
+        "captured_at_utc": "2026-11-05T09:37:40+00:00",
+        "publication_permission": "pending_confirmation",
+        "pdf": {
+          "file_name": "presentation.pdf",
+          "bytes": 3951109,
+          "sha256": "a9cee4c24b056639d0e97b9902b9bef8ea7ad5dd59592684a976372db51e9a32",
+          "method": "Google Slides PDF export",
+          "pages": 5
+        },
+        "powerpoint": {
+          "file_name": "presentation.pptx",
+          "bytes": 7970765,
+          "sha256": "a0765e694735da1c1f065b0d06f58e5aeb1b9be93debf5922142786d8c2f36e2",
+          "method": "Google Slides PowerPoint export",
+          "storage": "project_folder"
+        }
+      }
+    },
+    {
+      "index": 22,
+      "team": "DomeStage+",
+      "slug": "domestage",
+      "description": "Stage by stage Assembly Analysis Simulator",
+      "submitted_repository_url": "https://github.com/FabiolaVillela/HCKSF-GEO2026",
+      "repository_url": "https://github.com/FabiolaVillela/HCKSF-GEO2026",
+      "full_name": null,
+      "access": "unavailable_publicly",
+      "public_http_status": 404,
+      "default_branch": null,
+      "checked_commit": null,
+      "commit_url": null,
+      "license_spdx": null,
+      "license_path": null,
+      "license_url": null,
+      "license_note": "GitHub repository API and normalized repository web URL both returned HTTP 404 without authentication. The repository may be private, renamed, removed, or incorrectly linked. A license could not be checked.",
+      "readme_note": "",
+      "license_evidence_urls": [
+        "https://github.com/FabiolaVillela/HCKSF-GEO2026",
+        "https://api.github.com/repos/FabiolaVillela/HCKSF-GEO2026"
+      ],
+      "preservation_status": "access_needed",
+      "presentation_url": "https://docs.google.com/presentation/d/1Wp-aPPwxY5XEabRaG1WdKcoJz6PCvL6-/edit?slide=id.p1#slide=id.p1",
+      "presentation_upload_url": "https://drive.google.com/open?id=1Jgs3EIFAey_HSuxgNhY-R5kQVUQ2N78P",
+      "checked_at_utc": "2026-11-05T09:21:54+00:00",
+      "snapshot": null,
+      "presentation_checks": [
+        {
+          "index": 22,
+          "kind": "link",
+          "url": "https://docs.google.com/presentation/d/1Wp-aPPwxY5XEabRaG1WdKcoJz6PCvL6-/edit?slide=id.p1#slide=id.p1",
+          "http_status": 200,
+          "public_access": "opened_without_sign_in",
+          "resource_type": "slides",
+          "page_title": "DomeStage.pptx - Google Slides"
+        },
+        {
+          "index": 22,
+          "kind": "upload",
+          "url": "https://drive.google.com/open?id=1Jgs3EIFAey_HSuxgNhY-R5kQVUQ2N78P",
+          "http_status": 200,
+          "public_access": "sign_in_required",
+          "resource_type": "presentation",
+          "page_title": "Google Drive: Sign-in"
+        }
+      ],
+      "saved_presentation": {
+        "source_url": "https://docs.google.com/presentation/d/1Wp-aPPwxY5XEabRaG1WdKcoJz6PCvL6-/edit?slide=id.p1#slide=id.p1",
+        "captured_at_utc": "2026-11-05T09:37:40+00:00",
+        "publication_permission": "pending_confirmation",
+        "pdf": {
+          "file_name": "presentation.pdf",
+          "bytes": 2717102,
+          "sha256": "c663acecb678a0e58e7ab624cf2423035e3762d0d185aa775e7c122a96151c30",
+          "method": "PDF conversion of original PowerPoint using LibreOffice",
+          "pages": 9
+        },
+        "powerpoint": {
+          "file_name": "presentation.pptx",
+          "bytes": 2828013,
+          "sha256": "a27a3a4e1659955befff5f6aa591e4a6e5fd06815dae6c96f6be30836f96caf8",
+          "method": "Original PowerPoint downloaded from Drive",
+          "storage": "project_folder"
+        }
+      }
+    }
+  ],
+  "presentation_links_checked_at_utc": "2026-11-05T09:28:11+00:00",
+  "presentation_files_captured_at_utc": "2026-11-05T09:37:40+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "repository_url": "https://github.com/amourougassamy/BuildCraft",
+  "commit": "25a69e44ca8635790036cabff40798a6de6a97e3",
+  "branch": "main",
+  "captured_at_utc": "2026-11-05T09:21:54+00:00",
+  "license_spdx": "Apache-2.0",
+  "license_path": "LICENSE",
+  "source_path": "source/",
+  "archive_url": "https://codeload.github.com/amourougassamy/BuildCraft/zip/25a69e44ca8635790036cabff40798a6de6a97e3",
+  "archive_sha256": "bd9ded24cd1fd9d76ede8666fa253fc610db71cc2a7df2925fccbd1d9f6df15c",
+  "file_count": 194,
+  "uncompressed_bytes": 2985254,
+  "lfs_pointer_files": [],
+  "submodule_config_present": false
+}

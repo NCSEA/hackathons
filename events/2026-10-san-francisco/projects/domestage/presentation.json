@@ -1,0 +1,19 @@
+{
+  "source_url": "https://docs.google.com/presentation/d/1Wp-aPPwxY5XEabRaG1WdKcoJz6PCvL6-/edit?slide=id.p1#slide=id.p1",
+  "captured_at_utc": "2026-11-05T09:37:40+00:00",
+  "publication_permission": "pending_confirmation",
+  "pdf": {
+    "file_name": "presentation.pdf",
+    "bytes": 2717102,
+    "sha256": "c663acecb678a0e58e7ab624cf2423035e3762d0d185aa775e7c122a96151c30",
+    "method": "PDF conversion of original PowerPoint using LibreOffice",
+    "pages": 9
+  },
+  "powerpoint": {
+    "file_name": "presentation.pptx",
+    "bytes": 2828013,
+    "sha256": "a27a3a4e1659955befff5f6aa591e4a6e5fd06815dae6c96f6be30836f96caf8",
+    "method": "Original PowerPoint downloaded from Drive",
+    "storage": "project_folder"
+  }
+}
