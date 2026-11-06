@@ -11,13 +11,17 @@ Checked November 5, 2026 using public GitHub API responses, repository file list
 
 The 404 results establish that the submitted links could not be accessed publicly. A private repository, deleted repository, renamed repository, or incorrect URL can produce that result.
 
-The code copies use the current default-branch commits recorded below. Confirm the event demo commits with teams before describing these copies as the original submissions. The date in the event folder follows the submission month in the supplied list.
+The code copies use the current default-branch commits recorded below. Confirm the event demo commits with teams before describing these copies as the original submissions. The [official event page](https://www.ncsea.com/summit/hackathon/) confirms October 27, 2026 as the event date.
 
-Fourteen presentation PDFs, thirteen PowerPoint copies, and one video are saved in project folders. All supplied presentation URLs are linked in the event index and project pages. [Anonymous access results](presentations.md) were checked November 5, 2026. Redistribution permissions still require confirmation. The participant contact fields and response workbook were excluded from the draft.
+Sixteen presentation PDFs, thirteen PowerPoint copies, and one video are saved in project folders. All supplied presentation URLs are linked in the event index and project pages. [Anonymous access results](presentations.md) were checked November 5, 2026. Redistribution permissions still require confirmation. The participant contact fields and response workbook were excluded from the draft.
 
 A project license must cover the team's code. A license for a bundled dependency covers that dependency. Each copied project retains its license and notices.
 
 [GitHub licensing guidance](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository) · [GitHub source snapshot guidance](https://docs.github.com/en/repositories/working-with-files/using-files/downloading-source-code-archives)
+
+## Event publication expectations
+
+The official event page asks participants to publish products and demos as open source. Each project's license supplies the copying and reuse terms recorded in this audit. Event policy reviewed November 6, 2026. [Official event policy](https://www.ncsea.com/summit/hackathon/) · [GitHub licensing guidance](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository)
 
 | Project | Access | Project license | Local source |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 # Presentation links
 
-Every project has its submitted presentation material linked from the event index and its project page. All 43 supplied links are preserved, including uploaded copies.
+Every project has its submitted presentation material linked from the event index and its project page. The 43 original submission links and three organizer-provided award presentation links are preserved, including uploaded copies.
 
 Anonymous access checked November 5, 2026. 14 slide decks, 1 video, and the Bailout live demo opened without sign-in. 26 links led to sign-in screens. The Slack file returned HTTP 403, so public access could not be confirmed.
 
@@ -8,13 +8,13 @@ These checks record link access. They do not establish permission to redistribut
 
 ## Saved copies
 
-Fourteen decks have a PDF copy in their project folders. Thirteen also have a downloadable PowerPoint copy there. Connection Grouper has a saved WebM video. The PDF and PowerPoint slide counts match for all fourteen decks.
+Sixteen projects have a PDF copy in their project folders. Thirteen also have a downloadable PowerPoint copy there. Connection Grouper has a saved WebM video.
 
-Native Google Slides decks were exported to PDF and PowerPoint. Six existing PowerPoint files were downloaded as originals and converted to PDF. The PDF files preserve static slide content. Use the PowerPoint or original online link for embedded video, animations, and interactive content.
+The archive combines Google Slides exports, original PDFs supplied by the organizer, and PDF conversions of downloaded PowerPoint originals. The PDF files preserve static slide content. Use the PowerPoint or original online link for embedded video, animations, and interactive content.
 
 SiteScribe's original PowerPoint is about 77 MiB and is prepared separately for a future event Release. Its PDF is included in the repository. The original presentation link remains available.
 
-The eight projects without a saved slide deck are Bailout, Scan2Plan, Shear Wall Design Optimization, the SWOOPs, Bones, Sketch2Frame, BigDelta, and Copy Pasta. Their submitted deck or upload links require access. Connection Grouper supplied a video, which is saved in its project folder.
+The six projects without a saved slide deck are Bailout, Scan2Plan, Shear Wall Design Optimization, Sketch2Frame, BigDelta, and Copy Pasta. Their submitted deck or upload links require access. Connection Grouper supplied a video, which is saved in its project folder.
 
 The connected Drive account could not access any of the twenty-one uploaded backup files. Those source links remain in the project pages. Confirm the event's presentation publication permissions before publishing the downloaded files.
 
@@ -23,10 +23,12 @@ The connected Drive account could not access any of the twenty-one uploaded back
 | Exponent | [PDF](../events/2026-10-san-francisco/projects/exponent/presentation.pdf), 7 slides | [PowerPoint](../events/2026-10-san-francisco/projects/exponent/presentation.pptx) |
 | BOD Squad - Lighten the Load | [PDF](../events/2026-10-san-francisco/projects/bod-squad-lighten-the-load/presentation.pdf), 12 slides | [PowerPoint](../events/2026-10-san-francisco/projects/bod-squad-lighten-the-load/presentation.pptx) |
 | Air Apparent | [PDF](../events/2026-10-san-francisco/projects/air-apparent/presentation.pdf), 16 slides | [PowerPoint](../events/2026-10-san-francisco/projects/air-apparent/presentation.pptx) |
+| the SWOOPs | [PDF](../events/2026-10-san-francisco/projects/the-swoops/presentation.pdf), 11 slides | — |
+| Bones | [PDF](../events/2026-10-san-francisco/projects/bones/presentation.pdf), 7 slides | — |
 | keepTABS | [PDF](../events/2026-10-san-francisco/projects/keeptabs/presentation.pdf), 7 slides | [PowerPoint](../events/2026-10-san-francisco/projects/keeptabs/presentation.pptx) |
 | AruCurate Measurement | [PDF](../events/2026-10-san-francisco/projects/arucurate-measurement/presentation.pdf), 10 slides | [PowerPoint](../events/2026-10-san-francisco/projects/arucurate-measurement/presentation.pptx) |
 | Connection Grouper | [Video](../events/2026-10-san-francisco/projects/connection-grouper/presentation.webm) | — |
-| Build Craft | [PDF](../events/2026-10-san-francisco/projects/build-craft/presentation.pdf), 6 slides | [PowerPoint](../events/2026-10-san-francisco/projects/build-craft/presentation.pptx) |
+| Build Craft | [PDF](../events/2026-10-san-francisco/projects/build-craft/presentation.pdf), 5 slides | [Earlier PowerPoint](../events/2026-10-san-francisco/projects/build-craft/presentation.pptx) |
 | Table Ten Corp. | [PDF](../events/2026-10-san-francisco/projects/table-ten-corp/presentation.pdf), 12 slides | [PowerPoint](../events/2026-10-san-francisco/projects/table-ten-corp/presentation.pptx) |
 | Opti-Frame | [PDF](../events/2026-10-san-francisco/projects/opti-frame/presentation.pdf), 16 slides | [PowerPoint](../events/2026-10-san-francisco/projects/opti-frame/presentation.pptx) |
 | The Weight Watchers | [PDF](../events/2026-10-san-francisco/projects/the-weight-watchers/presentation.pdf), 4 slides | [PowerPoint](../events/2026-10-san-francisco/projects/the-weight-watchers/presentation.pptx) |
@@ -35,6 +37,14 @@ The connected Drive account could not access any of the twenty-one uploaded back
 | SE Manager | [PDF](../events/2026-10-san-francisco/projects/se-manager/presentation.pdf), 13 slides | [PowerPoint](../events/2026-10-san-francisco/projects/se-manager/presentation.pptx) |
 | shopChecker | [PDF](../events/2026-10-san-francisco/projects/shopchecker/presentation.pdf), 5 slides | [PowerPoint](../events/2026-10-san-francisco/projects/shopchecker/presentation.pptx) |
 | DomeStage+ | [PDF](../events/2026-10-san-francisco/projects/domestage/presentation.pdf), 9 slides | [PowerPoint](../events/2026-10-san-francisco/projects/domestage/presentation.pptx) |
+
+On November 6, the organizer supplied PDFs for Build Craft, the SWOOPs, and Bones. Build Craft's current PDF has 5 slides, while its earlier PowerPoint has 6. The previous PDF is recorded in its provenance metadata and Git history.
+
+## Organizer-provided award presentations
+
+- [Build Craft](<https://drive.google.com/file/d/16OCtqtkAPPD-X9vnoo9KVLEKcD3c_uT_/view?usp=drive_link>)
+- [the SWOOPs](<https://drive.google.com/file/d/1wjB8tGXcqneemQBkhJm5k5Nc7LRcz6P6/view?usp=drive_link>)
+- [Bones](<https://drive.google.com/file/d/16q8M-PlK9EOcSWf2qXEpTIeMtEYHLVvF/view?usp=drive_link>)
 
 ## Original links
 

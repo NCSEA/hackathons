@@ -387,6 +387,39 @@
       "public_access": "sign_in_required",
       "resource_type": "presentation",
       "page_title": "Google Drive: Sign-in"
+    },
+    {
+      "index": 11,
+      "kind": "organizer_award_link",
+      "url": "https://drive.google.com/file/d/16OCtqtkAPPD-X9vnoo9KVLEKcD3c_uT_/view?usp=drive_link",
+      "http_status": null,
+      "public_access": "not_checked_anonymously",
+      "connected_account_access": "available",
+      "resource_type": "pdf",
+      "page_title": "Buildcraft.pdf",
+      "checked_at_utc": "2026-11-06T18:44:13+00:00"
+    },
+    {
+      "index": 6,
+      "kind": "organizer_award_link",
+      "url": "https://drive.google.com/file/d/1wjB8tGXcqneemQBkhJm5k5Nc7LRcz6P6/view?usp=drive_link",
+      "http_status": null,
+      "public_access": "not_checked_anonymously",
+      "connected_account_access": "available",
+      "resource_type": "pdf",
+      "page_title": "SWOOP.pdf",
+      "checked_at_utc": "2026-11-06T18:44:13+00:00"
+    },
+    {
+      "index": 7,
+      "kind": "organizer_award_link",
+      "url": "https://drive.google.com/file/d/16q8M-PlK9EOcSWf2qXEpTIeMtEYHLVvF/view?usp=drive_link",
+      "http_status": null,
+      "public_access": "not_checked_anonymously",
+      "connected_account_access": "available",
+      "resource_type": "pdf",
+      "page_title": "Bones.pdf",
+      "checked_at_utc": "2026-11-06T18:44:13+00:00"
     }
   ]
 }

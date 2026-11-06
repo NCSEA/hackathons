@@ -1,12 +1,18 @@
 # Build Craft
 
+**[Best Overall](../../README.md#awards-and-acknowledgments)**
+
 BuildCraft is a browser game where kids play the client on a building project. Each site on a 3D claymation island comes with a budget, a type of soil and a year of weather. Every feature you pick costs money. Then the year plays out: storms, floods, earthquakes and blackouts test your building while people move in and show how they feel. At the end you get a report card from A+ to F, and a C or better unlocks the next site.
 
 Mission: Help kids see that every building is a series of tradeoffs, and that smart choices made up front keep people safe when the weather turns.
 
 [Read the saved presentation PDF](presentation.pdf)
 
-[Download the PowerPoint copy](presentation.pptx)
+[Organizer-provided presentation](<https://drive.google.com/file/d/16OCtqtkAPPD-X9vnoo9KVLEKcD3c_uT_/view?usp=drive_link>)
+
+[Download the earlier PowerPoint copy](presentation.pptx)
+
+The organizer-provided PDF has 5 slides. The earlier PowerPoint has 6 slides.
 
 [Team repository](<https://github.com/amourougassamy/BuildCraft>)
 

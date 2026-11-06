@@ -1,5 +1,7 @@
 # SiteScribe
 
+**[Honorable Mention](../../README.md#awards-and-acknowledgments)**
+
 SiteScribe is a phone web app that lets structural engineers capture site observations: photos, voice or text notes, severity flags and pins on the plan. At the end of the visit it turns them into a finished Word report in the firm's own template, along with a marked-up plan set.
 
 [Read the saved presentation PDF](presentation.pdf)

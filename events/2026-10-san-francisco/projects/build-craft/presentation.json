@@ -1,19 +1,35 @@
 {
-  "source_url": "https://docs.google.com/presentation/d/1ErYDnNE8XGZjK9aeSssKFHTT29CpXJAd8ZmSocxkiVQ/edit?usp=sharing",
-  "captured_at_utc": "2026-11-05T09:37:40+00:00",
+  "source_url": "https://drive.google.com/file/d/16OCtqtkAPPD-X9vnoo9KVLEKcD3c_uT_/view?usp=drive_link",
+  "captured_at_utc": "2026-11-06T18:44:13+00:00",
   "publication_permission": "pending_confirmation",
   "pdf": {
     "file_name": "presentation.pdf",
-    "bytes": 3260116,
-    "sha256": "9a702becd17aff553c698f6e7f93ecc600c69b5c20d8fb92809424f9ae8d967f",
-    "method": "Google Slides PDF export",
-    "pages": 6
+    "bytes": 2634693,
+    "sha256": "16bb5dc087138b985eb4f84cb38dd2dec95e1a0a743cd0a2bd2c3d199318b86e",
+    "method": "Original PDF supplied with organizer award results",
+    "source_url": "https://drive.google.com/file/d/16OCtqtkAPPD-X9vnoo9KVLEKcD3c_uT_/view?usp=drive_link",
+    "captured_at_utc": "2026-11-06T18:44:13+00:00",
+    "pages": 5
   },
   "powerpoint": {
     "file_name": "presentation.pptx",
     "bytes": 5843020,
     "sha256": "a7b62b09edc0f97b1407abf1145ca5d01eab6970444779e286b06dbc065ab798",
     "method": "Google Slides PowerPoint export",
-    "storage": "project_folder"
-  }
+    "storage": "project_folder",
+    "source_url": "https://docs.google.com/presentation/d/1ErYDnNE8XGZjK9aeSssKFHTT29CpXJAd8ZmSocxkiVQ/edit?usp=sharing",
+    "captured_at_utc": "2026-11-05T09:37:40+00:00"
+  },
+  "previous_pdf_versions": [
+    {
+      "file_name": "presentation.pdf",
+      "bytes": 3260116,
+      "sha256": "9a702becd17aff553c698f6e7f93ecc600c69b5c20d8fb92809424f9ae8d967f",
+      "method": "Google Slides PDF export",
+      "pages": 6,
+      "source_url": "https://docs.google.com/presentation/d/1ErYDnNE8XGZjK9aeSssKFHTT29CpXJAd8ZmSocxkiVQ/edit?usp=sharing",
+      "captured_at_utc": "2026-11-05T09:37:40+00:00",
+      "git_revision": "10d864798cb546e2d4e0b14bea8f79df71fe2b69"
+    }
+  ]
 }

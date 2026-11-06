@@ -1,5 +1,7 @@
 # The Weight Watchers
 
+**[Honorable Mention](../../README.md#awards-and-acknowledgments)**
+
 Visual tool for tracking load path through a building.
 
 [Read the saved presentation PDF](presentation.pdf)

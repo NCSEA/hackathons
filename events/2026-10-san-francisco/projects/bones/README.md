@@ -1,6 +1,12 @@
 # Bones
 
+**[Most Impactful](../../README.md#awards-and-acknowledgments)**
+
 The Concept Design Dashboard is an early-stage decision-support tool for structural engineers. Starting from a hand sketch of the floor plan, it interprets the geometry and generates a three-dimensional building model. Engineers then supplement this model with site and building code parameters, and the tool performs preliminary gravity and lateral system sizing in real time. The result is a side-by-side comparison of candidate structural systems, presented in an interactive dashboard with an overall performance score and a decision matrix, giving the design team and client a clear, evidence-based foundation for early engineering decisions.
+
+[Read the saved presentation PDF](presentation.pdf)
+
+[Organizer-provided presentation](<https://drive.google.com/file/d/16q8M-PlK9EOcSWf2qXEpTIeMtEYHLVvF/view?usp=drive_link>)
 
 [Team repository](<https://github.com/xmontoya-pe/2026-NCSEA-Hackathon-MM>)
 

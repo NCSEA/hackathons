@@ -1,6 +1,12 @@
 # the SWOOPs
 
+**[Most Collaborative](../../README.md#awards-and-acknowledgments)**
+
 A structural optimization tool for a tall building structure with a concrete shear wall and steel outrigger lateral system.
+
+[Read the saved presentation PDF](presentation.pdf)
+
+[Organizer-provided presentation](<https://drive.google.com/file/d/1wjB8tGXcqneemQBkhJm5k5Nc7LRcz6P6/view?usp=drive_link>)
 
 [Team repository](<https://github.com/shearload/se-hackathon-point-tower>)
 

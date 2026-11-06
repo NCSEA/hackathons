@@ -392,7 +392,27 @@
           "page_title": "Google Drive: Sign-in"
         }
       ],
-      "saved_presentation": null
+      "saved_presentation": {
+        "publication_permission": "pending_confirmation",
+        "source_url": "https://drive.google.com/file/d/1wjB8tGXcqneemQBkhJm5k5Nc7LRcz6P6/view?usp=drive_link",
+        "captured_at_utc": "2026-11-06T18:44:13+00:00",
+        "pdf": {
+          "file_name": "presentation.pdf",
+          "bytes": 1052520,
+          "sha256": "76ab60fc8ad18da75ba6491236c240e99109965f77bb2cf1fe86d4b80b048704",
+          "method": "Original PDF supplied with organizer award results",
+          "source_url": "https://drive.google.com/file/d/1wjB8tGXcqneemQBkhJm5k5Nc7LRcz6P6/view?usp=drive_link",
+          "captured_at_utc": "2026-11-06T18:44:13+00:00",
+          "pages": 11
+        }
+      },
+      "recognition": {
+        "category": "Most Collaborative",
+        "source": "Organizer-provided results",
+        "received_date": "2026-11-06"
+      },
+      "award_presentation_url": "https://drive.google.com/file/d/1wjB8tGXcqneemQBkhJm5k5Nc7LRcz6P6/view?usp=drive_link",
+      "preferred_presentation_url": "https://drive.google.com/file/d/1wjB8tGXcqneemQBkhJm5k5Nc7LRcz6P6/view?usp=drive_link"
     },
     {
       "index": 7,
@@ -441,7 +461,27 @@
           "page_title": "Google Drive: Sign-in"
         }
       ],
-      "saved_presentation": null
+      "saved_presentation": {
+        "publication_permission": "pending_confirmation",
+        "source_url": "https://drive.google.com/file/d/16q8M-PlK9EOcSWf2qXEpTIeMtEYHLVvF/view?usp=drive_link",
+        "captured_at_utc": "2026-11-06T18:44:13+00:00",
+        "pdf": {
+          "file_name": "presentation.pdf",
+          "bytes": 765244,
+          "sha256": "978eadd167d1d2835f69b9e783eb39c816705cc3bc234fea3ca7c3d7aaf0d653",
+          "method": "Original PDF supplied with organizer award results",
+          "source_url": "https://drive.google.com/file/d/16q8M-PlK9EOcSWf2qXEpTIeMtEYHLVvF/view?usp=drive_link",
+          "captured_at_utc": "2026-11-06T18:44:13+00:00",
+          "pages": 7
+        }
+      },
+      "recognition": {
+        "category": "Most Impactful",
+        "source": "Organizer-provided results",
+        "received_date": "2026-11-06"
+      },
+      "award_presentation_url": "https://drive.google.com/file/d/16q8M-PlK9EOcSWf2qXEpTIeMtEYHLVvF/view?usp=drive_link",
+      "preferred_presentation_url": "https://drive.google.com/file/d/16q8M-PlK9EOcSWf2qXEpTIeMtEYHLVvF/view?usp=drive_link"
     },
     {
       "index": 8,
@@ -690,24 +730,47 @@
         }
       ],
       "saved_presentation": {
-        "source_url": "https://docs.google.com/presentation/d/1ErYDnNE8XGZjK9aeSssKFHTT29CpXJAd8ZmSocxkiVQ/edit?usp=sharing",
-        "captured_at_utc": "2026-11-05T09:37:40+00:00",
+        "source_url": "https://drive.google.com/file/d/16OCtqtkAPPD-X9vnoo9KVLEKcD3c_uT_/view?usp=drive_link",
+        "captured_at_utc": "2026-11-06T18:44:13+00:00",
         "publication_permission": "pending_confirmation",
         "pdf": {
           "file_name": "presentation.pdf",
-          "bytes": 3260116,
-          "sha256": "9a702becd17aff553c698f6e7f93ecc600c69b5c20d8fb92809424f9ae8d967f",
-          "method": "Google Slides PDF export",
-          "pages": 6
+          "bytes": 2634693,
+          "sha256": "16bb5dc087138b985eb4f84cb38dd2dec95e1a0a743cd0a2bd2c3d199318b86e",
+          "method": "Original PDF supplied with organizer award results",
+          "source_url": "https://drive.google.com/file/d/16OCtqtkAPPD-X9vnoo9KVLEKcD3c_uT_/view?usp=drive_link",
+          "captured_at_utc": "2026-11-06T18:44:13+00:00",
+          "pages": 5
         },
         "powerpoint": {
           "file_name": "presentation.pptx",
           "bytes": 5843020,
           "sha256": "a7b62b09edc0f97b1407abf1145ca5d01eab6970444779e286b06dbc065ab798",
           "method": "Google Slides PowerPoint export",
-          "storage": "project_folder"
-        }
-      }
+          "storage": "project_folder",
+          "source_url": "https://docs.google.com/presentation/d/1ErYDnNE8XGZjK9aeSssKFHTT29CpXJAd8ZmSocxkiVQ/edit?usp=sharing",
+          "captured_at_utc": "2026-11-05T09:37:40+00:00"
+        },
+        "previous_pdf_versions": [
+          {
+            "file_name": "presentation.pdf",
+            "bytes": 3260116,
+            "sha256": "9a702becd17aff553c698f6e7f93ecc600c69b5c20d8fb92809424f9ae8d967f",
+            "method": "Google Slides PDF export",
+            "pages": 6,
+            "source_url": "https://docs.google.com/presentation/d/1ErYDnNE8XGZjK9aeSssKFHTT29CpXJAd8ZmSocxkiVQ/edit?usp=sharing",
+            "captured_at_utc": "2026-11-05T09:37:40+00:00",
+            "git_revision": "10d864798cb546e2d4e0b14bea8f79df71fe2b69"
+          }
+        ]
+      },
+      "recognition": {
+        "category": "Best Overall",
+        "source": "Organizer-provided results",
+        "received_date": "2026-11-06"
+      },
+      "award_presentation_url": "https://drive.google.com/file/d/16OCtqtkAPPD-X9vnoo9KVLEKcD3c_uT_/view?usp=drive_link",
+      "preferred_presentation_url": "https://drive.google.com/file/d/16OCtqtkAPPD-X9vnoo9KVLEKcD3c_uT_/view?usp=drive_link"
     },
     {
       "index": 12,
@@ -1016,6 +1079,11 @@
           "method": "Original PowerPoint downloaded from Drive",
           "storage": "project_folder"
         }
+      },
+      "recognition": {
+        "category": "Honorable Mention",
+        "source": "Organizer-provided results",
+        "received_date": "2026-11-06"
       }
     },
     {
@@ -1201,6 +1269,11 @@
           "method": "Original PowerPoint downloaded from Drive",
           "storage": "prepared_for_event_release"
         }
+      },
+      "recognition": {
+        "category": "Honorable Mention",
+        "source": "Organizer-provided results",
+        "received_date": "2026-11-06"
       }
     },
     {
@@ -1412,5 +1485,31 @@
     }
   ],
   "presentation_links_checked_at_utc": "2026-11-05T09:28:11+00:00",
-  "presentation_files_captured_at_utc": "2026-11-05T09:37:40+00:00"
+  "presentation_files_captured_at_utc": "2026-11-05T09:37:40+00:00",
+  "award_results": {
+    "source": "Organizer-provided results",
+    "received_date": "2026-11-06",
+    "winners": [
+      {
+        "team": "the SWOOPs",
+        "category": "Most Collaborative",
+        "presentation_url": "https://drive.google.com/file/d/1wjB8tGXcqneemQBkhJm5k5Nc7LRcz6P6/view?usp=drive_link"
+      },
+      {
+        "team": "Bones",
+        "category": "Most Impactful",
+        "presentation_url": "https://drive.google.com/file/d/16q8M-PlK9EOcSWf2qXEpTIeMtEYHLVvF/view?usp=drive_link"
+      },
+      {
+        "team": "Build Craft",
+        "category": "Best Overall",
+        "presentation_url": "https://drive.google.com/file/d/16OCtqtkAPPD-X9vnoo9KVLEKcD3c_uT_/view?usp=drive_link"
+      }
+    ],
+    "honorable_mentions": [
+      "The Weight Watchers",
+      "SiteScribe"
+    ]
+  },
+  "presentation_files_updated_at_utc": "2026-11-06T18:44:13+00:00"
 }
