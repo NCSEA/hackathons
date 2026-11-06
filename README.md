@@ -1,6 +1,6 @@
 # Hackathon projects
 
-Explore projects built at hackathons organized with NCSCA. Each project page includes the team's description and links to its repository and submitted presentation materials.
+Explore projects built at hackathons organized with NCSEA. Each project page includes the team's description and links to its repository and submitted presentation materials.
 
 | Event | Projects | Code copies | Saved presentations |
 | --- | --- | --- | --- |

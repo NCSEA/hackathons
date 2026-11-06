@@ -310,7 +310,7 @@ Checked default-branch commit [41a02faaab5cbf5684af72230971979fdc0d4bb1](<https:
 
 [Repository](<https://github.com/scottbreneman/BigBuild-LFW-Shearwalls>)
 
-No repository-wide license identified in the complete file tree or READMEs. references/README.md documents permission for particular third-party reference PDFs to be included in this team's repository. That is separate from permission for NCSCA to redistribute the complete project.
+No repository-wide license identified in the complete file tree or READMEs. references/README.md documents permission for particular third-party reference PDFs to be included in this team's repository. That is separate from permission for NCSEA to redistribute the complete project.
 
 Normalized the submitted schemeless github.com URL to HTTPS. references/README.md explicitly distinguishes public access from redistribution permission and describes particular reference-document permissions.
 

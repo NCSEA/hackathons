@@ -827,7 +827,7 @@
       "license_spdx": null,
       "license_path": null,
       "license_url": null,
-      "license_note": "No repository-wide license identified in the complete file tree or READMEs. references/README.md documents permission for particular third-party reference PDFs to be included in this team's repository. That is separate from permission for NCSCA to redistribute the complete project.",
+      "license_note": "No repository-wide license identified in the complete file tree or READMEs. references/README.md documents permission for particular third-party reference PDFs to be included in this team's repository. That is separate from permission for NCSEA to redistribute the complete project.",
       "readme_note": "Normalized the submitted schemeless github.com URL to HTTPS. references/README.md explicitly distinguishes public access from redistribution permission and describes particular reference-document permissions.",
       "license_evidence_urls": [
         "https://api.github.com/repos/scottbreneman/BigBuild-LFW-Shearwalls",
