@@ -1,12 +1,17 @@
 {
-  "source_url": "https://docs.google.com/presentation/d/1jspoMjZ03agTsoLShcqIGvBNhwgAfqbBDZPdH0q1QEo/edit?usp=sharing",
-  "captured_at_utc": "2026-11-05T09:37:40+00:00",
+  "source_url": "https://drive.google.com/file/d/1FXjoEvr-OBKv_WEsnWi1CYyBOANzZeG9/view?usp=drivesdk",
+  "captured_at_utc": "2026-12-17T18:40:32+00:00",
   "publication_permission": "pending_confirmation",
   "pdf": {
     "file_name": "presentation.pdf",
-    "bytes": 1436960,
-    "sha256": "845045281ad88eeba29c45211598fa13dc5943a949d999034e3668344c53be29",
-    "method": "Google Slides PDF export",
+    "bytes": 1278796,
+    "sha256": "f5df0673451a62f7ec4b5d18b91f43301463bacf8ccc5cbba823b8b42fc2bf59",
+    "method": "Original PDF downloaded from organizer-provided Drive folder",
+    "source_url": "https://drive.google.com/file/d/1FXjoEvr-OBKv_WEsnWi1CYyBOANzZeG9/view?usp=drivesdk",
+    "source_file_id": "1FXjoEvr-OBKv_WEsnWi1CYyBOANzZeG9",
+    "source_file_name": "Shear Wall Interactive Design _ 3-minute concept - Muqiao Lin.pdf",
+    "source_modified_time": "2026-10-27T23:48:12.000Z",
+    "captured_at_utc": "2026-12-17T18:40:32+00:00",
     "pages": 7
   },
   "powerpoint": {
@@ -14,6 +19,21 @@
     "bytes": 7172892,
     "sha256": "61ed44f6cb3de942cf44b7663d03791cf14cd42210b0f75c9778605087b20bf4",
     "method": "Google Slides PowerPoint export",
-    "storage": "project_folder"
-  }
+    "storage": "project_folder",
+    "source_url": "https://docs.google.com/presentation/d/1jspoMjZ03agTsoLShcqIGvBNhwgAfqbBDZPdH0q1QEo/edit?usp=sharing",
+    "captured_at_utc": "2026-11-05T09:37:40+00:00"
+  },
+  "previous_pdf_versions": [
+    {
+      "file_name": "presentation.pdf",
+      "bytes": 1436960,
+      "sha256": "845045281ad88eeba29c45211598fa13dc5943a949d999034e3668344c53be29",
+      "method": "Google Slides PDF export",
+      "pages": 7,
+      "source_url": "https://docs.google.com/presentation/d/1jspoMjZ03agTsoLShcqIGvBNhwgAfqbBDZPdH0q1QEo/edit?usp=sharing",
+      "captured_at_utc": "2026-11-05T09:37:40+00:00",
+      "git_revision": "05eff3e876cd3a336221eb50d66945982749b2aa"
+    }
+  ],
+  "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
 }

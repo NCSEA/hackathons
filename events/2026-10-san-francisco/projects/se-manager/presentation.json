@@ -1,12 +1,17 @@
 {
-  "source_url": "https://docs.google.com/presentation/d/187ilrzD4W4zJ571qLPhMNi_x6PWuJSb3/edit?usp=sharing&ouid=100321602891750960150&rtpof=true&sd=true",
-  "captured_at_utc": "2026-11-05T09:37:40+00:00",
+  "source_url": "https://drive.google.com/file/d/1NTutZoCh6XcFfHy7Vna3xnRrdbboWKdP/view?usp=drivesdk",
+  "captured_at_utc": "2026-12-17T18:40:32+00:00",
   "publication_permission": "pending_confirmation",
   "pdf": {
     "file_name": "presentation.pdf",
-    "bytes": 1791985,
-    "sha256": "dd19da21c2e2765eea69bc4b236b3ebcaa3039f68fa2165cc52c18417b2b7581",
-    "method": "PDF conversion of original PowerPoint using LibreOffice",
+    "bytes": 2126971,
+    "sha256": "5bc9723b533f2cf77de911898df35963c03872bc17fe747c32a898235bba20e1",
+    "method": "Original PDF downloaded from organizer-provided Drive folder",
+    "source_url": "https://drive.google.com/file/d/1NTutZoCh6XcFfHy7Vna3xnRrdbboWKdP/view?usp=drivesdk",
+    "source_file_id": "1NTutZoCh6XcFfHy7Vna3xnRrdbboWKdP",
+    "source_file_name": "SE_Manager_Pitch - Seth Roswurm.pdf",
+    "source_modified_time": "2026-10-27T23:57:28.000Z",
+    "captured_at_utc": "2026-12-17T18:40:32+00:00",
     "pages": 13
   },
   "powerpoint": {
@@ -14,6 +19,21 @@
     "bytes": 3106798,
     "sha256": "29eaec736782db8c66f544fb942faa85e373c20f26fcd45db699ff62ba13be09",
     "method": "Original PowerPoint downloaded from Drive",
-    "storage": "project_folder"
-  }
+    "storage": "project_folder",
+    "source_url": "https://docs.google.com/presentation/d/187ilrzD4W4zJ571qLPhMNi_x6PWuJSb3/edit?usp=sharing&ouid=100321602891750960150&rtpof=true&sd=true",
+    "captured_at_utc": "2026-11-05T09:37:40+00:00"
+  },
+  "previous_pdf_versions": [
+    {
+      "file_name": "presentation.pdf",
+      "bytes": 1791985,
+      "sha256": "dd19da21c2e2765eea69bc4b236b3ebcaa3039f68fa2165cc52c18417b2b7581",
+      "method": "PDF conversion of original PowerPoint using LibreOffice",
+      "pages": 13,
+      "source_url": "https://docs.google.com/presentation/d/187ilrzD4W4zJ571qLPhMNi_x6PWuJSb3/edit?usp=sharing&ouid=100321602891750960150&rtpof=true&sd=true",
+      "captured_at_utc": "2026-11-05T09:37:40+00:00",
+      "git_revision": "05eff3e876cd3a336221eb50d66945982749b2aa"
+    }
+  ],
+  "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
 }

@@ -1,12 +1,17 @@
 {
-  "source_url": "https://docs.google.com/presentation/d/13Yll-aGBXdD7yGbPPh0CRFYPfQz1q0Ex/edit?usp=drive_link&ouid=103825464407646348686&rtpof=true&sd=true",
-  "captured_at_utc": "2026-11-05T09:37:40+00:00",
+  "source_url": "https://drive.google.com/file/d/1LkSJ4qEtqQE51PQG4kF7PWaD2Cby66OZ/view?usp=drivesdk",
+  "captured_at_utc": "2026-12-17T18:40:32+00:00",
   "publication_permission": "pending_confirmation",
   "pdf": {
     "file_name": "presentation.pdf",
-    "bytes": 1570884,
-    "sha256": "fe13df81994ff54031e10616478b40395414a1df761c21e6792f8ace919d3a95",
-    "method": "PDF conversion of original PowerPoint using LibreOffice",
+    "bytes": 1730649,
+    "sha256": "150e8d19736c17b32697cad819eeb35dafdaf4315ececde8e38e4be14a2ee40e",
+    "method": "Original PDF downloaded from organizer-provided Drive folder",
+    "source_url": "https://drive.google.com/file/d/1LkSJ4qEtqQE51PQG4kF7PWaD2Cby66OZ/view?usp=drivesdk",
+    "source_file_id": "1LkSJ4qEtqQE51PQG4kF7PWaD2Cby66OZ",
+    "source_file_name": "BigBuild-LFW-Shearwalls.pptx - Samuel Martin.pdf",
+    "source_modified_time": "2026-10-27T23:43:14.000Z",
+    "captured_at_utc": "2026-12-17T18:40:32+00:00",
     "pages": 12
   },
   "powerpoint": {
@@ -14,6 +19,21 @@
     "bytes": 3478548,
     "sha256": "7dd229187471a87f9f7c0f44991a6278409a9c93be762051d7f619e775ddddb3",
     "method": "Original PowerPoint downloaded from Drive",
-    "storage": "project_folder"
-  }
+    "storage": "project_folder",
+    "source_url": "https://docs.google.com/presentation/d/13Yll-aGBXdD7yGbPPh0CRFYPfQz1q0Ex/edit?usp=drive_link&ouid=103825464407646348686&rtpof=true&sd=true",
+    "captured_at_utc": "2026-11-05T09:37:40+00:00"
+  },
+  "previous_pdf_versions": [
+    {
+      "file_name": "presentation.pdf",
+      "bytes": 1570884,
+      "sha256": "fe13df81994ff54031e10616478b40395414a1df761c21e6792f8ace919d3a95",
+      "method": "PDF conversion of original PowerPoint using LibreOffice",
+      "pages": 12,
+      "source_url": "https://docs.google.com/presentation/d/13Yll-aGBXdD7yGbPPh0CRFYPfQz1q0Ex/edit?usp=drive_link&ouid=103825464407646348686&rtpof=true&sd=true",
+      "captured_at_utc": "2026-11-05T09:37:40+00:00",
+      "git_revision": "05eff3e876cd3a336221eb50d66945982749b2aa"
+    }
+  ],
+  "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
 }

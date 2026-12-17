@@ -1,0 +1,18 @@
+{
+  "publication_permission": "pending_confirmation",
+  "source_url": "https://drive.google.com/file/d/1ZzM8cHcpDC4KREXNS8svsvaoiC05_Qym/view?usp=drivesdk",
+  "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV",
+  "captured_at_utc": "2026-12-17T18:40:32+00:00",
+  "pdf": {
+    "file_name": "presentation.pdf",
+    "bytes": 609287,
+    "sha256": "1dd47cac2e492499c6ec9ba6d458bc5995b3729d02a21c9747a92ac0086adfa2",
+    "method": "Original PDF downloaded from organizer-provided Drive folder",
+    "source_url": "https://drive.google.com/file/d/1ZzM8cHcpDC4KREXNS8svsvaoiC05_Qym/view?usp=drivesdk",
+    "source_file_id": "1ZzM8cHcpDC4KREXNS8svsvaoiC05_Qym",
+    "source_file_name": "NCESA_2026_Coupling_Beam_Presentation (1).pptx - T Kwan.pdf",
+    "source_modified_time": "2026-10-27T23:33:08.000Z",
+    "captured_at_utc": "2026-12-17T18:40:32+00:00",
+    "pages": 11
+  }
+}

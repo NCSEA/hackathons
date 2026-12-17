@@ -1,12 +1,17 @@
 {
-  "source_url": "https://docs.google.com/presentation/d/1falHqIKfTMqapFFXb26lwVPsSX4z5PdYE1CB-59q-2E/edit?usp=sharing",
-  "captured_at_utc": "2026-11-05T09:37:40+00:00",
+  "source_url": "https://drive.google.com/file/d/1ZT4AUJl5iBnpeEloKfvSymwFe3P4b2v6/view?usp=drivesdk",
+  "captured_at_utc": "2026-12-17T18:40:32+00:00",
   "publication_permission": "pending_confirmation",
   "pdf": {
     "file_name": "presentation.pdf",
-    "bytes": 1110512,
-    "sha256": "3606aad09dfa781d598cf8f407f1213bb09164d48cfcd88cb2e65ad2161b5bf6",
-    "method": "Google Slides PDF export",
+    "bytes": 1085925,
+    "sha256": "540d3de8923ccfc4191f2d90bd309e80130a6bfcb865c58286dfb3b24f7a8aea",
+    "method": "Original PDF downloaded from organizer-provided Drive folder",
+    "source_url": "https://drive.google.com/file/d/1ZT4AUJl5iBnpeEloKfvSymwFe3P4b2v6/view?usp=drivesdk",
+    "source_file_id": "1ZT4AUJl5iBnpeEloKfvSymwFe3P4b2v6",
+    "source_file_name": "ETABS Frame Optimization (1) - Luis Vasquez.pdf",
+    "source_modified_time": "2026-10-27T23:43:30.000Z",
+    "captured_at_utc": "2026-12-17T18:40:32+00:00",
     "pages": 16
   },
   "powerpoint": {
@@ -14,6 +19,21 @@
     "bytes": 2324850,
     "sha256": "2bee7d14b46c7d8254bb4246f44a1f028c9c969a88145344f0efad966fb7aecf",
     "method": "Google Slides PowerPoint export",
-    "storage": "project_folder"
-  }
+    "storage": "project_folder",
+    "source_url": "https://docs.google.com/presentation/d/1falHqIKfTMqapFFXb26lwVPsSX4z5PdYE1CB-59q-2E/edit?usp=sharing",
+    "captured_at_utc": "2026-11-05T09:37:40+00:00"
+  },
+  "previous_pdf_versions": [
+    {
+      "file_name": "presentation.pdf",
+      "bytes": 1110512,
+      "sha256": "3606aad09dfa781d598cf8f407f1213bb09164d48cfcd88cb2e65ad2161b5bf6",
+      "method": "Google Slides PDF export",
+      "pages": 16,
+      "source_url": "https://docs.google.com/presentation/d/1falHqIKfTMqapFFXb26lwVPsSX4z5PdYE1CB-59q-2E/edit?usp=sharing",
+      "captured_at_utc": "2026-11-05T09:37:40+00:00",
+      "git_revision": "05eff3e876cd3a336221eb50d66945982749b2aa"
+    }
+  ],
+  "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
 }

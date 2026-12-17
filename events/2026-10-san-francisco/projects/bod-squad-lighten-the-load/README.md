@@ -4,7 +4,9 @@ Automated design criteria generation. The LATERAL product retrieves site specifi
 
 [Read the saved presentation PDF](presentation.pdf)
 
-[Download the PowerPoint copy](presentation.pptx)
+[Presentation in the shared Drive folder](<https://drive.google.com/file/d/1ylWqpJluEb1gXeQia5RrwMqxQhQEYVdN/view?usp=drivesdk>)
+
+[Download the earlier PowerPoint copy](presentation.pptx)
 
 [Team repository](<https://github.com/mattuan36/ncsea-hackathon>)
 

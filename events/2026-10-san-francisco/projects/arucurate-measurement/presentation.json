@@ -1,12 +1,17 @@
 {
-  "source_url": "https://docs.google.com/presentation/d/1YSxHqcRn8u89Xd7RcLcb1sqIy1H_UKdkQ5M2hZ-kdns/edit?usp=sharing",
-  "captured_at_utc": "2026-11-05T09:37:40+00:00",
+  "source_url": "https://drive.google.com/file/d/1UpoeKmmEtXPER4WSbGR0_D6WRI1cAKGp/view?usp=drivesdk",
+  "captured_at_utc": "2026-12-17T18:40:32+00:00",
   "publication_permission": "pending_confirmation",
   "pdf": {
     "file_name": "presentation.pdf",
-    "bytes": 1267513,
-    "sha256": "aee86dddb68469f7543006743acb7bf0d6c0a2176658af19247115bcd6b6b667",
-    "method": "Google Slides PDF export",
+    "bytes": 1266944,
+    "sha256": "9afebae43c002402a9bcb96e1660413542e6f47b98d3fec6faaecca24b37efc0",
+    "method": "Original PDF downloaded from organizer-provided Drive folder",
+    "source_url": "https://drive.google.com/file/d/1UpoeKmmEtXPER4WSbGR0_D6WRI1cAKGp/view?usp=drivesdk",
+    "source_file_id": "1UpoeKmmEtXPER4WSbGR0_D6WRI1cAKGp",
+    "source_file_name": "Site Photo Measure – Hackathon Pitch - Tuan Vo.pdf",
+    "source_modified_time": "2026-10-27T23:36:40.000Z",
+    "captured_at_utc": "2026-12-17T18:40:32+00:00",
     "pages": 10
   },
   "powerpoint": {
@@ -14,6 +19,21 @@
     "bytes": 6977701,
     "sha256": "592e713ea5d2d3256b57fa997946e093c2dd1f3084f6ce67bb52f84d553d9e2a",
     "method": "Google Slides PowerPoint export",
-    "storage": "project_folder"
-  }
+    "storage": "project_folder",
+    "source_url": "https://docs.google.com/presentation/d/1YSxHqcRn8u89Xd7RcLcb1sqIy1H_UKdkQ5M2hZ-kdns/edit?usp=sharing",
+    "captured_at_utc": "2026-11-05T09:37:40+00:00"
+  },
+  "previous_pdf_versions": [
+    {
+      "file_name": "presentation.pdf",
+      "bytes": 1267513,
+      "sha256": "aee86dddb68469f7543006743acb7bf0d6c0a2176658af19247115bcd6b6b667",
+      "method": "Google Slides PDF export",
+      "pages": 10,
+      "source_url": "https://docs.google.com/presentation/d/1YSxHqcRn8u89Xd7RcLcb1sqIy1H_UKdkQ5M2hZ-kdns/edit?usp=sharing",
+      "captured_at_utc": "2026-11-05T09:37:40+00:00",
+      "git_revision": "05eff3e876cd3a336221eb50d66945982749b2aa"
+    }
+  ],
+  "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
 }

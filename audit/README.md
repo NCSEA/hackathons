@@ -13,7 +13,7 @@ The 404 results establish that the submitted links could not be accessed publicl
 
 The code copies use the current default-branch commits recorded below. Confirm the event demo commits with teams before describing these copies as the original submissions. The [official event page](https://www.ncsea.com/summit/hackathon/) confirms October 27, 2026 as the event date.
 
-Sixteen presentation PDFs, thirteen PowerPoint copies, and one video are saved in project folders. All supplied presentation URLs are linked in the event index and project pages. [Anonymous access results](presentations.md) were checked November 5, 2026. Redistribution permissions still require confirmation. The participant contact fields and response workbook were excluded from the draft.
+Twenty-two presentation PDFs, thirteen PowerPoint copies, and one video are saved in project folders. All supplied presentation URLs are linked in the event index and project pages. [Anonymous access results](presentations.md) were checked November 5, 2026. Redistribution permissions still require confirmation. The participant contact fields and response workbook were excluded from the draft.
 
 A project license must cover the team's code. A license for a bundled dependency covers that dependency. Each copied project retains its license and notices.
 
@@ -54,7 +54,7 @@ The official event page asks participants to publish products and demos as open 
 1. Ask the five teams with unavailable repositories for a working link or access.
 2. Ask the fifteen teams without a project license for a license or written permission covering code archiving, redistribution, and attendee reuse.
 3. Confirm the demo branches and commits, including The Weight Watchers' `dev` branch.
-4. Resolve presentation links marked as requiring sign-in or with public access unconfirmed, and confirm permission before redistributing files. See the [presentation access report](presentations.md).
+4. Confirm permission before redistributing presentation files. All 23 projects have saved presentation material following the December 17 folder ingest. See the [presentation access report](presentations.md).
 5. Review the draft, select the organization repository name, and publish it under the organization account.
 
 ## Project evidence

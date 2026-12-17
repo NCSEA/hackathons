@@ -1,12 +1,17 @@
 {
-  "source_url": "https://docs.google.com/presentation/d/1-mUOc-Iu76loh-x-5IhViqnLo_MuYEBrBKSduwNsCbQ/edit?slide=id.g2ddefa9d463_0_0#slide=id.g2ddefa9d463_0_0",
-  "captured_at_utc": "2026-11-05T09:37:40+00:00",
+  "source_url": "https://drive.google.com/file/d/19RVBswNhxz1Hk1TohUlyLAEJ0dCSMCxI/view?usp=drivesdk",
+  "captured_at_utc": "2026-12-17T18:40:32+00:00",
   "publication_permission": "pending_confirmation",
   "pdf": {
     "file_name": "presentation.pdf",
-    "bytes": 3951109,
-    "sha256": "a9cee4c24b056639d0e97b9902b9bef8ea7ad5dd59592684a976372db51e9a32",
-    "method": "Google Slides PDF export",
+    "bytes": 3240304,
+    "sha256": "7e69c5e87e55f0d3d33dec957f4b87e89704ee14b17fa305a07ea72aaca35995",
+    "method": "Original PDF downloaded from organizer-provided Drive folder",
+    "source_url": "https://drive.google.com/file/d/19RVBswNhxz1Hk1TohUlyLAEJ0dCSMCxI/view?usp=drivesdk",
+    "source_file_id": "19RVBswNhxz1Hk1TohUlyLAEJ0dCSMCxI",
+    "source_file_name": "QuickShop Presentation - Ayla ShannonFrost.pdf",
+    "source_modified_time": "2026-10-28T00:01:30.000Z",
+    "captured_at_utc": "2026-12-17T18:40:32+00:00",
     "pages": 5
   },
   "powerpoint": {
@@ -14,6 +19,21 @@
     "bytes": 7970765,
     "sha256": "a0765e694735da1c1f065b0d06f58e5aeb1b9be93debf5922142786d8c2f36e2",
     "method": "Google Slides PowerPoint export",
-    "storage": "project_folder"
-  }
+    "storage": "project_folder",
+    "source_url": "https://docs.google.com/presentation/d/1-mUOc-Iu76loh-x-5IhViqnLo_MuYEBrBKSduwNsCbQ/edit?slide=id.g2ddefa9d463_0_0#slide=id.g2ddefa9d463_0_0",
+    "captured_at_utc": "2026-11-05T09:37:40+00:00"
+  },
+  "previous_pdf_versions": [
+    {
+      "file_name": "presentation.pdf",
+      "bytes": 3951109,
+      "sha256": "a9cee4c24b056639d0e97b9902b9bef8ea7ad5dd59592684a976372db51e9a32",
+      "method": "Google Slides PDF export",
+      "pages": 5,
+      "source_url": "https://docs.google.com/presentation/d/1-mUOc-Iu76loh-x-5IhViqnLo_MuYEBrBKSduwNsCbQ/edit?slide=id.g2ddefa9d463_0_0#slide=id.g2ddefa9d463_0_0",
+      "captured_at_utc": "2026-11-05T09:37:40+00:00",
+      "git_revision": "05eff3e876cd3a336221eb50d66945982749b2aa"
+    }
+  ],
+  "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
 }

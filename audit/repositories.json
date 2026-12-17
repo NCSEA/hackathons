@@ -49,14 +49,19 @@
         }
       ],
       "saved_presentation": {
-        "source_url": "https://docs.google.com/presentation/d/1S6bpGI4SZSAi8N1fsqyNJUzImZTq5TKM/edit?usp=sharing&ouid=102635066781642031264&rtpof=true&sd=true",
-        "captured_at_utc": "2026-11-05T09:37:40+00:00",
+        "source_url": "https://drive.google.com/file/d/1hVWTVZOwSd35bdK02mc0U34vfJSC8qnP/view?usp=drivesdk",
+        "captured_at_utc": "2026-12-17T18:40:32+00:00",
         "publication_permission": "pending_confirmation",
         "pdf": {
           "file_name": "presentation.pdf",
-          "bytes": 1368437,
-          "sha256": "24bc9936dc8222d961a445b1cb01ec7671ee09eea542af47d9c3f78339bfc50a",
-          "method": "PDF conversion of original PowerPoint using LibreOffice",
+          "bytes": 842968,
+          "sha256": "7f82a0c0b0945bfb83312f1af71b6662d1eb4642b3fdb3066b7c290ba0b6e26c",
+          "method": "Original PDF downloaded from organizer-provided Drive folder",
+          "source_url": "https://drive.google.com/file/d/1hVWTVZOwSd35bdK02mc0U34vfJSC8qnP/view?usp=drivesdk",
+          "source_file_id": "1hVWTVZOwSd35bdK02mc0U34vfJSC8qnP",
+          "source_file_name": "Exponent_MORGAN - Nathaniel Levine.pdf",
+          "source_modified_time": "2026-10-27T23:27:06.000Z",
+          "captured_at_utc": "2026-12-17T18:40:32+00:00",
           "pages": 7
         },
         "powerpoint": {
@@ -64,8 +69,38 @@
           "bytes": 10131602,
           "sha256": "d22f12ab93a0849b43ac2feab1cc8beb7a4557886f6286358cf3cbb294ed8b58",
           "method": "Original PowerPoint downloaded from Drive",
-          "storage": "project_folder"
-        }
+          "storage": "project_folder",
+          "source_url": "https://docs.google.com/presentation/d/1S6bpGI4SZSAi8N1fsqyNJUzImZTq5TKM/edit?usp=sharing&ouid=102635066781642031264&rtpof=true&sd=true",
+          "captured_at_utc": "2026-11-05T09:37:40+00:00"
+        },
+        "previous_pdf_versions": [
+          {
+            "file_name": "presentation.pdf",
+            "bytes": 1368437,
+            "sha256": "24bc9936dc8222d961a445b1cb01ec7671ee09eea542af47d9c3f78339bfc50a",
+            "method": "PDF conversion of original PowerPoint using LibreOffice",
+            "pages": 7,
+            "source_url": "https://docs.google.com/presentation/d/1S6bpGI4SZSAi8N1fsqyNJUzImZTq5TKM/edit?usp=sharing&ouid=102635066781642031264&rtpof=true&sd=true",
+            "captured_at_utc": "2026-11-05T09:37:40+00:00",
+            "git_revision": "05eff3e876cd3a336221eb50d66945982749b2aa"
+          }
+        ],
+        "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+      },
+      "presentation_upload_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      },
+      "folder_presentation_url": "https://drive.google.com/file/d/1hVWTVZOwSd35bdK02mc0U34vfJSC8qnP/view?usp=drivesdk",
+      "preferred_presentation_url": "https://drive.google.com/file/d/1hVWTVZOwSd35bdK02mc0U34vfJSC8qnP/view?usp=drivesdk",
+      "presentation_folder_access": {
+        "checked_at_utc": "2026-12-17T18:40:32+00:00",
+        "status": "downloaded_through_connected_drive",
+        "file_id": "1hVWTVZOwSd35bdK02mc0U34vfJSC8qnP",
+        "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
       }
     },
     {
@@ -124,14 +159,19 @@
         }
       ],
       "saved_presentation": {
-        "source_url": "https://docs.google.com/presentation/d/1lH4IL1Q9-ro73zTBJT32GJAOLuaKA75NMyL3HAzg1Ys/edit?usp=sharing",
-        "captured_at_utc": "2026-11-05T09:37:40+00:00",
+        "source_url": "https://drive.google.com/file/d/1ylWqpJluEb1gXeQia5RrwMqxQhQEYVdN/view?usp=drivesdk",
+        "captured_at_utc": "2026-12-17T18:40:32+00:00",
         "publication_permission": "pending_confirmation",
         "pdf": {
           "file_name": "presentation.pdf",
-          "bytes": 1702253,
-          "sha256": "d7b7063054e85dae4652386af6242ec8282b6b5a62bef2af7632a569ed637f61",
-          "method": "Google Slides PDF export",
+          "bytes": 1701767,
+          "sha256": "0931ffc62eee8652a29b39c87e33f45a2c029eea70cfdb4524b7afdc795e9a0d",
+          "method": "Original PDF downloaded from organizer-provided Drive folder",
+          "source_url": "https://drive.google.com/file/d/1ylWqpJluEb1gXeQia5RrwMqxQhQEYVdN/view?usp=drivesdk",
+          "source_file_id": "1ylWqpJluEb1gXeQia5RrwMqxQhQEYVdN",
+          "source_file_name": "Presentation - Conor.pdf",
+          "source_modified_time": "2026-10-27T23:29:58.000Z",
+          "captured_at_utc": "2026-12-17T18:40:32+00:00",
           "pages": 12
         },
         "powerpoint": {
@@ -139,8 +179,38 @@
           "bytes": 3155452,
           "sha256": "2bce62be9f82e402d37344fd38e59e384fbbd6bffd90bbcb0cbb0d30d5e757b4",
           "method": "Google Slides PowerPoint export",
-          "storage": "project_folder"
-        }
+          "storage": "project_folder",
+          "source_url": "https://docs.google.com/presentation/d/1lH4IL1Q9-ro73zTBJT32GJAOLuaKA75NMyL3HAzg1Ys/edit?usp=sharing",
+          "captured_at_utc": "2026-11-05T09:37:40+00:00"
+        },
+        "previous_pdf_versions": [
+          {
+            "file_name": "presentation.pdf",
+            "bytes": 1702253,
+            "sha256": "d7b7063054e85dae4652386af6242ec8282b6b5a62bef2af7632a569ed637f61",
+            "method": "Google Slides PDF export",
+            "pages": 12,
+            "source_url": "https://docs.google.com/presentation/d/1lH4IL1Q9-ro73zTBJT32GJAOLuaKA75NMyL3HAzg1Ys/edit?usp=sharing",
+            "captured_at_utc": "2026-11-05T09:37:40+00:00",
+            "git_revision": "05eff3e876cd3a336221eb50d66945982749b2aa"
+          }
+        ],
+        "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+      },
+      "presentation_upload_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      },
+      "folder_presentation_url": "https://drive.google.com/file/d/1ylWqpJluEb1gXeQia5RrwMqxQhQEYVdN/view?usp=drivesdk",
+      "preferred_presentation_url": "https://drive.google.com/file/d/1ylWqpJluEb1gXeQia5RrwMqxQhQEYVdN/view?usp=drivesdk",
+      "presentation_folder_access": {
+        "checked_at_utc": "2026-12-17T18:40:32+00:00",
+        "status": "downloaded_through_connected_drive",
+        "file_id": "1ylWqpJluEb1gXeQia5RrwMqxQhQEYVdN",
+        "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
       }
     },
     {
@@ -256,7 +326,39 @@
           "page_title": "Google Drive: Sign-in"
         }
       ],
-      "saved_presentation": null
+      "saved_presentation": {
+        "publication_permission": "pending_confirmation",
+        "source_url": "https://drive.google.com/file/d/1w59BrF-e-isNHTHeUkX55THVUrxjJHyn/view?usp=drivesdk",
+        "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV",
+        "captured_at_utc": "2026-12-17T18:40:32+00:00",
+        "pdf": {
+          "file_name": "presentation.pdf",
+          "bytes": 180858,
+          "sha256": "14a17ce7f9ace6372dad4cc45ec36928db81776ec9bc559f7dcd32fd4f2c3d25",
+          "method": "Original PDF downloaded from organizer-provided Drive folder",
+          "source_url": "https://drive.google.com/file/d/1w59BrF-e-isNHTHeUkX55THVUrxjJHyn/view?usp=drivesdk",
+          "source_file_id": "1w59BrF-e-isNHTHeUkX55THVUrxjJHyn",
+          "source_file_name": "bailout_presentation - Valerie Jimenez.pdf",
+          "source_modified_time": "2026-10-27T23:30:12.000Z",
+          "captured_at_utc": "2026-12-17T18:40:32+00:00",
+          "pages": 2
+        }
+      },
+      "presentation_upload_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      },
+      "folder_presentation_url": "https://drive.google.com/file/d/1w59BrF-e-isNHTHeUkX55THVUrxjJHyn/view?usp=drivesdk",
+      "preferred_presentation_url": "https://drive.google.com/file/d/1w59BrF-e-isNHTHeUkX55THVUrxjJHyn/view?usp=drivesdk",
+      "presentation_folder_access": {
+        "checked_at_utc": "2026-12-17T18:40:32+00:00",
+        "status": "downloaded_through_connected_drive",
+        "file_id": "1w59BrF-e-isNHTHeUkX55THVUrxjJHyn",
+        "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+      }
     },
     {
       "index": 4,
@@ -304,7 +406,39 @@
           "page_title": "Google Drive: Sign-in"
         }
       ],
-      "saved_presentation": null
+      "saved_presentation": {
+        "publication_permission": "pending_confirmation",
+        "source_url": "https://drive.google.com/file/d/1FqY9uDQhxS6paHN9_Thlf5d3ERomX_oH/view?usp=drivesdk",
+        "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV",
+        "captured_at_utc": "2026-12-17T18:40:32+00:00",
+        "pdf": {
+          "file_name": "presentation.pdf",
+          "bytes": 663176,
+          "sha256": "d71a3907c2f9dc432c2eac18bcbe79ebc0e34d1128dac38d670f25d58fdecba9",
+          "method": "Original PDF downloaded from organizer-provided Drive folder",
+          "source_url": "https://drive.google.com/file/d/1FqY9uDQhxS6paHN9_Thlf5d3ERomX_oH/view?usp=drivesdk",
+          "source_file_id": "1FqY9uDQhxS6paHN9_Thlf5d3ERomX_oH",
+          "source_file_name": "Scan2Plan Pipeline Slides - Catrina Longo.pdf",
+          "source_modified_time": "2026-10-27T23:30:32.000Z",
+          "captured_at_utc": "2026-12-17T18:40:32+00:00",
+          "pages": 9
+        }
+      },
+      "presentation_upload_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      },
+      "folder_presentation_url": "https://drive.google.com/file/d/1FqY9uDQhxS6paHN9_Thlf5d3ERomX_oH/view?usp=drivesdk",
+      "preferred_presentation_url": "https://drive.google.com/file/d/1FqY9uDQhxS6paHN9_Thlf5d3ERomX_oH/view?usp=drivesdk",
+      "presentation_folder_access": {
+        "checked_at_utc": "2026-12-17T18:40:32+00:00",
+        "status": "downloaded_through_connected_drive",
+        "file_id": "1FqY9uDQhxS6paHN9_Thlf5d3ERomX_oH",
+        "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+      }
     },
     {
       "index": 5,
@@ -343,7 +477,39 @@
           "page_title": "Google Drive: Sign-in"
         }
       ],
-      "saved_presentation": null
+      "saved_presentation": {
+        "publication_permission": "pending_confirmation",
+        "source_url": "https://drive.google.com/file/d/1ZzM8cHcpDC4KREXNS8svsvaoiC05_Qym/view?usp=drivesdk",
+        "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV",
+        "captured_at_utc": "2026-12-17T18:40:32+00:00",
+        "pdf": {
+          "file_name": "presentation.pdf",
+          "bytes": 609287,
+          "sha256": "1dd47cac2e492499c6ec9ba6d458bc5995b3729d02a21c9747a92ac0086adfa2",
+          "method": "Original PDF downloaded from organizer-provided Drive folder",
+          "source_url": "https://drive.google.com/file/d/1ZzM8cHcpDC4KREXNS8svsvaoiC05_Qym/view?usp=drivesdk",
+          "source_file_id": "1ZzM8cHcpDC4KREXNS8svsvaoiC05_Qym",
+          "source_file_name": "NCESA_2026_Coupling_Beam_Presentation (1).pptx - T Kwan.pdf",
+          "source_modified_time": "2026-10-27T23:33:08.000Z",
+          "captured_at_utc": "2026-12-17T18:40:32+00:00",
+          "pages": 11
+        }
+      },
+      "presentation_upload_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      },
+      "folder_presentation_url": "https://drive.google.com/file/d/1ZzM8cHcpDC4KREXNS8svsvaoiC05_Qym/view?usp=drivesdk",
+      "preferred_presentation_url": "https://drive.google.com/file/d/1ZzM8cHcpDC4KREXNS8svsvaoiC05_Qym/view?usp=drivesdk",
+      "presentation_folder_access": {
+        "checked_at_utc": "2026-12-17T18:40:32+00:00",
+        "status": "downloaded_through_connected_drive",
+        "file_id": "1ZzM8cHcpDC4KREXNS8svsvaoiC05_Qym",
+        "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+      }
     },
     {
       "index": 6,
@@ -394,17 +560,24 @@
       ],
       "saved_presentation": {
         "publication_permission": "pending_confirmation",
-        "source_url": "https://drive.google.com/file/d/1wjB8tGXcqneemQBkhJm5k5Nc7LRcz6P6/view?usp=drive_link",
-        "captured_at_utc": "2026-11-06T18:44:13+00:00",
+        "source_url": "https://drive.google.com/file/d/1Gjv3b9lD9ir3ThaY2XZ-OtQyrPLCYoKS/view?usp=drivesdk",
+        "captured_at_utc": "2026-12-17T18:40:32+00:00",
         "pdf": {
           "file_name": "presentation.pdf",
           "bytes": 1052520,
           "sha256": "76ab60fc8ad18da75ba6491236c240e99109965f77bb2cf1fe86d4b80b048704",
-          "method": "Original PDF supplied with organizer award results",
-          "source_url": "https://drive.google.com/file/d/1wjB8tGXcqneemQBkhJm5k5Nc7LRcz6P6/view?usp=drive_link",
-          "captured_at_utc": "2026-11-06T18:44:13+00:00",
+          "method": "Original PDF downloaded from organizer-provided Drive folder",
+          "source_url": "https://drive.google.com/file/d/1Gjv3b9lD9ir3ThaY2XZ-OtQyrPLCYoKS/view?usp=drivesdk",
+          "source_file_id": "1Gjv3b9lD9ir3ThaY2XZ-OtQyrPLCYoKS",
+          "source_file_name": "SWOOP_Presentation_Template - Frank Yuxing Fang.pdf",
+          "source_modified_time": "2026-10-27T23:34:18.000Z",
+          "captured_at_utc": "2026-12-17T18:40:32+00:00",
           "pages": 11
-        }
+        },
+        "equivalent_pdf_source_urls": [
+          "https://drive.google.com/file/d/1wjB8tGXcqneemQBkhJm5k5Nc7LRcz6P6/view?usp=drive_link"
+        ],
+        "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
       },
       "recognition": {
         "category": "Most Collaborative",
@@ -412,7 +585,21 @@
         "received_date": "2026-11-06"
       },
       "award_presentation_url": "https://drive.google.com/file/d/1wjB8tGXcqneemQBkhJm5k5Nc7LRcz6P6/view?usp=drive_link",
-      "preferred_presentation_url": "https://drive.google.com/file/d/1wjB8tGXcqneemQBkhJm5k5Nc7LRcz6P6/view?usp=drive_link"
+      "preferred_presentation_url": "https://drive.google.com/file/d/1Gjv3b9lD9ir3ThaY2XZ-OtQyrPLCYoKS/view?usp=drivesdk",
+      "presentation_upload_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      },
+      "folder_presentation_url": "https://drive.google.com/file/d/1Gjv3b9lD9ir3ThaY2XZ-OtQyrPLCYoKS/view?usp=drivesdk",
+      "presentation_folder_access": {
+        "checked_at_utc": "2026-12-17T18:40:32+00:00",
+        "status": "downloaded_through_connected_drive",
+        "file_id": "1Gjv3b9lD9ir3ThaY2XZ-OtQyrPLCYoKS",
+        "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+      }
     },
     {
       "index": 7,
@@ -463,17 +650,24 @@
       ],
       "saved_presentation": {
         "publication_permission": "pending_confirmation",
-        "source_url": "https://drive.google.com/file/d/16q8M-PlK9EOcSWf2qXEpTIeMtEYHLVvF/view?usp=drive_link",
-        "captured_at_utc": "2026-11-06T18:44:13+00:00",
+        "source_url": "https://drive.google.com/file/d/1Tsnte3RYHw7yEUFv60SWIFezTkBoTvHb/view?usp=drivesdk",
+        "captured_at_utc": "2026-12-17T18:40:32+00:00",
         "pdf": {
           "file_name": "presentation.pdf",
           "bytes": 765244,
           "sha256": "978eadd167d1d2835f69b9e783eb39c816705cc3bc234fea3ca7c3d7aaf0d653",
-          "method": "Original PDF supplied with organizer award results",
-          "source_url": "https://drive.google.com/file/d/16q8M-PlK9EOcSWf2qXEpTIeMtEYHLVvF/view?usp=drive_link",
-          "captured_at_utc": "2026-11-06T18:44:13+00:00",
+          "method": "Original PDF downloaded from organizer-provided Drive folder",
+          "source_url": "https://drive.google.com/file/d/1Tsnte3RYHw7yEUFv60SWIFezTkBoTvHb/view?usp=drivesdk",
+          "source_file_id": "1Tsnte3RYHw7yEUFv60SWIFezTkBoTvHb",
+          "source_file_name": "Bones — from sketch to structure - Sergio Chimal Ramírez.pdf",
+          "source_modified_time": "2026-10-27T23:35:42.000Z",
+          "captured_at_utc": "2026-12-17T18:40:32+00:00",
           "pages": 7
-        }
+        },
+        "equivalent_pdf_source_urls": [
+          "https://drive.google.com/file/d/16q8M-PlK9EOcSWf2qXEpTIeMtEYHLVvF/view?usp=drive_link"
+        ],
+        "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
       },
       "recognition": {
         "category": "Most Impactful",
@@ -481,7 +675,21 @@
         "received_date": "2026-11-06"
       },
       "award_presentation_url": "https://drive.google.com/file/d/16q8M-PlK9EOcSWf2qXEpTIeMtEYHLVvF/view?usp=drive_link",
-      "preferred_presentation_url": "https://drive.google.com/file/d/16q8M-PlK9EOcSWf2qXEpTIeMtEYHLVvF/view?usp=drive_link"
+      "preferred_presentation_url": "https://drive.google.com/file/d/1Tsnte3RYHw7yEUFv60SWIFezTkBoTvHb/view?usp=drivesdk",
+      "presentation_upload_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      },
+      "folder_presentation_url": "https://drive.google.com/file/d/1Tsnte3RYHw7yEUFv60SWIFezTkBoTvHb/view?usp=drivesdk",
+      "presentation_folder_access": {
+        "checked_at_utc": "2026-12-17T18:40:32+00:00",
+        "status": "downloaded_through_connected_drive",
+        "file_id": "1Tsnte3RYHw7yEUFv60SWIFezTkBoTvHb",
+        "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+      }
     },
     {
       "index": 8,
@@ -533,14 +741,19 @@
         }
       ],
       "saved_presentation": {
-        "source_url": "https://docs.google.com/presentation/d/1ygsQH5BRdMV8OjR3bXPxXQzpCrujdjB-TfQyJhwvOJE/edit?slide=id.h4f9f2eaec2351fae_3_59#slide=id.h4f9f2eaec2351fae_3_59",
-        "captured_at_utc": "2026-11-05T09:37:40+00:00",
+        "source_url": "https://drive.google.com/file/d/1Qh56L22g2iB4u3cJnce27UHpUjN4nBPz/view?usp=drivesdk",
+        "captured_at_utc": "2026-12-17T18:40:32+00:00",
         "publication_permission": "pending_confirmation",
         "pdf": {
           "file_name": "presentation.pdf",
-          "bytes": 515486,
-          "sha256": "14a0ad2ca84c9f9a938ebb5db84ca9b1c0d8a9b0e215f2d401d403276a6e08bf",
-          "method": "Google Slides PDF export",
+          "bytes": 708289,
+          "sha256": "7da3fc4fcbb748aac995ae24e29fb88f4ccf565d6c348e04552d5f15d16cfb56",
+          "method": "Original PDF downloaded from organizer-provided Drive folder",
+          "source_url": "https://drive.google.com/file/d/1Qh56L22g2iB4u3cJnce27UHpUjN4nBPz/view?usp=drivesdk",
+          "source_file_id": "1Qh56L22g2iB4u3cJnce27UHpUjN4nBPz",
+          "source_file_name": "keepTABS_presentation - Mary Kretschmar.pdf",
+          "source_modified_time": "2026-10-27T23:35:44.000Z",
+          "captured_at_utc": "2026-12-17T18:40:32+00:00",
           "pages": 7
         },
         "powerpoint": {
@@ -548,8 +761,38 @@
           "bytes": 752078,
           "sha256": "5c9b904fc3d554ed592b22179e6c7666c8e9d9185ae2ea0e61c80df1db18e4d1",
           "method": "Google Slides PowerPoint export",
-          "storage": "project_folder"
-        }
+          "storage": "project_folder",
+          "source_url": "https://docs.google.com/presentation/d/1ygsQH5BRdMV8OjR3bXPxXQzpCrujdjB-TfQyJhwvOJE/edit?slide=id.h4f9f2eaec2351fae_3_59#slide=id.h4f9f2eaec2351fae_3_59",
+          "captured_at_utc": "2026-11-05T09:37:40+00:00"
+        },
+        "previous_pdf_versions": [
+          {
+            "file_name": "presentation.pdf",
+            "bytes": 515486,
+            "sha256": "14a0ad2ca84c9f9a938ebb5db84ca9b1c0d8a9b0e215f2d401d403276a6e08bf",
+            "method": "Google Slides PDF export",
+            "pages": 7,
+            "source_url": "https://docs.google.com/presentation/d/1ygsQH5BRdMV8OjR3bXPxXQzpCrujdjB-TfQyJhwvOJE/edit?slide=id.h4f9f2eaec2351fae_3_59#slide=id.h4f9f2eaec2351fae_3_59",
+            "captured_at_utc": "2026-11-05T09:37:40+00:00",
+            "git_revision": "05eff3e876cd3a336221eb50d66945982749b2aa"
+          }
+        ],
+        "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+      },
+      "presentation_upload_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      },
+      "folder_presentation_url": "https://drive.google.com/file/d/1Qh56L22g2iB4u3cJnce27UHpUjN4nBPz/view?usp=drivesdk",
+      "preferred_presentation_url": "https://drive.google.com/file/d/1Qh56L22g2iB4u3cJnce27UHpUjN4nBPz/view?usp=drivesdk",
+      "presentation_folder_access": {
+        "checked_at_utc": "2026-12-17T18:40:32+00:00",
+        "status": "downloaded_through_connected_drive",
+        "file_id": "1Qh56L22g2iB4u3cJnce27UHpUjN4nBPz",
+        "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
       }
     },
     {
@@ -602,14 +845,19 @@
         }
       ],
       "saved_presentation": {
-        "source_url": "https://docs.google.com/presentation/d/1YSxHqcRn8u89Xd7RcLcb1sqIy1H_UKdkQ5M2hZ-kdns/edit?usp=sharing",
-        "captured_at_utc": "2026-11-05T09:37:40+00:00",
+        "source_url": "https://drive.google.com/file/d/1UpoeKmmEtXPER4WSbGR0_D6WRI1cAKGp/view?usp=drivesdk",
+        "captured_at_utc": "2026-12-17T18:40:32+00:00",
         "publication_permission": "pending_confirmation",
         "pdf": {
           "file_name": "presentation.pdf",
-          "bytes": 1267513,
-          "sha256": "aee86dddb68469f7543006743acb7bf0d6c0a2176658af19247115bcd6b6b667",
-          "method": "Google Slides PDF export",
+          "bytes": 1266944,
+          "sha256": "9afebae43c002402a9bcb96e1660413542e6f47b98d3fec6faaecca24b37efc0",
+          "method": "Original PDF downloaded from organizer-provided Drive folder",
+          "source_url": "https://drive.google.com/file/d/1UpoeKmmEtXPER4WSbGR0_D6WRI1cAKGp/view?usp=drivesdk",
+          "source_file_id": "1UpoeKmmEtXPER4WSbGR0_D6WRI1cAKGp",
+          "source_file_name": "Site Photo Measure – Hackathon Pitch - Tuan Vo.pdf",
+          "source_modified_time": "2026-10-27T23:36:40.000Z",
+          "captured_at_utc": "2026-12-17T18:40:32+00:00",
           "pages": 10
         },
         "powerpoint": {
@@ -617,8 +865,38 @@
           "bytes": 6977701,
           "sha256": "592e713ea5d2d3256b57fa997946e093c2dd1f3084f6ce67bb52f84d553d9e2a",
           "method": "Google Slides PowerPoint export",
-          "storage": "project_folder"
-        }
+          "storage": "project_folder",
+          "source_url": "https://docs.google.com/presentation/d/1YSxHqcRn8u89Xd7RcLcb1sqIy1H_UKdkQ5M2hZ-kdns/edit?usp=sharing",
+          "captured_at_utc": "2026-11-05T09:37:40+00:00"
+        },
+        "previous_pdf_versions": [
+          {
+            "file_name": "presentation.pdf",
+            "bytes": 1267513,
+            "sha256": "aee86dddb68469f7543006743acb7bf0d6c0a2176658af19247115bcd6b6b667",
+            "method": "Google Slides PDF export",
+            "pages": 10,
+            "source_url": "https://docs.google.com/presentation/d/1YSxHqcRn8u89Xd7RcLcb1sqIy1H_UKdkQ5M2hZ-kdns/edit?usp=sharing",
+            "captured_at_utc": "2026-11-05T09:37:40+00:00",
+            "git_revision": "05eff3e876cd3a336221eb50d66945982749b2aa"
+          }
+        ],
+        "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+      },
+      "presentation_upload_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      },
+      "folder_presentation_url": "https://drive.google.com/file/d/1UpoeKmmEtXPER4WSbGR0_D6WRI1cAKGp/view?usp=drivesdk",
+      "preferred_presentation_url": "https://drive.google.com/file/d/1UpoeKmmEtXPER4WSbGR0_D6WRI1cAKGp/view?usp=drivesdk",
+      "presentation_folder_access": {
+        "checked_at_utc": "2026-12-17T18:40:32+00:00",
+        "status": "downloaded_through_connected_drive",
+        "file_id": "1UpoeKmmEtXPER4WSbGR0_D6WRI1cAKGp",
+        "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
       }
     },
     {
@@ -730,16 +1008,19 @@
         }
       ],
       "saved_presentation": {
-        "source_url": "https://drive.google.com/file/d/16OCtqtkAPPD-X9vnoo9KVLEKcD3c_uT_/view?usp=drive_link",
-        "captured_at_utc": "2026-11-06T18:44:13+00:00",
+        "source_url": "https://drive.google.com/file/d/16rsZ3UOln76fQNVhJv_DAK8c3LpprZik/view?usp=drivesdk",
+        "captured_at_utc": "2026-12-17T18:40:32+00:00",
         "publication_permission": "pending_confirmation",
         "pdf": {
           "file_name": "presentation.pdf",
           "bytes": 2634693,
           "sha256": "16bb5dc087138b985eb4f84cb38dd2dec95e1a0a743cd0a2bd2c3d199318b86e",
-          "method": "Original PDF supplied with organizer award results",
-          "source_url": "https://drive.google.com/file/d/16OCtqtkAPPD-X9vnoo9KVLEKcD3c_uT_/view?usp=drive_link",
-          "captured_at_utc": "2026-11-06T18:44:13+00:00",
+          "method": "Original PDF downloaded from organizer-provided Drive folder",
+          "source_url": "https://drive.google.com/file/d/16rsZ3UOln76fQNVhJv_DAK8c3LpprZik/view?usp=drivesdk",
+          "source_file_id": "16rsZ3UOln76fQNVhJv_DAK8c3LpprZik",
+          "source_file_name": "BuildCraft (2) - Carlos Navea.pdf",
+          "source_modified_time": "2026-10-27T23:39:18.000Z",
+          "captured_at_utc": "2026-12-17T18:40:32+00:00",
           "pages": 5
         },
         "powerpoint": {
@@ -762,7 +1043,11 @@
             "captured_at_utc": "2026-11-05T09:37:40+00:00",
             "git_revision": "10d864798cb546e2d4e0b14bea8f79df71fe2b69"
           }
-        ]
+        ],
+        "equivalent_pdf_source_urls": [
+          "https://drive.google.com/file/d/16OCtqtkAPPD-X9vnoo9KVLEKcD3c_uT_/view?usp=drive_link"
+        ],
+        "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
       },
       "recognition": {
         "category": "Best Overall",
@@ -770,7 +1055,21 @@
         "received_date": "2026-11-06"
       },
       "award_presentation_url": "https://drive.google.com/file/d/16OCtqtkAPPD-X9vnoo9KVLEKcD3c_uT_/view?usp=drive_link",
-      "preferred_presentation_url": "https://drive.google.com/file/d/16OCtqtkAPPD-X9vnoo9KVLEKcD3c_uT_/view?usp=drive_link"
+      "preferred_presentation_url": "https://drive.google.com/file/d/16rsZ3UOln76fQNVhJv_DAK8c3LpprZik/view?usp=drivesdk",
+      "presentation_upload_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      },
+      "folder_presentation_url": "https://drive.google.com/file/d/16rsZ3UOln76fQNVhJv_DAK8c3LpprZik/view?usp=drivesdk",
+      "presentation_folder_access": {
+        "checked_at_utc": "2026-12-17T18:40:32+00:00",
+        "status": "downloaded_through_connected_drive",
+        "file_id": "16rsZ3UOln76fQNVhJv_DAK8c3LpprZik",
+        "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+      }
     },
     {
       "index": 12,
@@ -820,7 +1119,39 @@
           "page_title": "Google Drive: Sign-in"
         }
       ],
-      "saved_presentation": null
+      "saved_presentation": {
+        "publication_permission": "pending_confirmation",
+        "source_url": "https://drive.google.com/file/d/14_CY-DBiOqwsgop3-gCQNq3WtKTre0El/view?usp=drivesdk",
+        "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV",
+        "captured_at_utc": "2026-12-17T18:40:32+00:00",
+        "pdf": {
+          "file_name": "presentation.pdf",
+          "bytes": 764752,
+          "sha256": "3ec0e77cf2a054aa6c1f11d761eb41e9ba9134bd7bdfa0ba5fe3af46f1dd4530",
+          "method": "Original PDF downloaded from organizer-provided Drive folder",
+          "source_url": "https://drive.google.com/file/d/14_CY-DBiOqwsgop3-gCQNq3WtKTre0El/view?usp=drivesdk",
+          "source_file_id": "14_CY-DBiOqwsgop3-gCQNq3WtKTre0El",
+          "source_file_name": "Sketch2Frame - Austin Spinelli.pdf",
+          "source_modified_time": "2026-10-27T23:40:32.000Z",
+          "captured_at_utc": "2026-12-17T18:40:32+00:00",
+          "pages": 10
+        }
+      },
+      "presentation_upload_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      },
+      "folder_presentation_url": "https://drive.google.com/file/d/14_CY-DBiOqwsgop3-gCQNq3WtKTre0El/view?usp=drivesdk",
+      "preferred_presentation_url": "https://drive.google.com/file/d/14_CY-DBiOqwsgop3-gCQNq3WtKTre0El/view?usp=drivesdk",
+      "presentation_folder_access": {
+        "checked_at_utc": "2026-12-17T18:40:32+00:00",
+        "status": "downloaded_through_connected_drive",
+        "file_id": "14_CY-DBiOqwsgop3-gCQNq3WtKTre0El",
+        "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+      }
     },
     {
       "index": 13,
@@ -872,7 +1203,39 @@
           "page_title": "Google Drive: Sign-in"
         }
       ],
-      "saved_presentation": null
+      "saved_presentation": {
+        "publication_permission": "pending_confirmation",
+        "source_url": "https://drive.google.com/file/d/1uH1BON2FBdXltCckFBfZnMPAQMp8NPGe/view?usp=drivesdk",
+        "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV",
+        "captured_at_utc": "2026-12-17T18:40:32+00:00",
+        "pdf": {
+          "file_name": "presentation.pdf",
+          "bytes": 1299467,
+          "sha256": "c3d4739ad23b7ef4d81deb2c957f247b1229a8412b6699c302861c1060522c55",
+          "method": "Original PDF downloaded from organizer-provided Drive folder",
+          "source_url": "https://drive.google.com/file/d/1uH1BON2FBdXltCckFBfZnMPAQMp8NPGe/view?usp=drivesdk",
+          "source_file_id": "1uH1BON2FBdXltCckFBfZnMPAQMp8NPGe",
+          "source_file_name": "BigDelta Hackathon Final - Jean-Paul Sandrock.pdf",
+          "source_modified_time": "2026-10-27T23:43:02.000Z",
+          "captured_at_utc": "2026-12-17T18:40:32+00:00",
+          "pages": 9
+        }
+      },
+      "presentation_upload_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      },
+      "folder_presentation_url": "https://drive.google.com/file/d/1uH1BON2FBdXltCckFBfZnMPAQMp8NPGe/view?usp=drivesdk",
+      "preferred_presentation_url": "https://drive.google.com/file/d/1uH1BON2FBdXltCckFBfZnMPAQMp8NPGe/view?usp=drivesdk",
+      "presentation_folder_access": {
+        "checked_at_utc": "2026-12-17T18:40:32+00:00",
+        "status": "downloaded_through_connected_drive",
+        "file_id": "1uH1BON2FBdXltCckFBfZnMPAQMp8NPGe",
+        "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+      }
     },
     {
       "index": 14,
@@ -924,14 +1287,19 @@
         }
       ],
       "saved_presentation": {
-        "source_url": "https://docs.google.com/presentation/d/13Yll-aGBXdD7yGbPPh0CRFYPfQz1q0Ex/edit?usp=drive_link&ouid=103825464407646348686&rtpof=true&sd=true",
-        "captured_at_utc": "2026-11-05T09:37:40+00:00",
+        "source_url": "https://drive.google.com/file/d/1LkSJ4qEtqQE51PQG4kF7PWaD2Cby66OZ/view?usp=drivesdk",
+        "captured_at_utc": "2026-12-17T18:40:32+00:00",
         "publication_permission": "pending_confirmation",
         "pdf": {
           "file_name": "presentation.pdf",
-          "bytes": 1570884,
-          "sha256": "fe13df81994ff54031e10616478b40395414a1df761c21e6792f8ace919d3a95",
-          "method": "PDF conversion of original PowerPoint using LibreOffice",
+          "bytes": 1730649,
+          "sha256": "150e8d19736c17b32697cad819eeb35dafdaf4315ececde8e38e4be14a2ee40e",
+          "method": "Original PDF downloaded from organizer-provided Drive folder",
+          "source_url": "https://drive.google.com/file/d/1LkSJ4qEtqQE51PQG4kF7PWaD2Cby66OZ/view?usp=drivesdk",
+          "source_file_id": "1LkSJ4qEtqQE51PQG4kF7PWaD2Cby66OZ",
+          "source_file_name": "BigBuild-LFW-Shearwalls.pptx - Samuel Martin.pdf",
+          "source_modified_time": "2026-10-27T23:43:14.000Z",
+          "captured_at_utc": "2026-12-17T18:40:32+00:00",
           "pages": 12
         },
         "powerpoint": {
@@ -939,8 +1307,38 @@
           "bytes": 3478548,
           "sha256": "7dd229187471a87f9f7c0f44991a6278409a9c93be762051d7f619e775ddddb3",
           "method": "Original PowerPoint downloaded from Drive",
-          "storage": "project_folder"
-        }
+          "storage": "project_folder",
+          "source_url": "https://docs.google.com/presentation/d/13Yll-aGBXdD7yGbPPh0CRFYPfQz1q0Ex/edit?usp=drive_link&ouid=103825464407646348686&rtpof=true&sd=true",
+          "captured_at_utc": "2026-11-05T09:37:40+00:00"
+        },
+        "previous_pdf_versions": [
+          {
+            "file_name": "presentation.pdf",
+            "bytes": 1570884,
+            "sha256": "fe13df81994ff54031e10616478b40395414a1df761c21e6792f8ace919d3a95",
+            "method": "PDF conversion of original PowerPoint using LibreOffice",
+            "pages": 12,
+            "source_url": "https://docs.google.com/presentation/d/13Yll-aGBXdD7yGbPPh0CRFYPfQz1q0Ex/edit?usp=drive_link&ouid=103825464407646348686&rtpof=true&sd=true",
+            "captured_at_utc": "2026-11-05T09:37:40+00:00",
+            "git_revision": "05eff3e876cd3a336221eb50d66945982749b2aa"
+          }
+        ],
+        "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+      },
+      "presentation_upload_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      },
+      "folder_presentation_url": "https://drive.google.com/file/d/1LkSJ4qEtqQE51PQG4kF7PWaD2Cby66OZ/view?usp=drivesdk",
+      "preferred_presentation_url": "https://drive.google.com/file/d/1LkSJ4qEtqQE51PQG4kF7PWaD2Cby66OZ/view?usp=drivesdk",
+      "presentation_folder_access": {
+        "checked_at_utc": "2026-12-17T18:40:32+00:00",
+        "status": "downloaded_through_connected_drive",
+        "file_id": "1LkSJ4qEtqQE51PQG4kF7PWaD2Cby66OZ",
+        "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
       }
     },
     {
@@ -993,14 +1391,19 @@
         }
       ],
       "saved_presentation": {
-        "source_url": "https://docs.google.com/presentation/d/1falHqIKfTMqapFFXb26lwVPsSX4z5PdYE1CB-59q-2E/edit?usp=sharing",
-        "captured_at_utc": "2026-11-05T09:37:40+00:00",
+        "source_url": "https://drive.google.com/file/d/1ZT4AUJl5iBnpeEloKfvSymwFe3P4b2v6/view?usp=drivesdk",
+        "captured_at_utc": "2026-12-17T18:40:32+00:00",
         "publication_permission": "pending_confirmation",
         "pdf": {
           "file_name": "presentation.pdf",
-          "bytes": 1110512,
-          "sha256": "3606aad09dfa781d598cf8f407f1213bb09164d48cfcd88cb2e65ad2161b5bf6",
-          "method": "Google Slides PDF export",
+          "bytes": 1085925,
+          "sha256": "540d3de8923ccfc4191f2d90bd309e80130a6bfcb865c58286dfb3b24f7a8aea",
+          "method": "Original PDF downloaded from organizer-provided Drive folder",
+          "source_url": "https://drive.google.com/file/d/1ZT4AUJl5iBnpeEloKfvSymwFe3P4b2v6/view?usp=drivesdk",
+          "source_file_id": "1ZT4AUJl5iBnpeEloKfvSymwFe3P4b2v6",
+          "source_file_name": "ETABS Frame Optimization (1) - Luis Vasquez.pdf",
+          "source_modified_time": "2026-10-27T23:43:30.000Z",
+          "captured_at_utc": "2026-12-17T18:40:32+00:00",
           "pages": 16
         },
         "powerpoint": {
@@ -1008,8 +1411,38 @@
           "bytes": 2324850,
           "sha256": "2bee7d14b46c7d8254bb4246f44a1f028c9c969a88145344f0efad966fb7aecf",
           "method": "Google Slides PowerPoint export",
-          "storage": "project_folder"
-        }
+          "storage": "project_folder",
+          "source_url": "https://docs.google.com/presentation/d/1falHqIKfTMqapFFXb26lwVPsSX4z5PdYE1CB-59q-2E/edit?usp=sharing",
+          "captured_at_utc": "2026-11-05T09:37:40+00:00"
+        },
+        "previous_pdf_versions": [
+          {
+            "file_name": "presentation.pdf",
+            "bytes": 1110512,
+            "sha256": "3606aad09dfa781d598cf8f407f1213bb09164d48cfcd88cb2e65ad2161b5bf6",
+            "method": "Google Slides PDF export",
+            "pages": 16,
+            "source_url": "https://docs.google.com/presentation/d/1falHqIKfTMqapFFXb26lwVPsSX4z5PdYE1CB-59q-2E/edit?usp=sharing",
+            "captured_at_utc": "2026-11-05T09:37:40+00:00",
+            "git_revision": "05eff3e876cd3a336221eb50d66945982749b2aa"
+          }
+        ],
+        "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+      },
+      "presentation_upload_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      },
+      "folder_presentation_url": "https://drive.google.com/file/d/1ZT4AUJl5iBnpeEloKfvSymwFe3P4b2v6/view?usp=drivesdk",
+      "preferred_presentation_url": "https://drive.google.com/file/d/1ZT4AUJl5iBnpeEloKfvSymwFe3P4b2v6/view?usp=drivesdk",
+      "presentation_folder_access": {
+        "checked_at_utc": "2026-12-17T18:40:32+00:00",
+        "status": "downloaded_through_connected_drive",
+        "file_id": "1ZT4AUJl5iBnpeEloKfvSymwFe3P4b2v6",
+        "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
       }
     },
     {
@@ -1062,14 +1495,19 @@
         }
       ],
       "saved_presentation": {
-        "source_url": "https://docs.google.com/presentation/d/1R2NmwiSNwpJ6OyFNx_rKsN2aof7zkpNe/edit?usp=sharing&ouid=115405896285209132021&rtpof=true&sd=true",
-        "captured_at_utc": "2026-11-05T09:37:40+00:00",
+        "source_url": "https://drive.google.com/file/d/1KIm82FVujN4M6HKlPyXXxxNJ8O1gQeKT/view?usp=drivesdk",
+        "captured_at_utc": "2026-12-17T18:40:32+00:00",
         "publication_permission": "pending_confirmation",
         "pdf": {
           "file_name": "presentation.pdf",
-          "bytes": 667722,
-          "sha256": "9c0b6255ccd70ccebaf4d8352e67aaf85eba6e5f5f404a4b3a3433c52265d9eb",
-          "method": "PDF conversion of original PowerPoint using LibreOffice",
+          "bytes": 1651042,
+          "sha256": "c88fd3695f1b71966bbdb8d41ccc13042b3d27396e6a01be662c174ceef2dd8d",
+          "method": "Original PDF downloaded from organizer-provided Drive folder",
+          "source_url": "https://drive.google.com/file/d/1KIm82FVujN4M6HKlPyXXxxNJ8O1gQeKT/view?usp=drivesdk",
+          "source_file_id": "1KIm82FVujN4M6HKlPyXXxxNJ8O1gQeKT",
+          "source_file_name": "load-path-explorer-pitch  PDF - Josh Raney.pdf",
+          "source_modified_time": "2026-10-27T23:47:12.000Z",
+          "captured_at_utc": "2026-12-17T18:40:32+00:00",
           "pages": 4
         },
         "powerpoint": {
@@ -1077,13 +1515,43 @@
           "bytes": 909373,
           "sha256": "e3a2755ea8f7bde478c634e454b1e8e1368fa041a0e577022c39d7fade266a8d",
           "method": "Original PowerPoint downloaded from Drive",
-          "storage": "project_folder"
-        }
+          "storage": "project_folder",
+          "source_url": "https://docs.google.com/presentation/d/1R2NmwiSNwpJ6OyFNx_rKsN2aof7zkpNe/edit?usp=sharing&ouid=115405896285209132021&rtpof=true&sd=true",
+          "captured_at_utc": "2026-11-05T09:37:40+00:00"
+        },
+        "previous_pdf_versions": [
+          {
+            "file_name": "presentation.pdf",
+            "bytes": 667722,
+            "sha256": "9c0b6255ccd70ccebaf4d8352e67aaf85eba6e5f5f404a4b3a3433c52265d9eb",
+            "method": "PDF conversion of original PowerPoint using LibreOffice",
+            "pages": 4,
+            "source_url": "https://docs.google.com/presentation/d/1R2NmwiSNwpJ6OyFNx_rKsN2aof7zkpNe/edit?usp=sharing&ouid=115405896285209132021&rtpof=true&sd=true",
+            "captured_at_utc": "2026-11-05T09:37:40+00:00",
+            "git_revision": "05eff3e876cd3a336221eb50d66945982749b2aa"
+          }
+        ],
+        "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
       },
       "recognition": {
         "category": "Honorable Mention",
         "source": "Organizer-provided results",
         "received_date": "2026-11-06"
+      },
+      "presentation_upload_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      },
+      "folder_presentation_url": "https://drive.google.com/file/d/1KIm82FVujN4M6HKlPyXXxxNJ8O1gQeKT/view?usp=drivesdk",
+      "preferred_presentation_url": "https://drive.google.com/file/d/1KIm82FVujN4M6HKlPyXXxxNJ8O1gQeKT/view?usp=drivesdk",
+      "presentation_folder_access": {
+        "checked_at_utc": "2026-12-17T18:40:32+00:00",
+        "status": "downloaded_through_connected_drive",
+        "file_id": "1KIm82FVujN4M6HKlPyXXxxNJ8O1gQeKT",
+        "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
       }
     },
     {
@@ -1134,14 +1602,19 @@
         }
       ],
       "saved_presentation": {
-        "source_url": "https://docs.google.com/presentation/d/1jspoMjZ03agTsoLShcqIGvBNhwgAfqbBDZPdH0q1QEo/edit?usp=sharing",
-        "captured_at_utc": "2026-11-05T09:37:40+00:00",
+        "source_url": "https://drive.google.com/file/d/1FXjoEvr-OBKv_WEsnWi1CYyBOANzZeG9/view?usp=drivesdk",
+        "captured_at_utc": "2026-12-17T18:40:32+00:00",
         "publication_permission": "pending_confirmation",
         "pdf": {
           "file_name": "presentation.pdf",
-          "bytes": 1436960,
-          "sha256": "845045281ad88eeba29c45211598fa13dc5943a949d999034e3668344c53be29",
-          "method": "Google Slides PDF export",
+          "bytes": 1278796,
+          "sha256": "f5df0673451a62f7ec4b5d18b91f43301463bacf8ccc5cbba823b8b42fc2bf59",
+          "method": "Original PDF downloaded from organizer-provided Drive folder",
+          "source_url": "https://drive.google.com/file/d/1FXjoEvr-OBKv_WEsnWi1CYyBOANzZeG9/view?usp=drivesdk",
+          "source_file_id": "1FXjoEvr-OBKv_WEsnWi1CYyBOANzZeG9",
+          "source_file_name": "Shear Wall Interactive Design _ 3-minute concept - Muqiao Lin.pdf",
+          "source_modified_time": "2026-10-27T23:48:12.000Z",
+          "captured_at_utc": "2026-12-17T18:40:32+00:00",
           "pages": 7
         },
         "powerpoint": {
@@ -1149,8 +1622,38 @@
           "bytes": 7172892,
           "sha256": "61ed44f6cb3de942cf44b7663d03791cf14cd42210b0f75c9778605087b20bf4",
           "method": "Google Slides PowerPoint export",
-          "storage": "project_folder"
-        }
+          "storage": "project_folder",
+          "source_url": "https://docs.google.com/presentation/d/1jspoMjZ03agTsoLShcqIGvBNhwgAfqbBDZPdH0q1QEo/edit?usp=sharing",
+          "captured_at_utc": "2026-11-05T09:37:40+00:00"
+        },
+        "previous_pdf_versions": [
+          {
+            "file_name": "presentation.pdf",
+            "bytes": 1436960,
+            "sha256": "845045281ad88eeba29c45211598fa13dc5943a949d999034e3668344c53be29",
+            "method": "Google Slides PDF export",
+            "pages": 7,
+            "source_url": "https://docs.google.com/presentation/d/1jspoMjZ03agTsoLShcqIGvBNhwgAfqbBDZPdH0q1QEo/edit?usp=sharing",
+            "captured_at_utc": "2026-11-05T09:37:40+00:00",
+            "git_revision": "05eff3e876cd3a336221eb50d66945982749b2aa"
+          }
+        ],
+        "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+      },
+      "presentation_upload_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      },
+      "folder_presentation_url": "https://drive.google.com/file/d/1FXjoEvr-OBKv_WEsnWi1CYyBOANzZeG9/view?usp=drivesdk",
+      "preferred_presentation_url": "https://drive.google.com/file/d/1FXjoEvr-OBKv_WEsnWi1CYyBOANzZeG9/view?usp=drivesdk",
+      "presentation_folder_access": {
+        "checked_at_utc": "2026-12-17T18:40:32+00:00",
+        "status": "downloaded_through_connected_drive",
+        "file_id": "1FXjoEvr-OBKv_WEsnWi1CYyBOANzZeG9",
+        "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
       }
     },
     {
@@ -1200,7 +1703,39 @@
           "page_title": "Google Drive: Sign-in"
         }
       ],
-      "saved_presentation": null
+      "saved_presentation": {
+        "publication_permission": "pending_confirmation",
+        "source_url": "https://drive.google.com/file/d/1LVWJ7KSw7SibqIDLyyAV4eiu0utgEq41/view?usp=drivesdk",
+        "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV",
+        "captured_at_utc": "2026-12-17T18:40:32+00:00",
+        "pdf": {
+          "file_name": "presentation.pdf",
+          "bytes": 745743,
+          "sha256": "64b72aa6f7c471fd73a4c4182b3861929c9effb435ef3de15326192656156bdb",
+          "method": "Original PDF downloaded from organizer-provided Drive folder",
+          "source_url": "https://drive.google.com/file/d/1LVWJ7KSw7SibqIDLyyAV4eiu0utgEq41/view?usp=drivesdk",
+          "source_file_id": "1LVWJ7KSw7SibqIDLyyAV4eiu0utgEq41",
+          "source_file_name": "CopyPasteAnalyze_Final - Jason Ericksen.pdf",
+          "source_modified_time": "2026-10-27T23:48:22.000Z",
+          "captured_at_utc": "2026-12-17T18:40:32+00:00",
+          "pages": 11
+        }
+      },
+      "presentation_upload_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      },
+      "folder_presentation_url": "https://drive.google.com/file/d/1LVWJ7KSw7SibqIDLyyAV4eiu0utgEq41/view?usp=drivesdk",
+      "preferred_presentation_url": "https://drive.google.com/file/d/1LVWJ7KSw7SibqIDLyyAV4eiu0utgEq41/view?usp=drivesdk",
+      "presentation_folder_access": {
+        "checked_at_utc": "2026-12-17T18:40:32+00:00",
+        "status": "downloaded_through_connected_drive",
+        "file_id": "1LVWJ7KSw7SibqIDLyyAV4eiu0utgEq41",
+        "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+      }
     },
     {
       "index": 19,
@@ -1252,14 +1787,19 @@
         }
       ],
       "saved_presentation": {
-        "source_url": "https://docs.google.com/presentation/d/1Pm2Rnlks5zUGbSC7OeiENDAmcU2Tst1C/edit?usp=sharing&ouid=101071384086302952572&rtpof=true&sd=true",
-        "captured_at_utc": "2026-11-05T09:37:40+00:00",
+        "source_url": "https://drive.google.com/file/d/1okaCCser1EhKBRRpbMN1dzBcQaHqUy78/view?usp=drivesdk",
+        "captured_at_utc": "2026-12-17T18:40:32+00:00",
         "publication_permission": "pending_confirmation",
         "pdf": {
           "file_name": "presentation.pdf",
-          "bytes": 974035,
-          "sha256": "b6b2d36839a06c53339133d7d4d6ac63c7428de6cbbe5a990f80c02d03b1b95e",
-          "method": "PDF conversion of original PowerPoint using LibreOffice",
+          "bytes": 1128576,
+          "sha256": "89f55ecb1286acbe54f59d655d3397556bc02e8ef5ed46e5a6caf9e9e82dde23",
+          "method": "Original PDF downloaded from organizer-provided Drive folder",
+          "source_url": "https://drive.google.com/file/d/1okaCCser1EhKBRRpbMN1dzBcQaHqUy78/view?usp=drivesdk",
+          "source_file_id": "1okaCCser1EhKBRRpbMN1dzBcQaHqUy78",
+          "source_file_name": "SiteScribe_Project_Presentation_NCSEA_FINAL - Trevor Taylor.pdf",
+          "source_modified_time": "2026-10-27T23:50:06.000Z",
+          "captured_at_utc": "2026-12-17T18:40:32+00:00",
           "pages": 5
         },
         "powerpoint": {
@@ -1267,13 +1807,43 @@
           "bytes": 80789562,
           "sha256": "3202127a1b223e5d4a4b8f7b9d9465eeb08578b9f95f52b564b85c90b5538040",
           "method": "Original PowerPoint downloaded from Drive",
-          "storage": "prepared_for_event_release"
-        }
+          "storage": "prepared_for_event_release",
+          "source_url": "https://docs.google.com/presentation/d/1Pm2Rnlks5zUGbSC7OeiENDAmcU2Tst1C/edit?usp=sharing&ouid=101071384086302952572&rtpof=true&sd=true",
+          "captured_at_utc": "2026-11-05T09:37:40+00:00"
+        },
+        "previous_pdf_versions": [
+          {
+            "file_name": "presentation.pdf",
+            "bytes": 974035,
+            "sha256": "b6b2d36839a06c53339133d7d4d6ac63c7428de6cbbe5a990f80c02d03b1b95e",
+            "method": "PDF conversion of original PowerPoint using LibreOffice",
+            "pages": 5,
+            "source_url": "https://docs.google.com/presentation/d/1Pm2Rnlks5zUGbSC7OeiENDAmcU2Tst1C/edit?usp=sharing&ouid=101071384086302952572&rtpof=true&sd=true",
+            "captured_at_utc": "2026-11-05T09:37:40+00:00",
+            "git_revision": "05eff3e876cd3a336221eb50d66945982749b2aa"
+          }
+        ],
+        "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
       },
       "recognition": {
         "category": "Honorable Mention",
         "source": "Organizer-provided results",
         "received_date": "2026-11-06"
+      },
+      "presentation_upload_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      },
+      "folder_presentation_url": "https://drive.google.com/file/d/1okaCCser1EhKBRRpbMN1dzBcQaHqUy78/view?usp=drivesdk",
+      "preferred_presentation_url": "https://drive.google.com/file/d/1okaCCser1EhKBRRpbMN1dzBcQaHqUy78/view?usp=drivesdk",
+      "presentation_folder_access": {
+        "checked_at_utc": "2026-12-17T18:40:32+00:00",
+        "status": "downloaded_through_connected_drive",
+        "file_id": "1okaCCser1EhKBRRpbMN1dzBcQaHqUy78",
+        "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
       }
     },
     {
@@ -1327,14 +1897,19 @@
         }
       ],
       "saved_presentation": {
-        "source_url": "https://docs.google.com/presentation/d/187ilrzD4W4zJ571qLPhMNi_x6PWuJSb3/edit?usp=sharing&ouid=100321602891750960150&rtpof=true&sd=true",
-        "captured_at_utc": "2026-11-05T09:37:40+00:00",
+        "source_url": "https://drive.google.com/file/d/1NTutZoCh6XcFfHy7Vna3xnRrdbboWKdP/view?usp=drivesdk",
+        "captured_at_utc": "2026-12-17T18:40:32+00:00",
         "publication_permission": "pending_confirmation",
         "pdf": {
           "file_name": "presentation.pdf",
-          "bytes": 1791985,
-          "sha256": "dd19da21c2e2765eea69bc4b236b3ebcaa3039f68fa2165cc52c18417b2b7581",
-          "method": "PDF conversion of original PowerPoint using LibreOffice",
+          "bytes": 2126971,
+          "sha256": "5bc9723b533f2cf77de911898df35963c03872bc17fe747c32a898235bba20e1",
+          "method": "Original PDF downloaded from organizer-provided Drive folder",
+          "source_url": "https://drive.google.com/file/d/1NTutZoCh6XcFfHy7Vna3xnRrdbboWKdP/view?usp=drivesdk",
+          "source_file_id": "1NTutZoCh6XcFfHy7Vna3xnRrdbboWKdP",
+          "source_file_name": "SE_Manager_Pitch - Seth Roswurm.pdf",
+          "source_modified_time": "2026-10-27T23:57:28.000Z",
+          "captured_at_utc": "2026-12-17T18:40:32+00:00",
           "pages": 13
         },
         "powerpoint": {
@@ -1342,8 +1917,38 @@
           "bytes": 3106798,
           "sha256": "29eaec736782db8c66f544fb942faa85e373c20f26fcd45db699ff62ba13be09",
           "method": "Original PowerPoint downloaded from Drive",
-          "storage": "project_folder"
-        }
+          "storage": "project_folder",
+          "source_url": "https://docs.google.com/presentation/d/187ilrzD4W4zJ571qLPhMNi_x6PWuJSb3/edit?usp=sharing&ouid=100321602891750960150&rtpof=true&sd=true",
+          "captured_at_utc": "2026-11-05T09:37:40+00:00"
+        },
+        "previous_pdf_versions": [
+          {
+            "file_name": "presentation.pdf",
+            "bytes": 1791985,
+            "sha256": "dd19da21c2e2765eea69bc4b236b3ebcaa3039f68fa2165cc52c18417b2b7581",
+            "method": "PDF conversion of original PowerPoint using LibreOffice",
+            "pages": 13,
+            "source_url": "https://docs.google.com/presentation/d/187ilrzD4W4zJ571qLPhMNi_x6PWuJSb3/edit?usp=sharing&ouid=100321602891750960150&rtpof=true&sd=true",
+            "captured_at_utc": "2026-11-05T09:37:40+00:00",
+            "git_revision": "05eff3e876cd3a336221eb50d66945982749b2aa"
+          }
+        ],
+        "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+      },
+      "presentation_upload_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      },
+      "folder_presentation_url": "https://drive.google.com/file/d/1NTutZoCh6XcFfHy7Vna3xnRrdbboWKdP/view?usp=drivesdk",
+      "preferred_presentation_url": "https://drive.google.com/file/d/1NTutZoCh6XcFfHy7Vna3xnRrdbboWKdP/view?usp=drivesdk",
+      "presentation_folder_access": {
+        "checked_at_utc": "2026-12-17T18:40:32+00:00",
+        "status": "downloaded_through_connected_drive",
+        "file_id": "1NTutZoCh6XcFfHy7Vna3xnRrdbboWKdP",
+        "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
       }
     },
     {
@@ -1397,14 +2002,19 @@
         }
       ],
       "saved_presentation": {
-        "source_url": "https://docs.google.com/presentation/d/1-mUOc-Iu76loh-x-5IhViqnLo_MuYEBrBKSduwNsCbQ/edit?slide=id.g2ddefa9d463_0_0#slide=id.g2ddefa9d463_0_0",
-        "captured_at_utc": "2026-11-05T09:37:40+00:00",
+        "source_url": "https://drive.google.com/file/d/19RVBswNhxz1Hk1TohUlyLAEJ0dCSMCxI/view?usp=drivesdk",
+        "captured_at_utc": "2026-12-17T18:40:32+00:00",
         "publication_permission": "pending_confirmation",
         "pdf": {
           "file_name": "presentation.pdf",
-          "bytes": 3951109,
-          "sha256": "a9cee4c24b056639d0e97b9902b9bef8ea7ad5dd59592684a976372db51e9a32",
-          "method": "Google Slides PDF export",
+          "bytes": 3240304,
+          "sha256": "7e69c5e87e55f0d3d33dec957f4b87e89704ee14b17fa305a07ea72aaca35995",
+          "method": "Original PDF downloaded from organizer-provided Drive folder",
+          "source_url": "https://drive.google.com/file/d/19RVBswNhxz1Hk1TohUlyLAEJ0dCSMCxI/view?usp=drivesdk",
+          "source_file_id": "19RVBswNhxz1Hk1TohUlyLAEJ0dCSMCxI",
+          "source_file_name": "QuickShop Presentation - Ayla ShannonFrost.pdf",
+          "source_modified_time": "2026-10-28T00:01:30.000Z",
+          "captured_at_utc": "2026-12-17T18:40:32+00:00",
           "pages": 5
         },
         "powerpoint": {
@@ -1412,8 +2022,38 @@
           "bytes": 7970765,
           "sha256": "a0765e694735da1c1f065b0d06f58e5aeb1b9be93debf5922142786d8c2f36e2",
           "method": "Google Slides PowerPoint export",
-          "storage": "project_folder"
-        }
+          "storage": "project_folder",
+          "source_url": "https://docs.google.com/presentation/d/1-mUOc-Iu76loh-x-5IhViqnLo_MuYEBrBKSduwNsCbQ/edit?slide=id.g2ddefa9d463_0_0#slide=id.g2ddefa9d463_0_0",
+          "captured_at_utc": "2026-11-05T09:37:40+00:00"
+        },
+        "previous_pdf_versions": [
+          {
+            "file_name": "presentation.pdf",
+            "bytes": 3951109,
+            "sha256": "a9cee4c24b056639d0e97b9902b9bef8ea7ad5dd59592684a976372db51e9a32",
+            "method": "Google Slides PDF export",
+            "pages": 5,
+            "source_url": "https://docs.google.com/presentation/d/1-mUOc-Iu76loh-x-5IhViqnLo_MuYEBrBKSduwNsCbQ/edit?slide=id.g2ddefa9d463_0_0#slide=id.g2ddefa9d463_0_0",
+            "captured_at_utc": "2026-11-05T09:37:40+00:00",
+            "git_revision": "05eff3e876cd3a336221eb50d66945982749b2aa"
+          }
+        ],
+        "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+      },
+      "presentation_upload_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      },
+      "folder_presentation_url": "https://drive.google.com/file/d/19RVBswNhxz1Hk1TohUlyLAEJ0dCSMCxI/view?usp=drivesdk",
+      "preferred_presentation_url": "https://drive.google.com/file/d/19RVBswNhxz1Hk1TohUlyLAEJ0dCSMCxI/view?usp=drivesdk",
+      "presentation_folder_access": {
+        "checked_at_utc": "2026-12-17T18:40:32+00:00",
+        "status": "downloaded_through_connected_drive",
+        "file_id": "19RVBswNhxz1Hk1TohUlyLAEJ0dCSMCxI",
+        "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
       }
     },
     {
@@ -1464,14 +2104,19 @@
         }
       ],
       "saved_presentation": {
-        "source_url": "https://docs.google.com/presentation/d/1Wp-aPPwxY5XEabRaG1WdKcoJz6PCvL6-/edit?slide=id.p1#slide=id.p1",
-        "captured_at_utc": "2026-11-05T09:37:40+00:00",
+        "source_url": "https://drive.google.com/file/d/1hClj3rQSWXz8NRfJMsxyxdN2i869f-sx/view?usp=drivesdk",
+        "captured_at_utc": "2026-12-17T18:40:32+00:00",
         "publication_permission": "pending_confirmation",
         "pdf": {
           "file_name": "presentation.pdf",
-          "bytes": 2717102,
-          "sha256": "c663acecb678a0e58e7ab624cf2423035e3762d0d185aa775e7c122a96151c30",
-          "method": "PDF conversion of original PowerPoint using LibreOffice",
+          "bytes": 8466967,
+          "sha256": "964c3c0bdb872dcc340a13a0926554a047f2239be4cca53b250b96c31d0ead43",
+          "method": "Original PDF downloaded from organizer-provided Drive folder",
+          "source_url": "https://drive.google.com/file/d/1hClj3rQSWXz8NRfJMsxyxdN2i869f-sx/view?usp=drivesdk",
+          "source_file_id": "1hClj3rQSWXz8NRfJMsxyxdN2i869f-sx",
+          "source_file_name": "DomeStage - Fabiola Villela Zumaya.pdf",
+          "source_modified_time": "2026-10-28T00:02:56.000Z",
+          "captured_at_utc": "2026-12-17T18:40:32+00:00",
           "pages": 9
         },
         "powerpoint": {
@@ -1479,8 +2124,38 @@
           "bytes": 2828013,
           "sha256": "a27a3a4e1659955befff5f6aa591e4a6e5fd06815dae6c96f6be30836f96caf8",
           "method": "Original PowerPoint downloaded from Drive",
-          "storage": "project_folder"
-        }
+          "storage": "project_folder",
+          "source_url": "https://docs.google.com/presentation/d/1Wp-aPPwxY5XEabRaG1WdKcoJz6PCvL6-/edit?slide=id.p1#slide=id.p1",
+          "captured_at_utc": "2026-11-05T09:37:40+00:00"
+        },
+        "previous_pdf_versions": [
+          {
+            "file_name": "presentation.pdf",
+            "bytes": 2717102,
+            "sha256": "c663acecb678a0e58e7ab624cf2423035e3762d0d185aa775e7c122a96151c30",
+            "method": "PDF conversion of original PowerPoint using LibreOffice",
+            "pages": 9,
+            "source_url": "https://docs.google.com/presentation/d/1Wp-aPPwxY5XEabRaG1WdKcoJz6PCvL6-/edit?slide=id.p1#slide=id.p1",
+            "captured_at_utc": "2026-11-05T09:37:40+00:00",
+            "git_revision": "05eff3e876cd3a336221eb50d66945982749b2aa"
+          }
+        ],
+        "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+      },
+      "presentation_upload_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      },
+      "folder_presentation_url": "https://drive.google.com/file/d/1hClj3rQSWXz8NRfJMsxyxdN2i869f-sx/view?usp=drivesdk",
+      "preferred_presentation_url": "https://drive.google.com/file/d/1hClj3rQSWXz8NRfJMsxyxdN2i869f-sx/view?usp=drivesdk",
+      "presentation_folder_access": {
+        "checked_at_utc": "2026-12-17T18:40:32+00:00",
+        "status": "downloaded_through_connected_drive",
+        "file_id": "1hClj3rQSWXz8NRfJMsxyxdN2i869f-sx",
+        "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
       }
     }
   ],
@@ -1511,5 +2186,16 @@
       "SiteScribe"
     ]
   },
-  "presentation_files_updated_at_utc": "2026-11-06T18:44:13+00:00"
+  "presentation_files_updated_at_utc": "2026-11-06T18:44:13+00:00",
+  "presentation_uploads_rechecked_at_utc": "2026-11-10T19:03:38+00:00",
+  "presentation_folder_ingest": {
+    "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV",
+    "url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV",
+    "title": "Presentation Upload Oct 2026",
+    "captured_at_utc": "2026-12-17T18:40:32+00:00",
+    "folder_pdf_count": 21,
+    "matched_project_count": 21,
+    "total_projects_with_pdf": 22,
+    "total_projects_with_video": 1
+  }
 }

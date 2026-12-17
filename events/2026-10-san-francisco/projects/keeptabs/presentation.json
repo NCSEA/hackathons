@@ -1,12 +1,17 @@
 {
-  "source_url": "https://docs.google.com/presentation/d/1ygsQH5BRdMV8OjR3bXPxXQzpCrujdjB-TfQyJhwvOJE/edit?slide=id.h4f9f2eaec2351fae_3_59#slide=id.h4f9f2eaec2351fae_3_59",
-  "captured_at_utc": "2026-11-05T09:37:40+00:00",
+  "source_url": "https://drive.google.com/file/d/1Qh56L22g2iB4u3cJnce27UHpUjN4nBPz/view?usp=drivesdk",
+  "captured_at_utc": "2026-12-17T18:40:32+00:00",
   "publication_permission": "pending_confirmation",
   "pdf": {
     "file_name": "presentation.pdf",
-    "bytes": 515486,
-    "sha256": "14a0ad2ca84c9f9a938ebb5db84ca9b1c0d8a9b0e215f2d401d403276a6e08bf",
-    "method": "Google Slides PDF export",
+    "bytes": 708289,
+    "sha256": "7da3fc4fcbb748aac995ae24e29fb88f4ccf565d6c348e04552d5f15d16cfb56",
+    "method": "Original PDF downloaded from organizer-provided Drive folder",
+    "source_url": "https://drive.google.com/file/d/1Qh56L22g2iB4u3cJnce27UHpUjN4nBPz/view?usp=drivesdk",
+    "source_file_id": "1Qh56L22g2iB4u3cJnce27UHpUjN4nBPz",
+    "source_file_name": "keepTABS_presentation - Mary Kretschmar.pdf",
+    "source_modified_time": "2026-10-27T23:35:44.000Z",
+    "captured_at_utc": "2026-12-17T18:40:32+00:00",
     "pages": 7
   },
   "powerpoint": {
@@ -14,6 +19,21 @@
     "bytes": 752078,
     "sha256": "5c9b904fc3d554ed592b22179e6c7666c8e9d9185ae2ea0e61c80df1db18e4d1",
     "method": "Google Slides PowerPoint export",
-    "storage": "project_folder"
-  }
+    "storage": "project_folder",
+    "source_url": "https://docs.google.com/presentation/d/1ygsQH5BRdMV8OjR3bXPxXQzpCrujdjB-TfQyJhwvOJE/edit?slide=id.h4f9f2eaec2351fae_3_59#slide=id.h4f9f2eaec2351fae_3_59",
+    "captured_at_utc": "2026-11-05T09:37:40+00:00"
+  },
+  "previous_pdf_versions": [
+    {
+      "file_name": "presentation.pdf",
+      "bytes": 515486,
+      "sha256": "14a0ad2ca84c9f9a938ebb5db84ca9b1c0d8a9b0e215f2d401d403276a6e08bf",
+      "method": "Google Slides PDF export",
+      "pages": 7,
+      "source_url": "https://docs.google.com/presentation/d/1ygsQH5BRdMV8OjR3bXPxXQzpCrujdjB-TfQyJhwvOJE/edit?slide=id.h4f9f2eaec2351fae_3_59#slide=id.h4f9f2eaec2351fae_3_59",
+      "captured_at_utc": "2026-11-05T09:37:40+00:00",
+      "git_revision": "05eff3e876cd3a336221eb50d66945982749b2aa"
+    }
+  ],
+  "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
 }

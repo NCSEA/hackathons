@@ -4,7 +4,9 @@ Stage by stage Assembly Analysis Simulator
 
 [Read the saved presentation PDF](presentation.pdf)
 
-[Download the PowerPoint copy](presentation.pptx)
+[Presentation in the shared Drive folder](<https://drive.google.com/file/d/1hClj3rQSWXz8NRfJMsxyxdN2i869f-sx/view?usp=drivesdk>)
+
+[Download the earlier PowerPoint copy](presentation.pptx)
 
 [Team repository](<https://github.com/FabiolaVillela/HCKSF-GEO2026>)
 

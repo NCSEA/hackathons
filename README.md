@@ -4,7 +4,7 @@ Explore projects built at hackathons organized with NCSEA. Each project page inc
 
 | Event | Projects | Code copies | Saved presentations |
 | --- | --- | --- | --- |
-| [The Big Build, San Francisco, October 27, 2026](events/2026-10-san-francisco/README.md) | 23 | 3 | 16 PDFs and 1 video |
+| [The Big Build, San Francisco, October 27, 2026](events/2026-10-san-francisco/README.md) | 23 | 3 | 22 PDFs and 1 video |
 
 [Award winners and honorable mentions](events/2026-10-san-francisco/README.md#awards-and-acknowledgments)
 

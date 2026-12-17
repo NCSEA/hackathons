@@ -6,6 +6,8 @@ A structural optimization tool for a tall building structure with a concrete she
 
 [Read the saved presentation PDF](presentation.pdf)
 
+[Presentation in the shared Drive folder](<https://drive.google.com/file/d/1Gjv3b9lD9ir3ThaY2XZ-OtQyrPLCYoKS/view?usp=drivesdk>)
+
 [Organizer-provided presentation](<https://drive.google.com/file/d/1wjB8tGXcqneemQBkhJm5k5Nc7LRcz6P6/view?usp=drive_link>)
 
 [Team repository](<https://github.com/shearload/se-hackathon-point-tower>)

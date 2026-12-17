@@ -4,7 +4,9 @@ Create a web interface that allows users to upload a photo with an ArUco marker 
 
 [Read the saved presentation PDF](presentation.pdf)
 
-[Download the PowerPoint copy](presentation.pptx)
+[Presentation in the shared Drive folder](<https://drive.google.com/file/d/1UpoeKmmEtXPER4WSbGR0_D6WRI1cAKGp/view?usp=drivesdk>)
+
+[Download the earlier PowerPoint copy](presentation.pptx)
 
 [Team repository](<https://github.com/dgasparr/Table1Repo>)
 

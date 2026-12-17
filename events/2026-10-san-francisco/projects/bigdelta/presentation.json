@@ -1,0 +1,18 @@
+{
+  "publication_permission": "pending_confirmation",
+  "source_url": "https://drive.google.com/file/d/1uH1BON2FBdXltCckFBfZnMPAQMp8NPGe/view?usp=drivesdk",
+  "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV",
+  "captured_at_utc": "2026-12-17T18:40:32+00:00",
+  "pdf": {
+    "file_name": "presentation.pdf",
+    "bytes": 1299467,
+    "sha256": "c3d4739ad23b7ef4d81deb2c957f247b1229a8412b6699c302861c1060522c55",
+    "method": "Original PDF downloaded from organizer-provided Drive folder",
+    "source_url": "https://drive.google.com/file/d/1uH1BON2FBdXltCckFBfZnMPAQMp8NPGe/view?usp=drivesdk",
+    "source_file_id": "1uH1BON2FBdXltCckFBfZnMPAQMp8NPGe",
+    "source_file_name": "BigDelta Hackathon Final - Jean-Paul Sandrock.pdf",
+    "source_modified_time": "2026-10-27T23:43:02.000Z",
+    "captured_at_utc": "2026-12-17T18:40:32+00:00",
+    "pages": 9
+  }
+}

@@ -6,6 +6,8 @@ SiteScribe is a phone web app that lets structural engineers capture site observ
 
 [Read the saved presentation PDF](presentation.pdf)
 
+[Presentation in the shared Drive folder](<https://drive.google.com/file/d/1okaCCser1EhKBRRpbMN1dzBcQaHqUy78/view?usp=drivesdk>)
+
 The original PowerPoint is prepared separately for the event Release. It contains embedded media and is about 77 MiB.
 
 [Team repository](<https://github.com/RBB007/SiteScribe>)

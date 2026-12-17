@@ -1,12 +1,17 @@
 {
-  "source_url": "https://docs.google.com/presentation/d/1Pm2Rnlks5zUGbSC7OeiENDAmcU2Tst1C/edit?usp=sharing&ouid=101071384086302952572&rtpof=true&sd=true",
-  "captured_at_utc": "2026-11-05T09:37:40+00:00",
+  "source_url": "https://drive.google.com/file/d/1okaCCser1EhKBRRpbMN1dzBcQaHqUy78/view?usp=drivesdk",
+  "captured_at_utc": "2026-12-17T18:40:32+00:00",
   "publication_permission": "pending_confirmation",
   "pdf": {
     "file_name": "presentation.pdf",
-    "bytes": 974035,
-    "sha256": "b6b2d36839a06c53339133d7d4d6ac63c7428de6cbbe5a990f80c02d03b1b95e",
-    "method": "PDF conversion of original PowerPoint using LibreOffice",
+    "bytes": 1128576,
+    "sha256": "89f55ecb1286acbe54f59d655d3397556bc02e8ef5ed46e5a6caf9e9e82dde23",
+    "method": "Original PDF downloaded from organizer-provided Drive folder",
+    "source_url": "https://drive.google.com/file/d/1okaCCser1EhKBRRpbMN1dzBcQaHqUy78/view?usp=drivesdk",
+    "source_file_id": "1okaCCser1EhKBRRpbMN1dzBcQaHqUy78",
+    "source_file_name": "SiteScribe_Project_Presentation_NCSEA_FINAL - Trevor Taylor.pdf",
+    "source_modified_time": "2026-10-27T23:50:06.000Z",
+    "captured_at_utc": "2026-12-17T18:40:32+00:00",
     "pages": 5
   },
   "powerpoint": {
@@ -14,6 +19,21 @@
     "bytes": 80789562,
     "sha256": "3202127a1b223e5d4a4b8f7b9d9465eeb08578b9f95f52b564b85c90b5538040",
     "method": "Original PowerPoint downloaded from Drive",
-    "storage": "prepared_for_event_release"
-  }
+    "storage": "prepared_for_event_release",
+    "source_url": "https://docs.google.com/presentation/d/1Pm2Rnlks5zUGbSC7OeiENDAmcU2Tst1C/edit?usp=sharing&ouid=101071384086302952572&rtpof=true&sd=true",
+    "captured_at_utc": "2026-11-05T09:37:40+00:00"
+  },
+  "previous_pdf_versions": [
+    {
+      "file_name": "presentation.pdf",
+      "bytes": 974035,
+      "sha256": "b6b2d36839a06c53339133d7d4d6ac63c7428de6cbbe5a990f80c02d03b1b95e",
+      "method": "PDF conversion of original PowerPoint using LibreOffice",
+      "pages": 5,
+      "source_url": "https://docs.google.com/presentation/d/1Pm2Rnlks5zUGbSC7OeiENDAmcU2Tst1C/edit?usp=sharing&ouid=101071384086302952572&rtpof=true&sd=true",
+      "captured_at_utc": "2026-11-05T09:37:40+00:00",
+      "git_revision": "05eff3e876cd3a336221eb50d66945982749b2aa"
+    }
+  ],
+  "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
 }

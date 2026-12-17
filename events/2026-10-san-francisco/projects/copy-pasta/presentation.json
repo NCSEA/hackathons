@@ -1,0 +1,18 @@
+{
+  "publication_permission": "pending_confirmation",
+  "source_url": "https://drive.google.com/file/d/1LVWJ7KSw7SibqIDLyyAV4eiu0utgEq41/view?usp=drivesdk",
+  "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV",
+  "captured_at_utc": "2026-12-17T18:40:32+00:00",
+  "pdf": {
+    "file_name": "presentation.pdf",
+    "bytes": 745743,
+    "sha256": "64b72aa6f7c471fd73a4c4182b3861929c9effb435ef3de15326192656156bdb",
+    "method": "Original PDF downloaded from organizer-provided Drive folder",
+    "source_url": "https://drive.google.com/file/d/1LVWJ7KSw7SibqIDLyyAV4eiu0utgEq41/view?usp=drivesdk",
+    "source_file_id": "1LVWJ7KSw7SibqIDLyyAV4eiu0utgEq41",
+    "source_file_name": "CopyPasteAnalyze_Final - Jason Ericksen.pdf",
+    "source_modified_time": "2026-10-27T23:48:22.000Z",
+    "captured_at_utc": "2026-12-17T18:40:32+00:00",
+    "pages": 11
+  }
+}

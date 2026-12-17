@@ -1,6 +1,6 @@
 # Presentation links
 
-Every project has its submitted presentation material linked from the event index and its project page. The 43 original submission links and three organizer-provided award presentation links are preserved, including uploaded copies.
+All 23 projects have a saved presentation in the archive, with 22 PDFs and one video. Each project page also links to its submitted presentation materials. The 43 original submission links and three organizer-provided award presentation links are preserved, including uploaded copies.
 
 Anonymous access checked November 5, 2026. 14 slide decks, 1 video, and the Bailout live demo opened without sign-in. 26 links led to sign-in screens. The Slack file returned HTTP 403, so public access could not be confirmed.
 
@@ -8,35 +8,47 @@ These checks record link access. They do not establish permission to redistribut
 
 ## Saved copies
 
-Sixteen projects have a PDF copy in their project folders. Thirteen also have a downloadable PowerPoint copy there. Connection Grouper has a saved WebM video.
+The [organizer-provided Drive folder](https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV) contains 21 PDFs. All 21 were matched to projects and downloaded on December 17, 2026. Air Apparent's previously saved PDF and Connection Grouper's video complete coverage for all 23 projects.
 
-The archive combines Google Slides exports, original PDFs supplied by the organizer, and PDF conversions of downloaded PowerPoint originals. The PDF files preserve static slide content. Use the PowerPoint or original online link for embedded video, animations, and interactive content.
+Twenty-two projects have a PDF copy in their project folders. Thirteen also have a downloadable PowerPoint copy there. Connection Grouper has a saved WebM video.
+
+The archive uses the organizer-supplied PDFs for the 21 matching projects and the existing Google Slides PDF export for Air Apparent. PowerPoint files are earlier downloads and may differ from the supplied PDFs. The PDF files preserve static slide content. Use the PowerPoint or original online link for embedded video, animations, and interactive content.
 
 SiteScribe's original PowerPoint is about 77 MiB and is prepared separately for a future event Release. Its PDF is included in the repository. The original presentation link remains available.
 
-The six projects without a saved slide deck are Bailout, Scan2Plan, Shear Wall Design Optimization, Sketch2Frame, BigDelta, and Copy Pasta. Their submitted deck or upload links require access. Connection Grouper supplied a video, which is saved in its project folder.
+The previously missing decks for Bailout, Scan2Plan, Shear Wall Design Optimization, Sketch2Frame, BigDelta, and Copy Pasta have been saved from the supplied folder.
 
-The connected Drive account could not access any of the twenty-one uploaded backup files. Those source links remain in the project pages. Confirm the event's presentation publication permissions before publishing the downloaded files.
+On November 10, 2026, all twenty-one uploaded backup links were rechecked through the authenticated Google Drive connection with shared-drive support. Each returned HTTP 404. Google documents this response for missing files or files the connected account cannot read. Searches for the six missing projects and related titles found no usable presentation copies. [Google Drive error guidance](https://developers.google.com/workspace/drive/api/guides/handle-errors#notfound)
+
+The December 17 folder copies resolve the earlier retrieval gaps. Original submission URLs and their dated access checks are retained as provenance. Confirm the event's presentation publication permissions before publishing the downloaded files.
+
+All 182 pages in the 21 supplied PDFs rendered successfully during review. Two source issues were recorded. Bailout has clipped footer text on page 2, and Table Ten Corp. has a demo-media placeholder on page 9.
 
 | Project | Saved PDF or video | PowerPoint |
 | --- | --- | --- |
-| Exponent | [PDF](../events/2026-10-san-francisco/projects/exponent/presentation.pdf), 7 slides | [PowerPoint](../events/2026-10-san-francisco/projects/exponent/presentation.pptx) |
-| BOD Squad - Lighten the Load | [PDF](../events/2026-10-san-francisco/projects/bod-squad-lighten-the-load/presentation.pdf), 12 slides | [PowerPoint](../events/2026-10-san-francisco/projects/bod-squad-lighten-the-load/presentation.pptx) |
-| Air Apparent | [PDF](../events/2026-10-san-francisco/projects/air-apparent/presentation.pdf), 16 slides | [PowerPoint](../events/2026-10-san-francisco/projects/air-apparent/presentation.pptx) |
+| Exponent | [PDF](../events/2026-10-san-francisco/projects/exponent/presentation.pdf), 7 slides | [Earlier PowerPoint](../events/2026-10-san-francisco/projects/exponent/presentation.pptx) |
+| BOD Squad - Lighten the Load | [PDF](../events/2026-10-san-francisco/projects/bod-squad-lighten-the-load/presentation.pdf), 12 slides | [Earlier PowerPoint](../events/2026-10-san-francisco/projects/bod-squad-lighten-the-load/presentation.pptx) |
+| Air Apparent | [PDF](../events/2026-10-san-francisco/projects/air-apparent/presentation.pdf), 16 slides | [Earlier PowerPoint](../events/2026-10-san-francisco/projects/air-apparent/presentation.pptx) |
+| Bailout | [PDF](../events/2026-10-san-francisco/projects/bailout/presentation.pdf), 2 slides | — |
+| Scan2Plan | [PDF](../events/2026-10-san-francisco/projects/scan2plan/presentation.pdf), 9 slides | — |
+| Shear Wall Design Optimization | [PDF](../events/2026-10-san-francisco/projects/shear-wall-design-optimization/presentation.pdf), 11 slides | — |
 | the SWOOPs | [PDF](../events/2026-10-san-francisco/projects/the-swoops/presentation.pdf), 11 slides | — |
 | Bones | [PDF](../events/2026-10-san-francisco/projects/bones/presentation.pdf), 7 slides | — |
-| keepTABS | [PDF](../events/2026-10-san-francisco/projects/keeptabs/presentation.pdf), 7 slides | [PowerPoint](../events/2026-10-san-francisco/projects/keeptabs/presentation.pptx) |
-| AruCurate Measurement | [PDF](../events/2026-10-san-francisco/projects/arucurate-measurement/presentation.pdf), 10 slides | [PowerPoint](../events/2026-10-san-francisco/projects/arucurate-measurement/presentation.pptx) |
+| keepTABS | [PDF](../events/2026-10-san-francisco/projects/keeptabs/presentation.pdf), 7 slides | [Earlier PowerPoint](../events/2026-10-san-francisco/projects/keeptabs/presentation.pptx) |
+| AruCurate Measurement | [PDF](../events/2026-10-san-francisco/projects/arucurate-measurement/presentation.pdf), 10 slides | [Earlier PowerPoint](../events/2026-10-san-francisco/projects/arucurate-measurement/presentation.pptx) |
 | Connection Grouper | [Video](../events/2026-10-san-francisco/projects/connection-grouper/presentation.webm) | — |
 | Build Craft | [PDF](../events/2026-10-san-francisco/projects/build-craft/presentation.pdf), 5 slides | [Earlier PowerPoint](../events/2026-10-san-francisco/projects/build-craft/presentation.pptx) |
-| Table Ten Corp. | [PDF](../events/2026-10-san-francisco/projects/table-ten-corp/presentation.pdf), 12 slides | [PowerPoint](../events/2026-10-san-francisco/projects/table-ten-corp/presentation.pptx) |
-| Opti-Frame | [PDF](../events/2026-10-san-francisco/projects/opti-frame/presentation.pdf), 16 slides | [PowerPoint](../events/2026-10-san-francisco/projects/opti-frame/presentation.pptx) |
-| The Weight Watchers | [PDF](../events/2026-10-san-francisco/projects/the-weight-watchers/presentation.pdf), 4 slides | [PowerPoint](../events/2026-10-san-francisco/projects/the-weight-watchers/presentation.pptx) |
-| Shear Wall Interactive Design | [PDF](../events/2026-10-san-francisco/projects/shear-wall-interactive-design/presentation.pdf), 7 slides | [PowerPoint](../events/2026-10-san-francisco/projects/shear-wall-interactive-design/presentation.pptx) |
+| Sketch2Frame | [PDF](../events/2026-10-san-francisco/projects/sketch2frame/presentation.pdf), 10 slides | — |
+| BigDelta | [PDF](../events/2026-10-san-francisco/projects/bigdelta/presentation.pdf), 9 slides | — |
+| Table Ten Corp. | [PDF](../events/2026-10-san-francisco/projects/table-ten-corp/presentation.pdf), 12 slides | [Earlier PowerPoint](../events/2026-10-san-francisco/projects/table-ten-corp/presentation.pptx) |
+| Opti-Frame | [PDF](../events/2026-10-san-francisco/projects/opti-frame/presentation.pdf), 16 slides | [Earlier PowerPoint](../events/2026-10-san-francisco/projects/opti-frame/presentation.pptx) |
+| The Weight Watchers | [PDF](../events/2026-10-san-francisco/projects/the-weight-watchers/presentation.pdf), 4 slides | [Earlier PowerPoint](../events/2026-10-san-francisco/projects/the-weight-watchers/presentation.pptx) |
+| Shear Wall Interactive Design | [PDF](../events/2026-10-san-francisco/projects/shear-wall-interactive-design/presentation.pdf), 7 slides | [Earlier PowerPoint](../events/2026-10-san-francisco/projects/shear-wall-interactive-design/presentation.pptx) |
+| Copy Pasta | [PDF](../events/2026-10-san-francisco/projects/copy-pasta/presentation.pdf), 11 slides | — |
 | SiteScribe | [PDF](../events/2026-10-san-francisco/projects/sitescribe/presentation.pdf), 5 slides | Prepared for event Release |
-| SE Manager | [PDF](../events/2026-10-san-francisco/projects/se-manager/presentation.pdf), 13 slides | [PowerPoint](../events/2026-10-san-francisco/projects/se-manager/presentation.pptx) |
-| shopChecker | [PDF](../events/2026-10-san-francisco/projects/shopchecker/presentation.pdf), 5 slides | [PowerPoint](../events/2026-10-san-francisco/projects/shopchecker/presentation.pptx) |
-| DomeStage+ | [PDF](../events/2026-10-san-francisco/projects/domestage/presentation.pdf), 9 slides | [PowerPoint](../events/2026-10-san-francisco/projects/domestage/presentation.pptx) |
+| SE Manager | [PDF](../events/2026-10-san-francisco/projects/se-manager/presentation.pdf), 13 slides | [Earlier PowerPoint](../events/2026-10-san-francisco/projects/se-manager/presentation.pptx) |
+| shopChecker | [PDF](../events/2026-10-san-francisco/projects/shopchecker/presentation.pdf), 5 slides | [Earlier PowerPoint](../events/2026-10-san-francisco/projects/shopchecker/presentation.pptx) |
+| DomeStage+ | [PDF](../events/2026-10-san-francisco/projects/domestage/presentation.pdf), 9 slides | [Earlier PowerPoint](../events/2026-10-san-francisco/projects/domestage/presentation.pptx) |
 
 On November 6, the organizer supplied PDFs for Build Craft, the SWOOPs, and Bones. Build Craft's current PDF has 5 slides, while its earlier PowerPoint has 6. The previous PDF is recorded in its provenance metadata and Git history.
 

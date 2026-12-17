@@ -4,9 +4,11 @@ Light Frame Wood Shear Walls & Diaphragms
 
 [Read the saved presentation PDF](presentation.pdf)
 
-For video playback on slide 11, use the original online presentation below. The PDF shows the video's static thumbnail.
+[Presentation in the shared Drive folder](<https://drive.google.com/file/d/1LkSJ4qEtqQE51PQG4kF7PWaD2Cby66OZ/view?usp=drivesdk>)
 
-[Download the PowerPoint copy](presentation.pptx)
+The supplied PDF contains a demo-media placeholder on slide 9. Use the original online presentation or earlier PowerPoint below for the demonstrations.
+
+[Download the earlier PowerPoint copy](presentation.pptx)
 
 [Team repository](<https://github.com/scottbreneman/BigBuild-LFW-Shearwalls>)
 

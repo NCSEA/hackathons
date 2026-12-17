@@ -4,7 +4,9 @@ Optimize frame sizes for weight based on strength and drift checks. Use API to r
 
 [Read the saved presentation PDF](presentation.pdf)
 
-[Download the PowerPoint copy](presentation.pptx)
+[Presentation in the shared Drive folder](<https://drive.google.com/file/d/1ZT4AUJl5iBnpeEloKfvSymwFe3P4b2v6/view?usp=drivesdk>)
+
+[Download the earlier PowerPoint copy](presentation.pptx)
 
 [Team repository](<https://github.com/swarnak24-prog/HackathonNCSEA2026_SK>)
 

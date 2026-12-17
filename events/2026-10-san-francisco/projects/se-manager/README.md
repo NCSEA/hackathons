@@ -4,7 +4,9 @@ A structural engineering management platform to handle the business office and a
 
 [Read the saved presentation PDF](presentation.pdf)
 
-[Download the PowerPoint copy](presentation.pptx)
+[Presentation in the shared Drive folder](<https://drive.google.com/file/d/1NTutZoCh6XcFfHy7Vna3xnRrdbboWKdP/view?usp=drivesdk>)
+
+[Download the earlier PowerPoint copy](presentation.pptx)
 
 [Team repository](<https://github.com/sroswurm/SE_Manager>)
 

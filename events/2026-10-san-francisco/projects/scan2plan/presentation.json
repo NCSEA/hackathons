@@ -1,0 +1,18 @@
+{
+  "publication_permission": "pending_confirmation",
+  "source_url": "https://drive.google.com/file/d/1FqY9uDQhxS6paHN9_Thlf5d3ERomX_oH/view?usp=drivesdk",
+  "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV",
+  "captured_at_utc": "2026-12-17T18:40:32+00:00",
+  "pdf": {
+    "file_name": "presentation.pdf",
+    "bytes": 663176,
+    "sha256": "d71a3907c2f9dc432c2eac18bcbe79ebc0e34d1128dac38d670f25d58fdecba9",
+    "method": "Original PDF downloaded from organizer-provided Drive folder",
+    "source_url": "https://drive.google.com/file/d/1FqY9uDQhxS6paHN9_Thlf5d3ERomX_oH/view?usp=drivesdk",
+    "source_file_id": "1FqY9uDQhxS6paHN9_Thlf5d3ERomX_oH",
+    "source_file_name": "Scan2Plan Pipeline Slides - Catrina Longo.pdf",
+    "source_modified_time": "2026-10-27T23:30:32.000Z",
+    "captured_at_utc": "2026-12-17T18:40:32+00:00",
+    "pages": 9
+  }
+}

@@ -1,14 +1,21 @@
 {
   "publication_permission": "pending_confirmation",
-  "source_url": "https://drive.google.com/file/d/16q8M-PlK9EOcSWf2qXEpTIeMtEYHLVvF/view?usp=drive_link",
-  "captured_at_utc": "2026-11-06T18:44:13+00:00",
+  "source_url": "https://drive.google.com/file/d/1Tsnte3RYHw7yEUFv60SWIFezTkBoTvHb/view?usp=drivesdk",
+  "captured_at_utc": "2026-12-17T18:40:32+00:00",
   "pdf": {
     "file_name": "presentation.pdf",
     "bytes": 765244,
     "sha256": "978eadd167d1d2835f69b9e783eb39c816705cc3bc234fea3ca7c3d7aaf0d653",
-    "method": "Original PDF supplied with organizer award results",
-    "source_url": "https://drive.google.com/file/d/16q8M-PlK9EOcSWf2qXEpTIeMtEYHLVvF/view?usp=drive_link",
-    "captured_at_utc": "2026-11-06T18:44:13+00:00",
+    "method": "Original PDF downloaded from organizer-provided Drive folder",
+    "source_url": "https://drive.google.com/file/d/1Tsnte3RYHw7yEUFv60SWIFezTkBoTvHb/view?usp=drivesdk",
+    "source_file_id": "1Tsnte3RYHw7yEUFv60SWIFezTkBoTvHb",
+    "source_file_name": "Bones — from sketch to structure - Sergio Chimal Ramírez.pdf",
+    "source_modified_time": "2026-10-27T23:35:42.000Z",
+    "captured_at_utc": "2026-12-17T18:40:32+00:00",
     "pages": 7
-  }
+  },
+  "equivalent_pdf_source_urls": [
+    "https://drive.google.com/file/d/16q8M-PlK9EOcSWf2qXEpTIeMtEYHLVvF/view?usp=drive_link"
+  ],
+  "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
 }

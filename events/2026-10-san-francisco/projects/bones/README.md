@@ -6,6 +6,8 @@ The Concept Design Dashboard is an early-stage decision-support tool for structu
 
 [Read the saved presentation PDF](presentation.pdf)
 
+[Presentation in the shared Drive folder](<https://drive.google.com/file/d/1Tsnte3RYHw7yEUFv60SWIFezTkBoTvHb/view?usp=drivesdk>)
+
 [Organizer-provided presentation](<https://drive.google.com/file/d/16q8M-PlK9EOcSWf2qXEpTIeMtEYHLVvF/view?usp=drive_link>)
 
 [Team repository](<https://github.com/xmontoya-pe/2026-NCSEA-Hackathon-MM>)

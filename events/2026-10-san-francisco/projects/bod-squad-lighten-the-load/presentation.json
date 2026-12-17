@@ -1,12 +1,17 @@
 {
-  "source_url": "https://docs.google.com/presentation/d/1lH4IL1Q9-ro73zTBJT32GJAOLuaKA75NMyL3HAzg1Ys/edit?usp=sharing",
-  "captured_at_utc": "2026-11-05T09:37:40+00:00",
+  "source_url": "https://drive.google.com/file/d/1ylWqpJluEb1gXeQia5RrwMqxQhQEYVdN/view?usp=drivesdk",
+  "captured_at_utc": "2026-12-17T18:40:32+00:00",
   "publication_permission": "pending_confirmation",
   "pdf": {
     "file_name": "presentation.pdf",
-    "bytes": 1702253,
-    "sha256": "d7b7063054e85dae4652386af6242ec8282b6b5a62bef2af7632a569ed637f61",
-    "method": "Google Slides PDF export",
+    "bytes": 1701767,
+    "sha256": "0931ffc62eee8652a29b39c87e33f45a2c029eea70cfdb4524b7afdc795e9a0d",
+    "method": "Original PDF downloaded from organizer-provided Drive folder",
+    "source_url": "https://drive.google.com/file/d/1ylWqpJluEb1gXeQia5RrwMqxQhQEYVdN/view?usp=drivesdk",
+    "source_file_id": "1ylWqpJluEb1gXeQia5RrwMqxQhQEYVdN",
+    "source_file_name": "Presentation - Conor.pdf",
+    "source_modified_time": "2026-10-27T23:29:58.000Z",
+    "captured_at_utc": "2026-12-17T18:40:32+00:00",
     "pages": 12
   },
   "powerpoint": {
@@ -14,6 +19,21 @@
     "bytes": 3155452,
     "sha256": "2bce62be9f82e402d37344fd38e59e384fbbd6bffd90bbcb0cbb0d30d5e757b4",
     "method": "Google Slides PowerPoint export",
-    "storage": "project_folder"
-  }
+    "storage": "project_folder",
+    "source_url": "https://docs.google.com/presentation/d/1lH4IL1Q9-ro73zTBJT32GJAOLuaKA75NMyL3HAzg1Ys/edit?usp=sharing",
+    "captured_at_utc": "2026-11-05T09:37:40+00:00"
+  },
+  "previous_pdf_versions": [
+    {
+      "file_name": "presentation.pdf",
+      "bytes": 1702253,
+      "sha256": "d7b7063054e85dae4652386af6242ec8282b6b5a62bef2af7632a569ed637f61",
+      "method": "Google Slides PDF export",
+      "pages": 12,
+      "source_url": "https://docs.google.com/presentation/d/1lH4IL1Q9-ro73zTBJT32GJAOLuaKA75NMyL3HAzg1Ys/edit?usp=sharing",
+      "captured_at_utc": "2026-11-05T09:37:40+00:00",
+      "git_revision": "05eff3e876cd3a336221eb50d66945982749b2aa"
+    }
+  ],
+  "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
 }

@@ -6,7 +6,9 @@ Visual tool for tracking load path through a building.
 
 [Read the saved presentation PDF](presentation.pdf)
 
-[Download the PowerPoint copy](presentation.pptx)
+[Presentation in the shared Drive folder](<https://drive.google.com/file/d/1KIm82FVujN4M6HKlPyXXxxNJ8O1gQeKT/view?usp=drivesdk>)
+
+[Download the earlier PowerPoint copy](presentation.pptx)
 
 [Team repository](<https://github.com/THELaw688/Team-17-Hackathon-NCSEA>)
 

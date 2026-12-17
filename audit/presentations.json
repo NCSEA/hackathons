@@ -17,7 +17,14 @@
       "http_status": 200,
       "public_access": "sign_in_required",
       "resource_type": "presentation",
-      "page_title": "Google Drive: Sign-in"
+      "page_title": "Google Drive: Sign-in",
+      "connected_drive_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      }
     },
     {
       "index": 1,
@@ -35,7 +42,14 @@
       "http_status": 200,
       "public_access": "sign_in_required",
       "resource_type": "presentation",
-      "page_title": "Google Drive: Sign-in"
+      "page_title": "Google Drive: Sign-in",
+      "connected_drive_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      }
     },
     {
       "index": 2,
@@ -62,7 +76,14 @@
       "http_status": 200,
       "public_access": "sign_in_required",
       "resource_type": "presentation",
-      "page_title": "Google Drive: Sign-in"
+      "page_title": "Google Drive: Sign-in",
+      "connected_drive_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      }
     },
     {
       "index": 4,
@@ -80,7 +101,14 @@
       "http_status": 200,
       "public_access": "sign_in_required",
       "resource_type": "presentation",
-      "page_title": "Google Drive: Sign-in"
+      "page_title": "Google Drive: Sign-in",
+      "connected_drive_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      }
     },
     {
       "index": 5,
@@ -89,7 +117,14 @@
       "http_status": 200,
       "public_access": "sign_in_required",
       "resource_type": "presentation",
-      "page_title": "Google Drive: Sign-in"
+      "page_title": "Google Drive: Sign-in",
+      "connected_drive_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      }
     },
     {
       "index": 6,
@@ -107,7 +142,14 @@
       "http_status": 200,
       "public_access": "sign_in_required",
       "resource_type": "presentation",
-      "page_title": "Google Drive: Sign-in"
+      "page_title": "Google Drive: Sign-in",
+      "connected_drive_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      }
     },
     {
       "index": 7,
@@ -125,7 +167,14 @@
       "http_status": 200,
       "public_access": "sign_in_required",
       "resource_type": "presentation",
-      "page_title": "Google Drive: Sign-in"
+      "page_title": "Google Drive: Sign-in",
+      "connected_drive_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      }
     },
     {
       "index": 8,
@@ -143,7 +192,14 @@
       "http_status": 200,
       "public_access": "sign_in_required",
       "resource_type": "presentation",
-      "page_title": "Google Drive: Sign-in"
+      "page_title": "Google Drive: Sign-in",
+      "connected_drive_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      }
     },
     {
       "index": 9,
@@ -161,7 +217,14 @@
       "http_status": 200,
       "public_access": "sign_in_required",
       "resource_type": "presentation",
-      "page_title": "Google Drive: Sign-in"
+      "page_title": "Google Drive: Sign-in",
+      "connected_drive_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      }
     },
     {
       "index": 10,
@@ -188,7 +251,14 @@
       "http_status": 200,
       "public_access": "sign_in_required",
       "resource_type": "presentation",
-      "page_title": "Google Drive: Sign-in"
+      "page_title": "Google Drive: Sign-in",
+      "connected_drive_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      }
     },
     {
       "index": 12,
@@ -206,7 +276,14 @@
       "http_status": 200,
       "public_access": "sign_in_required",
       "resource_type": "presentation",
-      "page_title": "Google Drive: Sign-in"
+      "page_title": "Google Drive: Sign-in",
+      "connected_drive_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      }
     },
     {
       "index": 13,
@@ -224,7 +301,14 @@
       "http_status": 200,
       "public_access": "sign_in_required",
       "resource_type": "presentation",
-      "page_title": "Google Drive: Sign-in"
+      "page_title": "Google Drive: Sign-in",
+      "connected_drive_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      }
     },
     {
       "index": 14,
@@ -242,7 +326,14 @@
       "http_status": 200,
       "public_access": "sign_in_required",
       "resource_type": "presentation",
-      "page_title": "Google Drive: Sign-in"
+      "page_title": "Google Drive: Sign-in",
+      "connected_drive_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      }
     },
     {
       "index": 15,
@@ -260,7 +351,14 @@
       "http_status": 200,
       "public_access": "sign_in_required",
       "resource_type": "presentation",
-      "page_title": "Google Drive: Sign-in"
+      "page_title": "Google Drive: Sign-in",
+      "connected_drive_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      }
     },
     {
       "index": 16,
@@ -278,7 +376,14 @@
       "http_status": 200,
       "public_access": "sign_in_required",
       "resource_type": "presentation",
-      "page_title": "Google Drive: Sign-in"
+      "page_title": "Google Drive: Sign-in",
+      "connected_drive_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      }
     },
     {
       "index": 17,
@@ -296,7 +401,14 @@
       "http_status": 200,
       "public_access": "sign_in_required",
       "resource_type": "presentation",
-      "page_title": "Google Drive: Sign-in"
+      "page_title": "Google Drive: Sign-in",
+      "connected_drive_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      }
     },
     {
       "index": 18,
@@ -314,7 +426,14 @@
       "http_status": 200,
       "public_access": "sign_in_required",
       "resource_type": "presentation",
-      "page_title": "Google Drive: Sign-in"
+      "page_title": "Google Drive: Sign-in",
+      "connected_drive_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      }
     },
     {
       "index": 19,
@@ -332,7 +451,14 @@
       "http_status": 200,
       "public_access": "sign_in_required",
       "resource_type": "presentation",
-      "page_title": "Google Drive: Sign-in"
+      "page_title": "Google Drive: Sign-in",
+      "connected_drive_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      }
     },
     {
       "index": 20,
@@ -350,7 +476,14 @@
       "http_status": 200,
       "public_access": "sign_in_required",
       "resource_type": "presentation",
-      "page_title": "Google Drive: Sign-in"
+      "page_title": "Google Drive: Sign-in",
+      "connected_drive_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      }
     },
     {
       "index": 21,
@@ -368,7 +501,14 @@
       "http_status": 200,
       "public_access": "sign_in_required",
       "resource_type": "presentation",
-      "page_title": "Google Drive: Sign-in"
+      "page_title": "Google Drive: Sign-in",
+      "connected_drive_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      }
     },
     {
       "index": 22,
@@ -386,7 +526,14 @@
       "http_status": 200,
       "public_access": "sign_in_required",
       "resource_type": "presentation",
-      "page_title": "Google Drive: Sign-in"
+      "page_title": "Google Drive: Sign-in",
+      "connected_drive_access": {
+        "checked_at_utc": "2026-11-10T19:03:38+00:00",
+        "method": "Authenticated Google Drive file metadata request with shared-drive support",
+        "status": "unavailable_to_connected_account",
+        "http_status": 404,
+        "error_code": "NOT_FOUND"
+      }
     },
     {
       "index": 11,
@@ -420,6 +567,260 @@
       "resource_type": "pdf",
       "page_title": "Bones.pdf",
       "checked_at_utc": "2026-11-06T18:44:13+00:00"
+    },
+    {
+      "index": 22,
+      "kind": "organizer_folder_pdf",
+      "url": "https://drive.google.com/file/d/1hClj3rQSWXz8NRfJMsxyxdN2i869f-sx/view?usp=drivesdk",
+      "http_status": null,
+      "public_access": "not_checked_anonymously",
+      "connected_account_access": "downloaded",
+      "resource_type": "pdf",
+      "page_title": "DomeStage - Fabiola Villela Zumaya.pdf",
+      "checked_at_utc": "2026-12-17T18:40:32+00:00",
+      "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+    },
+    {
+      "index": 21,
+      "kind": "organizer_folder_pdf",
+      "url": "https://drive.google.com/file/d/19RVBswNhxz1Hk1TohUlyLAEJ0dCSMCxI/view?usp=drivesdk",
+      "http_status": null,
+      "public_access": "not_checked_anonymously",
+      "connected_account_access": "downloaded",
+      "resource_type": "pdf",
+      "page_title": "QuickShop Presentation - Ayla ShannonFrost.pdf",
+      "checked_at_utc": "2026-12-17T18:40:32+00:00",
+      "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+    },
+    {
+      "index": 20,
+      "kind": "organizer_folder_pdf",
+      "url": "https://drive.google.com/file/d/1NTutZoCh6XcFfHy7Vna3xnRrdbboWKdP/view?usp=drivesdk",
+      "http_status": null,
+      "public_access": "not_checked_anonymously",
+      "connected_account_access": "downloaded",
+      "resource_type": "pdf",
+      "page_title": "SE_Manager_Pitch - Seth Roswurm.pdf",
+      "checked_at_utc": "2026-12-17T18:40:32+00:00",
+      "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+    },
+    {
+      "index": 19,
+      "kind": "organizer_folder_pdf",
+      "url": "https://drive.google.com/file/d/1okaCCser1EhKBRRpbMN1dzBcQaHqUy78/view?usp=drivesdk",
+      "http_status": null,
+      "public_access": "not_checked_anonymously",
+      "connected_account_access": "downloaded",
+      "resource_type": "pdf",
+      "page_title": "SiteScribe_Project_Presentation_NCSEA_FINAL - Trevor Taylor.pdf",
+      "checked_at_utc": "2026-12-17T18:40:32+00:00",
+      "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+    },
+    {
+      "index": 18,
+      "kind": "organizer_folder_pdf",
+      "url": "https://drive.google.com/file/d/1LVWJ7KSw7SibqIDLyyAV4eiu0utgEq41/view?usp=drivesdk",
+      "http_status": null,
+      "public_access": "not_checked_anonymously",
+      "connected_account_access": "downloaded",
+      "resource_type": "pdf",
+      "page_title": "CopyPasteAnalyze_Final - Jason Ericksen.pdf",
+      "checked_at_utc": "2026-12-17T18:40:32+00:00",
+      "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+    },
+    {
+      "index": 17,
+      "kind": "organizer_folder_pdf",
+      "url": "https://drive.google.com/file/d/1FXjoEvr-OBKv_WEsnWi1CYyBOANzZeG9/view?usp=drivesdk",
+      "http_status": null,
+      "public_access": "not_checked_anonymously",
+      "connected_account_access": "downloaded",
+      "resource_type": "pdf",
+      "page_title": "Shear Wall Interactive Design _ 3-minute concept - Muqiao Lin.pdf",
+      "checked_at_utc": "2026-12-17T18:40:32+00:00",
+      "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+    },
+    {
+      "index": 16,
+      "kind": "organizer_folder_pdf",
+      "url": "https://drive.google.com/file/d/1KIm82FVujN4M6HKlPyXXxxNJ8O1gQeKT/view?usp=drivesdk",
+      "http_status": null,
+      "public_access": "not_checked_anonymously",
+      "connected_account_access": "downloaded",
+      "resource_type": "pdf",
+      "page_title": "load-path-explorer-pitch  PDF - Josh Raney.pdf",
+      "checked_at_utc": "2026-12-17T18:40:32+00:00",
+      "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+    },
+    {
+      "index": 15,
+      "kind": "organizer_folder_pdf",
+      "url": "https://drive.google.com/file/d/1ZT4AUJl5iBnpeEloKfvSymwFe3P4b2v6/view?usp=drivesdk",
+      "http_status": null,
+      "public_access": "not_checked_anonymously",
+      "connected_account_access": "downloaded",
+      "resource_type": "pdf",
+      "page_title": "ETABS Frame Optimization (1) - Luis Vasquez.pdf",
+      "checked_at_utc": "2026-12-17T18:40:32+00:00",
+      "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+    },
+    {
+      "index": 14,
+      "kind": "organizer_folder_pdf",
+      "url": "https://drive.google.com/file/d/1LkSJ4qEtqQE51PQG4kF7PWaD2Cby66OZ/view?usp=drivesdk",
+      "http_status": null,
+      "public_access": "not_checked_anonymously",
+      "connected_account_access": "downloaded",
+      "resource_type": "pdf",
+      "page_title": "BigBuild-LFW-Shearwalls.pptx - Samuel Martin.pdf",
+      "checked_at_utc": "2026-12-17T18:40:32+00:00",
+      "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+    },
+    {
+      "index": 13,
+      "kind": "organizer_folder_pdf",
+      "url": "https://drive.google.com/file/d/1uH1BON2FBdXltCckFBfZnMPAQMp8NPGe/view?usp=drivesdk",
+      "http_status": null,
+      "public_access": "not_checked_anonymously",
+      "connected_account_access": "downloaded",
+      "resource_type": "pdf",
+      "page_title": "BigDelta Hackathon Final - Jean-Paul Sandrock.pdf",
+      "checked_at_utc": "2026-12-17T18:40:32+00:00",
+      "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+    },
+    {
+      "index": 12,
+      "kind": "organizer_folder_pdf",
+      "url": "https://drive.google.com/file/d/14_CY-DBiOqwsgop3-gCQNq3WtKTre0El/view?usp=drivesdk",
+      "http_status": null,
+      "public_access": "not_checked_anonymously",
+      "connected_account_access": "downloaded",
+      "resource_type": "pdf",
+      "page_title": "Sketch2Frame - Austin Spinelli.pdf",
+      "checked_at_utc": "2026-12-17T18:40:32+00:00",
+      "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+    },
+    {
+      "index": 11,
+      "kind": "organizer_folder_pdf",
+      "url": "https://drive.google.com/file/d/16rsZ3UOln76fQNVhJv_DAK8c3LpprZik/view?usp=drivesdk",
+      "http_status": null,
+      "public_access": "not_checked_anonymously",
+      "connected_account_access": "downloaded",
+      "resource_type": "pdf",
+      "page_title": "BuildCraft (2) - Carlos Navea.pdf",
+      "checked_at_utc": "2026-12-17T18:40:32+00:00",
+      "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+    },
+    {
+      "index": 9,
+      "kind": "organizer_folder_pdf",
+      "url": "https://drive.google.com/file/d/1UpoeKmmEtXPER4WSbGR0_D6WRI1cAKGp/view?usp=drivesdk",
+      "http_status": null,
+      "public_access": "not_checked_anonymously",
+      "connected_account_access": "downloaded",
+      "resource_type": "pdf",
+      "page_title": "Site Photo Measure \u2013 Hackathon Pitch - Tuan Vo.pdf",
+      "checked_at_utc": "2026-12-17T18:40:32+00:00",
+      "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+    },
+    {
+      "index": 8,
+      "kind": "organizer_folder_pdf",
+      "url": "https://drive.google.com/file/d/1Qh56L22g2iB4u3cJnce27UHpUjN4nBPz/view?usp=drivesdk",
+      "http_status": null,
+      "public_access": "not_checked_anonymously",
+      "connected_account_access": "downloaded",
+      "resource_type": "pdf",
+      "page_title": "keepTABS_presentation - Mary Kretschmar.pdf",
+      "checked_at_utc": "2026-12-17T18:40:32+00:00",
+      "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+    },
+    {
+      "index": 7,
+      "kind": "organizer_folder_pdf",
+      "url": "https://drive.google.com/file/d/1Tsnte3RYHw7yEUFv60SWIFezTkBoTvHb/view?usp=drivesdk",
+      "http_status": null,
+      "public_access": "not_checked_anonymously",
+      "connected_account_access": "downloaded",
+      "resource_type": "pdf",
+      "page_title": "Bones \u2014 from sketch to structure - Sergio Chimal Rami\u0301rez.pdf",
+      "checked_at_utc": "2026-12-17T18:40:32+00:00",
+      "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+    },
+    {
+      "index": 6,
+      "kind": "organizer_folder_pdf",
+      "url": "https://drive.google.com/file/d/1Gjv3b9lD9ir3ThaY2XZ-OtQyrPLCYoKS/view?usp=drivesdk",
+      "http_status": null,
+      "public_access": "not_checked_anonymously",
+      "connected_account_access": "downloaded",
+      "resource_type": "pdf",
+      "page_title": "SWOOP_Presentation_Template - Frank Yuxing Fang.pdf",
+      "checked_at_utc": "2026-12-17T18:40:32+00:00",
+      "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+    },
+    {
+      "index": 5,
+      "kind": "organizer_folder_pdf",
+      "url": "https://drive.google.com/file/d/1ZzM8cHcpDC4KREXNS8svsvaoiC05_Qym/view?usp=drivesdk",
+      "http_status": null,
+      "public_access": "not_checked_anonymously",
+      "connected_account_access": "downloaded",
+      "resource_type": "pdf",
+      "page_title": "NCESA_2026_Coupling_Beam_Presentation (1).pptx - T Kwan.pdf",
+      "checked_at_utc": "2026-12-17T18:40:32+00:00",
+      "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+    },
+    {
+      "index": 4,
+      "kind": "organizer_folder_pdf",
+      "url": "https://drive.google.com/file/d/1FqY9uDQhxS6paHN9_Thlf5d3ERomX_oH/view?usp=drivesdk",
+      "http_status": null,
+      "public_access": "not_checked_anonymously",
+      "connected_account_access": "downloaded",
+      "resource_type": "pdf",
+      "page_title": "Scan2Plan Pipeline Slides - Catrina Longo.pdf",
+      "checked_at_utc": "2026-12-17T18:40:32+00:00",
+      "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+    },
+    {
+      "index": 3,
+      "kind": "organizer_folder_pdf",
+      "url": "https://drive.google.com/file/d/1w59BrF-e-isNHTHeUkX55THVUrxjJHyn/view?usp=drivesdk",
+      "http_status": null,
+      "public_access": "not_checked_anonymously",
+      "connected_account_access": "downloaded",
+      "resource_type": "pdf",
+      "page_title": "bailout_presentation - Valerie Jimenez.pdf",
+      "checked_at_utc": "2026-12-17T18:40:32+00:00",
+      "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+    },
+    {
+      "index": 1,
+      "kind": "organizer_folder_pdf",
+      "url": "https://drive.google.com/file/d/1ylWqpJluEb1gXeQia5RrwMqxQhQEYVdN/view?usp=drivesdk",
+      "http_status": null,
+      "public_access": "not_checked_anonymously",
+      "connected_account_access": "downloaded",
+      "resource_type": "pdf",
+      "page_title": "Presentation - Conor.pdf",
+      "checked_at_utc": "2026-12-17T18:40:32+00:00",
+      "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
+    },
+    {
+      "index": 0,
+      "kind": "organizer_folder_pdf",
+      "url": "https://drive.google.com/file/d/1hVWTVZOwSd35bdK02mc0U34vfJSC8qnP/view?usp=drivesdk",
+      "http_status": null,
+      "public_access": "not_checked_anonymously",
+      "connected_account_access": "downloaded",
+      "resource_type": "pdf",
+      "page_title": "Exponent_MORGAN - Nathaniel Levine.pdf",
+      "checked_at_utc": "2026-12-17T18:40:32+00:00",
+      "folder_id": "1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
     }
-  ]
+  ],
+  "connected_drive_rechecked_at_utc": "2026-11-10T19:03:38+00:00",
+  "organizer_folder_checked_at_utc": "2026-12-17T18:40:32+00:00"
 }

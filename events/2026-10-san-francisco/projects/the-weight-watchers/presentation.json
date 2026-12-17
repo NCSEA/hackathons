@@ -1,12 +1,17 @@
 {
-  "source_url": "https://docs.google.com/presentation/d/1R2NmwiSNwpJ6OyFNx_rKsN2aof7zkpNe/edit?usp=sharing&ouid=115405896285209132021&rtpof=true&sd=true",
-  "captured_at_utc": "2026-11-05T09:37:40+00:00",
+  "source_url": "https://drive.google.com/file/d/1KIm82FVujN4M6HKlPyXXxxNJ8O1gQeKT/view?usp=drivesdk",
+  "captured_at_utc": "2026-12-17T18:40:32+00:00",
   "publication_permission": "pending_confirmation",
   "pdf": {
     "file_name": "presentation.pdf",
-    "bytes": 667722,
-    "sha256": "9c0b6255ccd70ccebaf4d8352e67aaf85eba6e5f5f404a4b3a3433c52265d9eb",
-    "method": "PDF conversion of original PowerPoint using LibreOffice",
+    "bytes": 1651042,
+    "sha256": "c88fd3695f1b71966bbdb8d41ccc13042b3d27396e6a01be662c174ceef2dd8d",
+    "method": "Original PDF downloaded from organizer-provided Drive folder",
+    "source_url": "https://drive.google.com/file/d/1KIm82FVujN4M6HKlPyXXxxNJ8O1gQeKT/view?usp=drivesdk",
+    "source_file_id": "1KIm82FVujN4M6HKlPyXXxxNJ8O1gQeKT",
+    "source_file_name": "load-path-explorer-pitch  PDF - Josh Raney.pdf",
+    "source_modified_time": "2026-10-27T23:47:12.000Z",
+    "captured_at_utc": "2026-12-17T18:40:32+00:00",
     "pages": 4
   },
   "powerpoint": {
@@ -14,6 +19,21 @@
     "bytes": 909373,
     "sha256": "e3a2755ea8f7bde478c634e454b1e8e1368fa041a0e577022c39d7fade266a8d",
     "method": "Original PowerPoint downloaded from Drive",
-    "storage": "project_folder"
-  }
+    "storage": "project_folder",
+    "source_url": "https://docs.google.com/presentation/d/1R2NmwiSNwpJ6OyFNx_rKsN2aof7zkpNe/edit?usp=sharing&ouid=115405896285209132021&rtpof=true&sd=true",
+    "captured_at_utc": "2026-11-05T09:37:40+00:00"
+  },
+  "previous_pdf_versions": [
+    {
+      "file_name": "presentation.pdf",
+      "bytes": 667722,
+      "sha256": "9c0b6255ccd70ccebaf4d8352e67aaf85eba6e5f5f404a4b3a3433c52265d9eb",
+      "method": "PDF conversion of original PowerPoint using LibreOffice",
+      "pages": 4,
+      "source_url": "https://docs.google.com/presentation/d/1R2NmwiSNwpJ6OyFNx_rKsN2aof7zkpNe/edit?usp=sharing&ouid=115405896285209132021&rtpof=true&sd=true",
+      "captured_at_utc": "2026-11-05T09:37:40+00:00",
+      "git_revision": "05eff3e876cd3a336221eb50d66945982749b2aa"
+    }
+  ],
+  "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
 }

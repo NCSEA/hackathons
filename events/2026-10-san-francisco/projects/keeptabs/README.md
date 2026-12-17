@@ -4,9 +4,9 @@ Visual interface for reviewing changes between two model versions. There is also
 
 [Read the saved presentation PDF](presentation.pdf)
 
-For the video demonstrations on slide 4, use the original online presentation below. The PDF shows a video placeholder.
+[Presentation in the shared Drive folder](<https://drive.google.com/file/d/1Qh56L22g2iB4u3cJnce27UHpUjN4nBPz/view?usp=drivesdk>)
 
-[Download the PowerPoint copy](presentation.pptx)
+[Download the earlier PowerPoint copy](presentation.pptx)
 
 [Team repository](<https://github.com/thomasjlittle/keepTABS>)
 

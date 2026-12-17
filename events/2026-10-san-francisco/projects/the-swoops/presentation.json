@@ -1,14 +1,21 @@
 {
   "publication_permission": "pending_confirmation",
-  "source_url": "https://drive.google.com/file/d/1wjB8tGXcqneemQBkhJm5k5Nc7LRcz6P6/view?usp=drive_link",
-  "captured_at_utc": "2026-11-06T18:44:13+00:00",
+  "source_url": "https://drive.google.com/file/d/1Gjv3b9lD9ir3ThaY2XZ-OtQyrPLCYoKS/view?usp=drivesdk",
+  "captured_at_utc": "2026-12-17T18:40:32+00:00",
   "pdf": {
     "file_name": "presentation.pdf",
     "bytes": 1052520,
     "sha256": "76ab60fc8ad18da75ba6491236c240e99109965f77bb2cf1fe86d4b80b048704",
-    "method": "Original PDF supplied with organizer award results",
-    "source_url": "https://drive.google.com/file/d/1wjB8tGXcqneemQBkhJm5k5Nc7LRcz6P6/view?usp=drive_link",
-    "captured_at_utc": "2026-11-06T18:44:13+00:00",
+    "method": "Original PDF downloaded from organizer-provided Drive folder",
+    "source_url": "https://drive.google.com/file/d/1Gjv3b9lD9ir3ThaY2XZ-OtQyrPLCYoKS/view?usp=drivesdk",
+    "source_file_id": "1Gjv3b9lD9ir3ThaY2XZ-OtQyrPLCYoKS",
+    "source_file_name": "SWOOP_Presentation_Template - Frank Yuxing Fang.pdf",
+    "source_modified_time": "2026-10-27T23:34:18.000Z",
+    "captured_at_utc": "2026-12-17T18:40:32+00:00",
     "pages": 11
-  }
+  },
+  "equivalent_pdf_source_urls": [
+    "https://drive.google.com/file/d/1wjB8tGXcqneemQBkhJm5k5Nc7LRcz6P6/view?usp=drive_link"
+  ],
+  "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
 }

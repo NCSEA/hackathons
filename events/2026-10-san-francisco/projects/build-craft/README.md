@@ -8,6 +8,8 @@ Mission: Help kids see that every building is a series of tradeoffs, and that sm
 
 [Read the saved presentation PDF](presentation.pdf)
 
+[Presentation in the shared Drive folder](<https://drive.google.com/file/d/16rsZ3UOln76fQNVhJv_DAK8c3LpprZik/view?usp=drivesdk>)
+
 [Organizer-provided presentation](<https://drive.google.com/file/d/16OCtqtkAPPD-X9vnoo9KVLEKcD3c_uT_/view?usp=drive_link>)
 
 [Download the earlier PowerPoint copy](presentation.pptx)

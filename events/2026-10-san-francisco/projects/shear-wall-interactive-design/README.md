@@ -4,7 +4,9 @@ Using python to visualize design results from Excel and to iterate wall updates 
 
 [Read the saved presentation PDF](presentation.pdf)
 
-[Download the PowerPoint copy](presentation.pptx)
+[Presentation in the shared Drive folder](<https://drive.google.com/file/d/1FXjoEvr-OBKv_WEsnWi1CYyBOANzZeG9/view?usp=drivesdk>)
+
+[Download the earlier PowerPoint copy](presentation.pptx)
 
 [Team repository](<https://github.com/KPFF-Consulting-Engineers/Conc-SW-Visualization->)
 

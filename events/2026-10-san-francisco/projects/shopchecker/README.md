@@ -4,7 +4,9 @@ A shop drawing comparison tool to save time in shop drawing reviews
 
 [Read the saved presentation PDF](presentation.pdf)
 
-[Download the PowerPoint copy](presentation.pptx)
+[Presentation in the shared Drive folder](<https://drive.google.com/file/d/19RVBswNhxz1Hk1TohUlyLAEJ0dCSMCxI/view?usp=drivesdk>)
+
+[Download the earlier PowerPoint copy](presentation.pptx)
 
 [Team repository](<https://github.com/chardgeorge/shop_drawing_reviewer>)
 

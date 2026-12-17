@@ -2,6 +2,10 @@
 
 Copy Paste Analyze
 
+[Read the saved presentation PDF](presentation.pdf)
+
+[Presentation in the shared Drive folder](<https://drive.google.com/file/d/1LVWJ7KSw7SibqIDLyyAV4eiu0utgEq41/view?usp=drivesdk>)
+
 [Team repository](<https://github.com/SteveMan67/CopyPasteAnalyze>)
 
 [Shared presentation](<https://atmiprecast-my.sharepoint.com/:p:/g/personal/jason_ericksen_3104_atmicompanies_com/IQBtCSFtKKfnRbJds3_ucwJNAUPycE14yTUWP9mQw91XADM?e=qXj2Qb>) (sign-in required)

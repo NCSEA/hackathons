@@ -1,12 +1,17 @@
 {
-  "source_url": "https://docs.google.com/presentation/d/1S6bpGI4SZSAi8N1fsqyNJUzImZTq5TKM/edit?usp=sharing&ouid=102635066781642031264&rtpof=true&sd=true",
-  "captured_at_utc": "2026-11-05T09:37:40+00:00",
+  "source_url": "https://drive.google.com/file/d/1hVWTVZOwSd35bdK02mc0U34vfJSC8qnP/view?usp=drivesdk",
+  "captured_at_utc": "2026-12-17T18:40:32+00:00",
   "publication_permission": "pending_confirmation",
   "pdf": {
     "file_name": "presentation.pdf",
-    "bytes": 1368437,
-    "sha256": "24bc9936dc8222d961a445b1cb01ec7671ee09eea542af47d9c3f78339bfc50a",
-    "method": "PDF conversion of original PowerPoint using LibreOffice",
+    "bytes": 842968,
+    "sha256": "7f82a0c0b0945bfb83312f1af71b6662d1eb4642b3fdb3066b7c290ba0b6e26c",
+    "method": "Original PDF downloaded from organizer-provided Drive folder",
+    "source_url": "https://drive.google.com/file/d/1hVWTVZOwSd35bdK02mc0U34vfJSC8qnP/view?usp=drivesdk",
+    "source_file_id": "1hVWTVZOwSd35bdK02mc0U34vfJSC8qnP",
+    "source_file_name": "Exponent_MORGAN - Nathaniel Levine.pdf",
+    "source_modified_time": "2026-10-27T23:27:06.000Z",
+    "captured_at_utc": "2026-12-17T18:40:32+00:00",
     "pages": 7
   },
   "powerpoint": {
@@ -14,6 +19,21 @@
     "bytes": 10131602,
     "sha256": "d22f12ab93a0849b43ac2feab1cc8beb7a4557886f6286358cf3cbb294ed8b58",
     "method": "Original PowerPoint downloaded from Drive",
-    "storage": "project_folder"
-  }
+    "storage": "project_folder",
+    "source_url": "https://docs.google.com/presentation/d/1S6bpGI4SZSAi8N1fsqyNJUzImZTq5TKM/edit?usp=sharing&ouid=102635066781642031264&rtpof=true&sd=true",
+    "captured_at_utc": "2026-11-05T09:37:40+00:00"
+  },
+  "previous_pdf_versions": [
+    {
+      "file_name": "presentation.pdf",
+      "bytes": 1368437,
+      "sha256": "24bc9936dc8222d961a445b1cb01ec7671ee09eea542af47d9c3f78339bfc50a",
+      "method": "PDF conversion of original PowerPoint using LibreOffice",
+      "pages": 7,
+      "source_url": "https://docs.google.com/presentation/d/1S6bpGI4SZSAi8N1fsqyNJUzImZTq5TKM/edit?usp=sharing&ouid=102635066781642031264&rtpof=true&sd=true",
+      "captured_at_utc": "2026-11-05T09:37:40+00:00",
+      "git_revision": "05eff3e876cd3a336221eb50d66945982749b2aa"
+    }
+  ],
+  "source_folder_url": "https://drive.google.com/drive/folders/1RkjeS0qthsySzFEIrUmcMu9R1ccSKzSV"
 }

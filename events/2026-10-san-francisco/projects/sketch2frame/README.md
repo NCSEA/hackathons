@@ -2,6 +2,10 @@
 
 Convert pdf drawings to Risa 3D models
 
+[Read the saved presentation PDF](presentation.pdf)
+
+[Presentation in the shared Drive folder](<https://drive.google.com/file/d/14_CY-DBiOqwsgop3-gCQNq3WtKTre0El/view?usp=drivesdk>)
+
 [Team repository](<https://github.com/khkusakabe/BMTR-sketch-to-risa>)
 
 [Submitted demo](<https://khkusakabe.github.io/BMTR-sketch-to-risa/>)

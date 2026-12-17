@@ -4,7 +4,9 @@ MORGAN: Guided ASCE 41-based evaluation and inspection tool
 
 [Read the saved presentation PDF](presentation.pdf)
 
-[Download the PowerPoint copy](presentation.pptx)
+[Presentation in the shared Drive folder](<https://drive.google.com/file/d/1hVWTVZOwSd35bdK02mc0U34vfJSC8qnP/view?usp=drivesdk>)
+
+[Download the earlier PowerPoint copy](presentation.pptx)
 
 [Team repository](<https://github.com/hardikyp/MORGAN-BigBuild2026>)
 
