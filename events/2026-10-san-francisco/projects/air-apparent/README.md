@@ -2,13 +2,9 @@
 
 An ETABS-connected workflow that calculates ASCE 7 horizontal MWFRS pressures, classifies model objects into exposure groups, and applies high definition wind pressures.
 
-[Read the saved presentation PDF](presentation.pdf)
-
-[Download the PowerPoint copy](presentation.pptx)
+[View presentation (PDF)](presentation.pdf)
 
 [Team repository](<https://github.com/Forell-Elsesser/air-apparent>)
-
-[View slides](<https://docs.google.com/presentation/d/1GUsn5bnAurwZq25d2Pb4FX2rE3pfn45HZwiqpMGyGto/edit?usp=sharing>)
 
 [Browse the saved code](source/) · [MIT license](<source/LICENSE>)
 

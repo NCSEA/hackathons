@@ -2,11 +2,9 @@
 
 Automate connection design. Just upload a pdf structural drawing then it spits out a connection map with joints that are similar grouped together. The actual detail and calculations will be designed individually as a group or via a call to an API like SkyCiv.
 
-[Download the saved presentation video](presentation.webm)
+[Watch presentation video](presentation.webm)
 
 [Team repository](<https://github.com/donliu26/connection_grouper>)
-
-[View video](<https://drive.google.com/file/d/1B_ZilCCXhnyedRqRSuHahHbt6_MaLspx/view?usp=sharing>)
 
 Public repository checked November 5, 2026. No license granting reuse of the project was found in the inspected files. Ask the team to supply a license or permission covering archiving, redistribution, and attendee reuse.
 
